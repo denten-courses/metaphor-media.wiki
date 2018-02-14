@@ -1,0 +1,1 @@
+Erasmus: Foreign words also have a charm of their own when introduced in the appropriate place, like using _gazae_, a word meaning ‘treasures’ taken from the Persians are famous for their opulence and for the luxury that accompanies it” (314).
