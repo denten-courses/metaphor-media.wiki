@@ -2,7 +2,7 @@
 Aristotle, Rhetoric  
 _And with those who employ irony, when they themselves are in earnest for irony shows contempt._  
   
-_We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another. _  
+_We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another._  
   
 Cicero, Oratory  
 _It is an elegant kind of humor, satirical with a mixture of gravity, and adapted to oratory as well as to polite conversation._  
