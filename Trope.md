@@ -1,5 +1,3 @@
-## TROPE
-
 _noun_
 1. a figurative or metaphorical use of a word or expression
 2. a significant or recurrent theme; a motif
