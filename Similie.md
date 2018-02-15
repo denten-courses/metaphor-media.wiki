@@ -1,0 +1,12 @@
+# Definitions: 
+
+**Aristotle, Rhetoric:**
+“the simile also is a metaphor; for there is very little difference. When the poet says of Achilles ‘he rushed on like a lion,’ it is a simile; if he says, ‘a lion, he rushed on,’ it is a metaphor; for because both are courageous, he transfers the sense and calls Achilles a lion. The simile is also useful in prose, but should be less frequently used, for there is something poetical about it. Similes must be used like metaphors, which only differ in the manner stated” (Book III chapter 4, p. 367).  
+“All such expressions may be used as similes or metaphors, so that al that are approved as metaphors will obviously also serve as similes which are metaphors without the details” (Book III chapter 4, p. 368).
+“The similes of the poets also have the same effect [as metaphors]; wherefore, if they are well constructed, an impression of smartness is produced. For the simile, as we have said, is a metaphor differing only by the addition of a word, wherefore it is less pleasant because it is longer; it does not say that this is that, so that the mind foes not even examine this. (Book III, chapter 10, p. 397). 
+
+
+# Examples:
+
+**Aristotle, Rhetoric:** 
+“the following are examples of similes. Androtion said of Idrieus that he was like curs just unchained; for as they attack and bit, so he when loosed from his bonds was dangerous. Again, Theodamas likened Archidamus to a Euxenus ignorant of geometry, by proportion; for Euxenus ‘will be Archidamus acquainted with geometry.’ Again, Plato in the Republic compares those who strip the dead to curs, which bite stones, but do not touch those who throw them; he also says that the people is like a ship’s captain who is vigorous but quite deaf; that poets’ verses resemble those who are in the bloom of youth but lack beauty; for neither the one after they have lost their bloom, nor the others after they have been broken up, appear the same as before. Pericles said that the Samians were like children who cry while they accept the scraps. He also compared the Boeotians to holm-oaks; for just as these are beaten down by knocking against each other, so are the Boeotians by their civil strife. Demosthenes compared the people to passengers who are seasick. Democrates said that orators resembled nurses who gulp down the morsel and rub the babies lips with the spittle. Antitheses likened the skinny Cephisodotus to incense, for he also gives pleasure by wasting away. (Book III chapter 4, p. 367-8)
