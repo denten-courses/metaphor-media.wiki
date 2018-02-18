@@ -1,9 +1,9 @@
-Definition: A figure of speech in which a part is made to represent the whole or vice versa (per OED online)
+DEFINITION: A figure of speech in which a part is made to represent the whole or vice versa (per OED online)
 https://premium.oxforddictionaries.com/us/definition/american_english/synecdoche
 Note -- OED entry claims origin is Late Middle English via Latin from Greek sunekdokhē, from sun- 'together' + ekdekhesthai 'take up'.
 
 
-Examples from the Readings: 
+EXAMPLES FROM THE READINGS: 
 
 Augustine, Book 3, page 113
 Chap. xxxv.—The fifth rule of Tichonius. 
@@ -16,7 +16,6 @@ Vico, The New Science, 407:
 Synecdoche developed into metaphor as particulars were elevated into universals or parts united with the other parts together with which they make  up their wholes. Thus the term "mortals" was originally and properly applied only to men, as the only beings whose mortality there was any occasion to notice. The use of "head' for man or person, so frequent in vulgar Latin, was due to the fact that in the forests only the head of a man could be seen from a distance. The word "man" itself is abstract, comprehending as in a philosophic genus the body and all its parts, the mind and all its faculties, the spirit and all its dispositions. In the same way, ttgnum and culmen, "log" and "top," came to be used with entire propriety when thatching was the practice for rafter and thatch; and later, with the adornment of cities, they signified all the materials and trim of a building. Again, tectum, "roof," came to mean a whole house because in the first times a covering sufficed for a house. Similarly, puppis, "poop," for a ship, because it was the highest part and therefore the first to be 
 seen by those on shore; as in the returned barbarian times a ship was called a sail. Similarly, mucro, "point," for sword, because it is an abstract word and as in a genus comprehends pummel, hilt, edge and point; it was the point they felt which aroused their fear. Similarly, the material for the formed whole, as iron for sword, because they did not know how to abstract the form from the material. That bit of synecdoche and metonymy, Tertia messis erat, "it was the third harvest," was doubtless born of a natural necessity, for it took more than a thousand years for the astronomical term "year" to arise among the nations; and even now the Florentine peasantry say "we have reaped so many times" when they mean "so many years." And that knot of two synecdoches and a metonymy, Post aliquot, mca regna vidcns, mirabor, aristas? ("After a few harvests shall I wonder at seeing my kingdoms?"), betrays only too well the poverty of expression of the first rustic times, in which the phrase "so many ears of wheat" even more particular than harvests was used for "so many years." And because of the excessive poverty of the expression, the grammarians have assumed an excess of art behind it. 
 
-General Examples:
+GENERAL EXAMPLES:
 
 Wheels (for car)
-
