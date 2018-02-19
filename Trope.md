@@ -24,5 +24,3 @@ from _-tropos_
 > they profess their inconstancy; which the other do not. " 
 
 Hobbes, _Leviathan_
-
-# examples
