@@ -12,7 +12,7 @@ _I have found some who speak of irony as dissimulation, but, in view of the fact
   
 # Examples  
  
-Erasmus, De Copia
-_Or we can use irony (ironia): 'You did not win much praise' can be rephrased as 'That was indeed splendid praise you won'_
+Erasmus, De Copia  
+_Or we can use irony (ironia): 'You did not win much praise' can be rephrased as 'That was indeed splendid praise you won'_  
 
 # Synthesis  
