@@ -10,7 +10,7 @@ _verb_
 from _-tropos_
 1. a suffix meaning "one turned toward" 
 
-# quotes
+# Quotes
 > "And therefore in reasoning, a man must
 > take heed of words ; which besides the signification of what we
 > imagine of their nature, have a signification also of the nature,
