@@ -1,4 +1,6 @@
-DEFINITION: A figure of speech in which a part is made to represent the whole or vice versa (per OED online)
+DEFINITION: 
+
+A figure of speech in which a part is made to represent the whole or vice versa (per OED online)
 https://premium.oxforddictionaries.com/us/definition/american_english/synecdoche
 Note -- OED entry claims origin is Late Middle English via Latin from Greek sunekdokhē, from sun- 'together' + ekdekhesthai 'take up'.
 
