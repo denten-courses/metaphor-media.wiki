@@ -11,6 +11,7 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Hyperbole]]  (Lindsey)
 - [[Icon]]  
 - [[Irony]] (Amol)
+- ~~[[Literal Meaning]]~~
 - [[Metalepsis]] (Kaveh)
 - [[Metaphor]] (Leonardo, Robert) 
 - [[Metonymy]] (Matthew)
