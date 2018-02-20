@@ -23,7 +23,7 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - ~~[[Sarcasm]]~~
 - [[Sign]] (Matthew)
 - [[Simile]]   
-- ~~[[*Steb*]]~~  
+- ~~*[[Steb]]*~~  
 - [[Synecdoche]] (Madeline)
 - [[Translation]] (Isabel)
 - [[Trans-mediation]]    
