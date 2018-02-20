@@ -10,7 +10,7 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Hieroglyph]]    
 - [[Hyperbole]]  (Lindsey)
 - [[Icon]]  
-- [[Irony]]   
+- [[Irony]] (Amol)
 - [[Metalepsis]] (Kaveh)
 - [[Metaphor]] (Leonardo, Robert) 
 - [[Metonymy]] (Matthew)
@@ -20,9 +20,13 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Parallelism]]    
 - [[Proverb]] (Robert)
 - [[Trope]]  
+- ~~[[Sarcasm]]~~
 - [[Sign]] (Matthew)
-- [[Simile]]     
+- [[Simile]]   
+- ~~[[*Steb*]]~~  
 - [[Synecdoche]] (Madeline)
 - [[Translation]] (Isabel)
 - [[Trans-mediation]]    
 - [[Trope]]  
+
+Website editorial and design team: denten, Amol, Robert
