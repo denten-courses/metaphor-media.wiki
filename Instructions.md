@@ -1,4 +1,4 @@
-1. Sign up for a GitHub account if you don't already have one.
+1. Sign up for a GitHub account if you don't already have one. You are welcome to contribute under an ID instead of your real name. Send me your ID in that case.
 
 2. Navigate to the course [Wiki](https://github.com/denten-courses/metaphor-media/wiki).
 
