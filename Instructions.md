@@ -29,3 +29,5 @@
 12. Email me or ask on Piazza if you have any questions.
 
 13. We will use these Wiki pages to create the Dictionary of Metaphor website with appropriate attributions to the class. 
+
+14. The midterm keyterms assignment is due by **March 11**.
