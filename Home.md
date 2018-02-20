@@ -2,27 +2,27 @@
 
 Please see the [[Instructions]] on how to contribute. I am adding the sign ups from the chalk board, feel free to change the as you see fit.
 
-- [[Allegory]]  
-- [[Analogy]]  (Sam)  
+- [[Allegory]] (Julia)
+- [[Analogy]] (Sam)  
 - [[Example]]  
 - [[Fable]] (Giselle)  
 - [[Figure]]  
 - [[Hieroglyph]]    
-- [[Hyperbole]]  
+- [[Hyperbole]]  (Lindsey)
 - [[Icon]]  
 - [[Irony]]   
-- [[Metalepsis]]    
-- [[Metaphor]]  
-- [[Metonymy]]  
-- [[Onomatopoeia]]    
-- [[Parable]]  
-- [[Paradigm]]  
+- [[Metalepsis]] (Kaveh)
+- [[Metaphor]] (Leonardo, Robert) 
+- [[Metonymy]] (Matthew)
+- [[Onomatopoeia]] (Aika) 
+- [[Parable]] (Alexandra)
+- [[Paradigm]] (Andrew)
 - [[Parallelism]]    
-- [[Proverb]]   
+- [[Proverb]] (Robert)
 - [[Trope]]  
-- [[Sign]]  
+- [[Sign]] (Matthew)
 - [[Simile]]     
-- [[Synecdoche]]  
-- [[Translation]]    
+- [[Synecdoche]] (Madeline)
+- [[Translation]] (Isabel)
 - [[Trans-mediation]]    
 - [[Trope]]  
