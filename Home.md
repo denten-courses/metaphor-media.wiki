@@ -1,6 +1,6 @@
 # Dictionary of Metaphor
 
-Please see the [[Instructions]] on how to contribute. I am adding the sign ups from the chalk board, feel free to change the as you see fit.
+Please see the [[Instructions]] on how to contribute. I am adding the signups from the chalk board, feel free to change the as you see fit.
 
 - [[Allegory]] (Julia)
 - [[Analogy]] (Sam)  
