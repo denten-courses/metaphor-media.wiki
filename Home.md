@@ -1,1 +1,28 @@
-Please see [[Dictionary of Metaphor]] for more.
+# Dictionary of Metaphor
+
+Please see the [[Instructions]] on how to contribute.
+
+[[Analogy]]  
+[[Metaphor]]  
+[[Fable]]  
+[[Trope]]  
+[[Icon]]  
+[[Sign]]  
+[[Hieroglyph]]  
+[[Synecdoche]]  
+[[Metonymy]]  
+[[Similie]]  
+[[Metalepsis]]  
+[[Proverb]]  
+[[Translation]]  
+[[Trans-mediation]]  
+[[Parallelism]]  
+[[Hyperbole]]  
+[[Onomatopoeia]]  
+[[Figure]]  
+[[Trope]]  
+[[Irony]]  
+[[Allegory]]  
+[[Parable]]  
+[[Paradigm]]  
+[[Example]]  
