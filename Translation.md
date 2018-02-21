@@ -8,4 +8,8 @@ Foreign words also have a charm of their own when introduced in the appropriate 
 ## Condillac
 ...it rarely occurred that terms in two different languages showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (167).
 
+## Hobbes
+But all this language gotten, and augmented by _Adam_ and his posterity, was again lost at the tower of _Babel_, when by teh hand of God, every man was stricken for his rebellion, with an oblivion of his former language. And being hereby forced to disperse themselves into severall parts of the world, it must needs be, that the diversity of Tongues that now is...(14).
+*Note: this quote is only somewhat relevant, as it is on the birth of distinct languages, and not a definition of "translation," but I quite like it, as it offers a nice mythical genealogy. 
+
 # Examples
