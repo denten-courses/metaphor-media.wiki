@@ -1,11 +1,11 @@
 # Definitions  
-Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
+Aristotle, Freese, _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 _And with those who employ irony, when they themselves are in earnest for irony shows contempt._  
  
-Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
+Aristotle, Freese, _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
 _We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another._  
   
-Cicero, Oratory  
+Cicero, Watson, _Oratory and Orators_, Harper and Brothers, LXVI 162.
 _It is an elegant kind of humor, satirical with a mixture of gravity, and adapted to oratory as well as to polite conversation._  
   
 Quintilian, Institutio  
