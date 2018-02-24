@@ -13,7 +13,9 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Irony]] (Amol)
 - ~~[[Literal Meaning]]~~
 - [[Metalepsis]] (Kaveh)
-- [[Metaphor]] (Leonardo, Robert) 
+- [[Metaphor]] (Leonardo, Robert)
+- [[Metaphor, death of]] 
+- [[Metaphor, mixed]] 
 - [[Metonymy]] (Matthew)
 - [[Onomatopoeia]] (Aika) 
 - [[Parable]] (Alexandra)
