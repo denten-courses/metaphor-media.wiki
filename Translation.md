@@ -15,4 +15,8 @@ But all this language gotten, and augmented by _Adam_ and his posterity, was aga
 
 ...you shall hardly meet with a senslesse and insignificant word, that is not made up of some Latin or Greek names. A Frenchman seldome hears our Saviour called by the name of _Parole_, but by the name of _Verde_ often; yet _Verde_ and _Parole_ differ no more, but htat one is Latin, the other French. 
 
+## Locke
+Thus we may conceive how _words_...as the _signs_ of their ideas; not by any natural connection that there is between particular articulate sounds and certain ideas, for then there would be but one language amongst all men; but by a voluntary imposition, whereby such a word is made arbitrarily the mark of such an idea. 
+
+
 # Examples
