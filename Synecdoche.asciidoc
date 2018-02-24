@@ -1,4 +1,4 @@
-DEFINITION: 
+QUOTES: 
 
 A figure of speech in which a part is made to represent the whole or vice versa (per OED online)
 https://premium.oxforddictionaries.com/us/definition/american_english/synecdoche
@@ -24,12 +24,8 @@ Synecdoche developed into metaphor as particulars were elevated into universals 
 seen by those on shore; as in the returned barbarian times a ship was called a sail. Similarly, mucro, "point," for sword, because it is an abstract word and as in a genus comprehends pummel, hilt, edge and point; it was the point they felt which aroused their fear. Similarly, the material for the formed whole, as iron for sword, because they did not know how to abstract the form from the material. That bit of synecdoche and metonymy, Tertia messis erat, "it was the third harvest," was doubtless born of a natural necessity, for it took more than a thousand years for the astronomical term "year" to arise among the nations; and even now the Florentine peasantry say "we have reaped so many times" when they mean "so many years." And that knot of two synecdoches and a metonymy, Post aliquot, mca regna vidcns, mirabor, aristas? ("After a few harvests shall I wonder at seeing my kingdoms?"), betrays only too well the poverty of expression of the first rustic times, in which the phrase "so many ears of wheat" even more particular than harvests was used for "so many years." And because of the excessive poverty of the expression, the grammarians have assumed an excess of art behind it. 
 
 
-GENERAL EXAMPLES:
 
-Wheels (for car)
-
-
-ABOUT SYNECDOCHE: 
+NOTES FOR SYNTHESIS: 
 
 Aristotle, in Poetics, XXI, states that: "Metaphor is the application of an alien name by a transference either from genus to species, or from species to genus ...." Both of these types of transferences could be seen as synecdoche, as genus is a type of whole of which species is a part. 
 
