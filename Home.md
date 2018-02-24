@@ -14,8 +14,8 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - ~~[[Literal Meaning]]~~
 - [[Metalepsis]] (Kaveh)
 - [[Metaphor]] (Leonardo, Robert)
-- [[Metaphor, death of]] 
-- [[Metaphor, mixed]] 
+  - [[Metaphor, death of]] 
+  - [[Metaphor, mixed]] 
 - [[Metonymy]] (Matthew)
 - [[Onomatopoeia]] (Aika) 
 - [[Parable]] (Alexandra)
