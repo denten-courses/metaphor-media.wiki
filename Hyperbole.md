@@ -7,9 +7,11 @@ Aristotle - Poetics
 * “The impossible must be justified by reference to artistic requirements or to the higher reality, or to received opinion. With respect to the requirements of art, a probable impossibility is to be preferred to a thing improbable and yet possible.” Book XXV Verse 17
 
 Aristotle - Rhetoric
+* “For departure from the ordinary makes it appear more dignified.” Book III, Ch. 2
+* “Men admire what is remote, and that which excited admiration is pleasant.” Book III, Ch. 2
 
 ### **Examples**
-* 
+* “He rushed on like a lion” —> “a lion, he rushed on” Aristotle, Rhetoric Book III, Ch. 4
 
 ### **Synthesis**
 * 
