@@ -11,10 +11,12 @@ Aristotle - Rhetoric
 * “Men admire what is remote, and that which excited admiration is pleasant.” Book III, Ch. 2
 
 ### **Examples**
-* “He rushed on like a lion” —> “a lion, he rushed on” Aristotle, Rhetoric Book III, Ch. 4
+* Being told something a million times
+* Being so hungry one could eat a horse
+* Aristotle, Rhetoric - “He rushed on like a lion” —> “a lion, he rushed on” Book III, Ch. 4
 
 ### **Synthesis**
-* 
+* Hyperbole is an exaggeration of anything. People use hyperbole to stress an idea or create importance around something that may not actually be as important as one makes it out to be.
 
 ### **Citations**
 "Hyperbole." Literary Devices. Accessed February 21, 2018. https://literarydevices.net/hyperbole/.
