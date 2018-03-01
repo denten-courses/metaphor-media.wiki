@@ -19,7 +19,11 @@ Erasmus - De Copia
 * "Next comes hyperbole, for which someone invented the Latin term super-latio 'exaggeration.' In this, as Seneca says, we reach the truth by saying something which is obviously false. Hyperbole says more than the situation warrants, yet the truth can be inferred from the falsehood: for example, he could split rocks with his never-ending chatter; to touch heaven with one's finger; swifter than the east wind; swifter than the wings of the thunder; I shall strike the stars with my exalted head." Volume 24, Ch. 28, pg 344
 
 Étienne Bonnot de Condillac - Essay on the Origin of Human Knowledge
-* "Finally, poetry was extremely figurative and metaphorical, for we are informed that the Oriental languages allow figures even in their prose that are rarely used in Latin poetry. It is therefore among the Oriental poets that enthusiasm created the greatest deviations from order; it is in their poetry that the passions displayed themselves with colors that would seem exaggerated to us. But I am not sure we have the right to blame them. They did not feel things as we do, so it follows that their expressions would not be the same as ours.” pg 154
+* "Finally, poetry was extremely figurative and metaphorical, for we are informed that the Oriental languages allow figures even in their prose that are rarely used in Latin poetry. It is therefore among the Oriental poets that enthusiasm created the greatest deviations from order; it is in their poetry that the passions displayed themselves with colors that would seem exaggerated to us. But I am not sure we have the right to blame them. They did not feel things as we do, so it follows that their expressions would not be the same as ours.” pg. 154
+
+Dennis Diderot - "Letter on the Blind"
+* “We have such a strong desire to exaggerate our qualities, and make little of our defects, that it would seem man’s part to write a treatise on force, and animals’ on reason.” pg. 76
+* “He is so sensitive to the least atmospheric change, that he can distinguish between a street and a closed alley.” pg. 77
 
 ### **Examples**
 * Being told something a million times
