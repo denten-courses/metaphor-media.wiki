@@ -1,8 +1,8 @@
 # Definitions  
-Aristotle, Freese, _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
+Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 > And with those who employ irony, when they themselves are in earnest for irony shows contempt.  
  
-Aristotle, Freese, _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
+Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
 > We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another.  
   
 Cicero, Watson, _Oratory and Orators_, Harper and Brothers, LXVI 162.
