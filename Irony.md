@@ -22,4 +22,7 @@ Erasmus, De Copia
 Kant; J. H. Bernard; _Critique of Judgement_, Macmillan and Co, 1941. xl.
 > "Kant seems," says Goethe, "to have woven a certain element of irony into his method. For, while at one time he seemed to be bent on limiting our faculties of knowledge in the narrowest way, at another time he pointed, as it were with a side gesture, beyond the limits which he himself and drawn."
 
+Nietzsche; Breazeale; _Philosophy and Truth", Humanities Press, NJ. 90.
+> ...and puts it back together in an ironic fashion, pairing the most alien things and separating the closest...
+
 # Synthesis  
