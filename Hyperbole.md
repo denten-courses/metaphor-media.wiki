@@ -34,4 +34,7 @@ Dennis Diderot - "Letter on the Blind"
 * Hyperbole is an exaggeration of anything. People use hyperbole to stress an idea or create importance around something that may not actually be as important as one makes it out to be.
 
 ### **Citations**
+Aristotle, and John Henry. Freese. The art of rhetoric. With an English translation by John Henry Freese. London: Heinemann, 1982.
+BUTCHER, S.H. The Poetics of Aristotle. London: MacMillan, 1907.
 "Hyperbole." Literary Devices. Accessed February 21, 2018. https://literarydevices.net/hyperbole/.
+Quintilian, Harold Edgeworth. Butler, and James Loeb. The institutio oratoria of Quintilian. Cambridge, MA: Harvard University Press., 1953.
