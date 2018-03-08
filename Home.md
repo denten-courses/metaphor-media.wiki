@@ -6,7 +6,7 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Analogy]] (Sam)  
 - [[Example]]  
 - [[Fable]] (Giselle)  
-- [[Figure]]  
+- [[Figure]]  (Laura)
 - [[Hieroglyph]]    
 - [[Hyperbole]]  (Lindsey)
 - [[Icon]]  
@@ -25,7 +25,7 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Trope]]  
 - ~~[[Sarcasm]]~~
 - [[Sign]] (Matthew)
-- [[Simile]] (Laura)  
+- [[Simile]]
 - ~~*[[Steb]]*~~  
 - [[Synecdoche]] (Madeline)
 - [[Translation]] (Isabel)
