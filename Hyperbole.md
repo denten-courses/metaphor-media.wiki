@@ -36,5 +36,8 @@ Dennis Diderot - "Letter on the Blind"
 ### **Citations**
 Aristotle, and John Henry. Freese. The art of rhetoric. With an English translation by John Henry Freese. London: Heinemann, 1982.
 BUTCHER, S.H. The Poetics of Aristotle. London: MacMillan, 1907.
+Condillac, Etienne Bonnot de, and Hans Aarsleff. Essay on the origin of human knowledge. New York: Cambridge University Press, 2001.
+Diderot, Denis, and Margaret Jourdain. Early philosophical works. Chicago and London: Open Court, 1916.
+Erasmus, Desiderius, Desiderius Erasmus, and Craig R. Thompson. Collected works of Erasmus. Literary and educational writings ; 2. Toronto: Univ. of Toronto Pr., 1978.
 "Hyperbole." Literary Devices. Accessed February 21, 2018. https://literarydevices.net/hyperbole/.
 Quintilian, Harold Edgeworth. Butler, and James Loeb. The institutio oratoria of Quintilian. Cambridge, MA: Harvard University Press., 1953.
