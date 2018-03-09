@@ -1,8 +1,7 @@
 QUOTES: 
 
-Cicero, On Oratory and Orators, XLII:
 "And to this figure is closely allied another [synecdoche] . . . as when we would have the whole of a thing understood from a part . . . or a part from the whole . . . or when we signify the plural from the singular . . . or when the singular is understood from the plural . . .or in whatever way, by this figure, the sense is to be understood, not as it is expressed, but as it is meant."
-Cicero, Marcus Tullius., and J. S. Watson. Cicero on oratory and orators. New York: Harper & Bros., 1860.
+Cicero, Marcus Tullius., and J. S. Watson. Cicero on oratory and orators. New York: Harper & Bros., 1860, Ch. XLIII, 241. 
 
 
 Quintillion: Institutes of Oratory, Vol. III, Book VIII, page 307 (Synecdoche as a species of metaphor):
@@ -62,7 +61,9 @@ seen by those on shore; as in the returned barbarian times a ship was called a s
 
 NOTES FOR SYNTHESIS: 
 
-Aristotle, in Poetics, XXI, states that: "Metaphor is the application of an alien name by a transference either from genus to species, or from species to genus ...." Both of these types of transferences could be seen as synecdoche, as genus is a type of whole of which species is a part. 
+Aristotle, in Poetics, XXI, states that: "Metaphor is the application of an alien name by a transference either from genus to species, or from species to genus ...." Both of these types of transferences could be seen as synecdoche, as genus is a type of whole of which species is a part. More broadly, names could themselves by seen as a species of synecdoche if they are generalized from particulars (for example, "tree" as a concept, that can apply to many different species of trees), but this is not what I would generally think of when I think of the linguistic trope of synecdoche, whether used poeticality, rhetorically or otherwise. Instead, I would think of something like the term "wheels" for a car. 
+
+Also noteworthy, some of the very broad definitions, such as Cicero ("in whatever way, by this figure, the sense is to be understood, not as it is expressed, but as it is meant"), or Quintillion ("some also apply the term synecdochè when something is assumed which hasn't actually been expressed, since one word is then discovered from other words, as in the sentence "The Arcadians to the gates began to rush;" when such omission creates a blemish, it is called an ellipse. For my own part, I prefer to regard this as a figure, and shall therefore discuss it under that head. Again, one thing may be suggested by another, as in the line,"Behold, the steers/Bring back the plough suspended from the yoke," from which we infer the approach of night"). 
 
 Vico, The New Science, 407: Synecdoche developed into metaphor as particulars were elevated into universals or parts united with the other parts together with which they make  up their wholes.
 
