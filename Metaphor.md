@@ -11,6 +11,11 @@ Definition by Aristotle on Rhetoric
 "It is metaphor above all that gives perspicuity, pleasure, and a foreign air, and it cannot be learnt from anyone else ; but we must make use of metaphors and epithets that are appropriate. This will be secured by observing due proportion ;
 otherwise there will be a lack of propriety, because it is when placed in juxtaposition that contraries are most evident". (355)
 
+Definition by Saint Augustine on On Christian Doctrine
+
+"if ever any of them endeavored to make it out that their idols were only signs, yet still they used them in reference to the worship and adoration of the creature. What difference does it make to me, for instance, that the image of Neptune is not itself to be considered a god, but only as representing the wide ocean, and all the other waters besides that spring out of fountains?" (87)
+
+"to take signs for the things that are signified by them, is a mark of weakness and bondage ; so to interpret signs wrongly is the result of being misled by error"(89)
 
 Examples of metaphors by Aristotle on Poetics (page 79)
 
@@ -18,10 +23,14 @@ Examples of metaphors by Aristotle on Poetics (page 79)
 - "From species to genus, as: 'Verily ten thousand noble deeds hath Odysseus wrought', for ten thousand is a species of large number, and is here used for a large number generally". 
 - "From species to species, as: 'With blade of bronze drew away the life' and 'Cleft the water with the vessel of unyielding bronze'".   
 
-Example of metaphor by Aristotle on Rhetoric (page 357)
+Examples of metaphor by Aristotle on Rhetoric (all in page 357)
 
 - "Iphicrates called Callias a mendicant priest instead of a torch-bearer, Callias replied that Iphicrates himself
 could not be initiated, otherwise he would not have called him mendicant priest but torch-bearer; both titles indeed have to do with a divinity, but the one is honorable, the other dishonorable".
 - "some call actors flatterers of Dionysus, whereas they call themselves 'artists'".
 - "pirates now call themselves purveyors ; and so it is allowable to say that the man who has committed a crime has 'made a mistake', that the man who has 'made a mistake' is " guilty of crime," and that one who has committed a theft has either  'taken' or 'ravaged'".
 
+Example of metaphor by Saint Augustine on On Christian's Doctrine (page 88)
+
+- " 'Thou, Father Neptune, whose hoary temples are wreathed with the resounding sea, whose beard is the mighty ocean flowing forth unceasingly, and whose hair is the winding rivers' ”.
+ 
