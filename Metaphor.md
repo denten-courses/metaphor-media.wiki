@@ -23,6 +23,10 @@ Definition by Erasmus on De Copia
 
 "One should collect a vast supply of words like this from all sides out of good authors, provide oneself with a varied equipment, and, as Quintilian remarks, heap up riches so that we find we have a wealth of words to hand whenever we require it" (307).
 
+Definition by Gianbattista Vico on Scienza Nuova
+
+"The word character, on the other hand, means idea, form, model, and certainly poetic characters came before those of articulate sounds" (125).
+
 Examples of metaphors by Aristotle on Poetics (page 79)
 
 - "from genus to species, as: 'There lies my ship'; for lying at anchor is a species of lying".
@@ -49,3 +53,7 @@ Examples of metaphor by Erasmus on De Copia (all in page 314)
 - "Another similar example is: 'He destroyed the plains of peace, and raised the mountains of war.' The metaphor
 would have been less violent if the writer had used the image of a calm sea".
 and a stormy one.
+
+Example (and theory) of metaphor by Vico on Scienza Nuova (page 126-127)
+
+- "In Roman law, _nomen_ signifies fight. Similarly in Greek _nomos_ signifies law, and from _nomos_ comes _nomisma_, 'money', as Aristotle notes; and according to etymologists _nomos_ becomes in Latin _nummus_. In French, _loi_ means 'law', and _aloi_ means 'money'; and among the second barbarians the term canon was applied both to ecclesiastical law and to the annual rent paid by the feudal leaseholder to the lord of the land he held in fief. This uniformity of thinking perhaps explains why the Latins used the term _ius_ both for law and for the fat of sacrificed animals, which was Jove's due; for Jove was originally called _Ious_, from which were later derived the genitives _Iovis_ and _iuris_ (as pointed out above)"
