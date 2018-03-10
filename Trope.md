@@ -23,4 +23,4 @@ from _-tropos_
 > and Tropes of speech : but these are less dangerous, because
 > they profess their inconstancy; which the other do not. " 
 
-Hobbes, _Leviathan_
+Hobbes, Thomas. _Leviathan_. London: Cambridge, 1904.
