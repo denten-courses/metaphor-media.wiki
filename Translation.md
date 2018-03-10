@@ -7,7 +7,7 @@ By a current or proper word I mean one which is in general use among a people; b
 
 A diction that is made up of strange (or rare) terms is a **jargon**. A certain infusion, therefore, of these elements is necessary to style; for the strange (or rare) word, the metaphorical, the ornamental, and the other kinds above mentioned, will raise it above the commonplace and mean, while the use of proper words will make it perspicuous (_Rhetoric_ 83).
 
-Metaphor is the application of an **alien** name by transference either from genus to species, or from species to genus, or from species to species, or by analogy, that is, proportion...There is another way in which this kind of metaphor may be employed. We may apply an **alien** term, and then deny of that term one of its proper attributes; as if we were to call the shield, not 'the cup of Ares,' but 'the wineless cup'(_Rhetoric_ 78-9). 
+Metaphor is the application of an **alien** name by transference either from genus to species, or from species to genus, or from species to species, or by analogy, that is, proportion...There is another way in which this kind of metaphor may be employed. We may apply an **alien** term, and then deny of that term one of its proper attributes; as if we were to call the shield, not 'the cup of Ares,' but 'the wineless cup' (_Rhetoric_ 78-9). 
 
 ### Erasmus
 Foreign words also have a charm of their own when introduced in the appropriate place, like using _gazae_, a word meaning ‘treasures’ taken from the Persians are famous for their opulence and for the luxury that accompanies it (314).
