@@ -27,6 +27,16 @@ Definition by Gianbattista Vico on Scienza Nuova
 
 "The word character, on the other hand, means idea, form, model, and certainly poetic characters came before those of articulate sounds" (125).
 
+Definition by Bacon in The New Organon
+
+"There are also idols formed by the reciprocal intercourse and society of man with man, which we call idols of the market, from the commerce and association of men with each other; for men converse by means of language, but words are formed at the will of the generality" (21)
+
+"The idols of the market are the most troublesome of all, ...For men imagine that their reason governs words, while, in
+fact, words react upon the understanding" (31)
+
+"The idols imposed upon the understanding by words are of two kinds. They are either the names of things which
+have no existence ... or they are the names of actual objects, but confused, badly defined, and hastily and irregularly abstracted from things" (32)
+
 Examples of metaphors by Aristotle on Poetics (page 79)
 
 - "from genus to species, as: 'There lies my ship'; for lying at anchor is a species of lying".
@@ -57,3 +67,10 @@ and a stormy one.
 Example (and theory) of metaphor by Vico on Scienza Nuova (page 126-127)
 
 - "In Roman law, _nomen_ signifies fight. Similarly in Greek _nomos_ signifies law, and from _nomos_ comes _nomisma_, 'money', as Aristotle notes; and according to etymologists _nomos_ becomes in Latin _nummus_. In French, _loi_ means 'law', and _aloi_ means 'money'; and among the second barbarians the term canon was applied both to ecclesiastical law and to the annual rent paid by the feudal leaseholder to the lord of the land he held in fief. This uniformity of thinking perhaps explains why the Latins used the term _ius_ both for law and for the fat of sacrificed animals, which was Jove's due; for Jove was originally called _Ious_, from which were later derived the genitives _Iovis_ and _iuris_ (as pointed out above)"
+
+Example (and theory) of metaphor by Bacon on The New Organon (pages 32-33)
+
+- "Fortune, the _primum mobile_, the planetary orbits, the element of fire, and the like fictions, which owe their birth to futile and false theories, are instances of the first kind [fictional elements used in the idols of the market]"
+
+- "It will be found that the word moist is nothing but a confused sign of different actions admitted of no settled and defined uniformity. For it means that which easily diffuses itself over another body; that which is indeterminable and cannot be brought to a consistency; that which yields easily in every direction; that which is easily divided
+and dispersed; that which is easily united and collected; that which easily flows and is put in motion; that which easily adheres to, and wets another body; that which is easily reduced to a liquid state though previously solid".
