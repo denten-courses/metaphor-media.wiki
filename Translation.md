@@ -26,8 +26,14 @@ The third mode, that of using words in a _metaphorical_ sense, is widely prevale
 ### Augustine, _On Christian Doctrine_
 It is therefore very rare and very difficult to find any ambiguity in the case of proper words, as far at least as Holy Scripture is concerned, which neither the context, showing the design of the writer, nor a comparison of **translations**, nor a reference to the original tongue, will suffice to explain. (Book Third, Chapter 4, 85-6).
 
-### Erasmus
-Foreign words also have a charm of their own when introduced in the appropriate place, like using _gazae_, a word meaning ‘treasures’ taken from the Persians are famous for their opulence and for the luxury that accompanies it (314).
+### Erasmus, _De Copia_
+**Foreign** words also have a charm of their own when introduced in the appropriate place... (314).
+
+If ever we are forced to use **barbaric** words, we must always preface their introduction with an apology, as Pliny says. There are many other words which have found their way in, together with the things they name, from barbarian nations to the Greeks, and from the Greeks to us... (315).
+
+Another kind of variation is provided by metaphor, for which the Latin term is **_translatio_** 'transference' so called because a word is transferred away from its real and proper signification to one which lies outside its proper sphere. There are various types of this (333).
+
+Variety is also provided by onomatopoeia or word-making...I really do not see why we should be afraid to resort to this procedure if ever our sentence requires it...Plautus was not afraid of using _vulpinari_, 'play the fox,' **translating** the Greek..._laureati_ 'laurel-decked' _nummati_ 'moneyed,' _scutati_ 'shield-bearing'... All the same I think we should sometimes be venturesome, especially in verse and in **translating** from the Greek. We can certainly make bold use of forms already in authors of the right sort, nor should we consider harsh or obsolete any word that occurs in a reputable writer. Here I totally disagree with those who wince at any word they have not actually found in Cicero, as if it were a barbarism (337-8).
 
 ### Condillac
 ...it rarely occurred that terms in two different languages showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (167).
@@ -62,3 +68,10 @@ But the following ambiguity of punctuation does not go against the faith in eith
 And not only these, but also those ambiguities that do not relate either to punctuation or pronunciation, are to be examined in the same way. For example, that one in the Epistle to the Thessalonians: Propterea consolati sumus fratres in vobis.(10) Now it is doubtful whether fratres [brethren] is in the vocative or accusative case, and it is not contrary to faith to take it either way. But in the Greek language the two cases are not the same in form; and accordingly, when we look into the original, the case is shown to be vocative. **Now if the translator had chosen to say,** propterea consolationem habuimus fratres in vobis, he would have followed the words less literally, but there would have been less doubt about the meaning; or, indeed, if he had added nostri, hardly any one would have doubted that the vocative case was meant when he heard propterea consolati sumus fratres nostri in vobis. **But this is a rather dangerous liberty to take.** (Book Third, Chapter 4, 85).
 
 It has been taken, however, in that passage to the Corinthians, where the apostle says, "I protest by your rejoicing [per vestram gloriam] which I have in Christ Jesus our Lord, I die daily." **For one translator has it,** per vestram juro gloriam, the form of adjuration appearing in the Greek without any ambiguity (Book Third, Chapter 4, 85-6).
+
+### Erasmus, _De Copia_
+**Foreign** words also have a charm of their own when introduced in the appropriate place, like using _gazae_, a word meaning 'treasures' taken from the Persians, since the Persians are famous for their opulence and for the luxury that accompanies it. _acinaces_ 'scimitar' for _gladium_ 'sword' is borrowed from the Medes, and _essedum_ 'wagon' for _raeda_ 'carriage' from the British, _ungulum_ is Oscan for _anulus_ 'ring,' _cascus_ for _vetulus_ 'old' Sabine. _uri_ 'wild oxen' is Gallic, as also _merga_ 'marie,' the marrow or fat of the land, which is dug out to manure the fields, also _gaesa_, a sort of weapon. _parasang_, a distance of thirty stades, is Persian. _camurus_ 'with crumpled horn,' that is, turned in on itself, will also be listed among foreign words (314).
+
+There are many other words which have found their way in, together with the things they name, from barbarian nations to the Greeks, and from the Greeks to us, such as _sinapi, piper, zinziber_ [mustard, pepper, ginger], etc (315).
+
+Plautus was not afraid of using _vulpinari_, 'play the fox,' **translating** the Greek..._laureati_ 'laurel-decked' _nummati_ 'moneyed,' _scutati_ 'shield-bearing'... (337-8).
