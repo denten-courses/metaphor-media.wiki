@@ -23,4 +23,35 @@ from _-tropos_
 > and Tropes of speech : but these are less dangerous, because
 > they profess their inconstancy; which the other do not. " 
 
-Hobbes, Thomas. _Leviathan_. London: Cambridge, 1904.
+Hobbes, Thomas. _Leviathan_. (London: Cambridge University Press, 1904).
+
+***
+
+> From all this it follows that all the tropes (and they are all reducible to the four types above discussed), which have hitherto been considered ingenious inventions of writers, were necessary modes of expression of all the first poetic nations, and had originally their full native propriety. But these expressions of the first nations later became figurative when, with the further development of the human mind, words were invented which signified abstract forms or genera comprising their species or relating parts with their wholes. And here begins the overthrow of two common errors of the grammarians: that prose speech is proper speech, and poetic speech improper; and that prose speech came first, and afterwards speech in verse.
+
+Vico, Giambattista. _The New Science_. (Ithaca: Cornell University Press, 1948).
+
+***
+
+> Hugh Blair states the rationale of this division somewhat decisively
+> in the following passage: "But although the barrenness of language
+> and the want of words be doubtless one cause of the invention of tropes,
+> yet it is not the only nor' perhaps even the principal source of this form
+> of speech. Tropes have arisen more frequently and spread themselves
+> wider from the influence which imagination possesses over language."*
+> But by far the most definitive separation of metaphors into two classes^ on the basis of their origin has been made by Max Miiller. "I call it radical metaphor, " he says, ' ' when a root which means to shine is applied
+> to form the names not only of the fire or the sun, but of the spring of the
+> year, the morning light, the brightness of thought, or the joyousout burst
+> of hymns of praise From this we must distinguish poetical
+> metaphor, namely, when a noun or verb ready made and assigned to one
+> definite object or action is transferred poetically to another object or
+> action." 
+
+> The explicit statement of the presence of three constituents is made
+> for us by Adams, Hepburn, and Paul. "In the various forms of figurative
+> speech, included under the denomination of tropes, there are three
+> things which require our attention; the literal, or, as it is sometimes
+> called, the proper meaning of the word; the idea meant to be conveyed
+> by it; and the chain of communication between them. This chain of communication is no other than the association of ideas."
+
+Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. (Ann Arbor: The Island Press, 1899).
