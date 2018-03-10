@@ -15,7 +15,13 @@ Definition by Saint Augustine on On Christian Doctrine
 
 "if ever any of them endeavored to make it out that their idols were only signs, yet still they used them in reference to the worship and adoration of the creature. What difference does it make to me, for instance, that the image of Neptune is not itself to be considered a god, but only as representing the wide ocean, and all the other waters besides that spring out of fountains?" (87)
 
-"to take signs for the things that are signified by them, is a mark of weakness and bondage ; so to interpret signs wrongly is the result of being misled by error"(89)
+"to take signs for the things that are signified by them, is a mark of weakness and bondage ; so to interpret signs wrongly is the result of being misled by error" (89)
+
+Definition by Erasmus on De Copia
+
+"style is to thought as clothes are to the body. Just as dress and outward appearance can enhance or disfigure the beauty and dignity of the body, so words can enhance or disfigure thought. Accordingly a great mistake is made by those who consider that it makes no difference how anything is expressed, provided it can be understood somehow or other. The practice of giving variety to expression is exactly like changing clothes." (306).
+
+"One should collect a vast supply of words like this from all sides out of good authors, provide oneself with a varied equipment, and, as Quintilian remarks, heap up riches so that we find we have a wealth of words to hand whenever we require it" (307).
 
 Examples of metaphors by Aristotle on Poetics (page 79)
 
@@ -34,3 +40,12 @@ Example of metaphor by Saint Augustine on On Christian's Doctrine (page 88)
 
 - " 'Thou, Father Neptune, whose hoary temples are wreathed with the resounding sea, whose beard is the mighty ocean flowing forth unceasingly, and whose hair is the winding rivers' ”.
  
+Examples of metaphor by Erasmus on De Copia (all in page 314)
+
+- "One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death". 
+
+- "Horace obliquely censures a certain Furius for writing: 'Jove has the Alps with hoary snow bespewed'" 
+
+- "Another similar example is: 'He destroyed the plains of peace, and raised the mountains of war.' The metaphor
+would have been less violent if the writer had used the image of a calm sea".
+and a stormy one.
