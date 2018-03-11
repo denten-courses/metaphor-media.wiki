@@ -58,7 +58,7 @@ For is it not at least as proper and significant to say, _passage is a motion fr
 
 _Whereof the intranslatable Words of divers Languages are a Proof_. Nay, if we look a little more nearly into this matter, and exactly compare different languages, we shall find, that, though they have words which in translations and dictionaries are supposed to answer one another, yet there is scarce one of ten amongst the names of complex ideas, especially of mixed modes, that stands for the same precise idea, which the word does that in dictionaries it is rendered by...we shall find this much more so in the names of more abstract and compounded ideas, such as are the greatest part of those which make up moral discourses; whose names, when men come curiously to compare with those they are **translated** into, in other languages, they will find very few of them exactly to correspond in the whole extent of their significations (Book III, Chapter 5, 430).
 
-### Diderot, _Letter on the Blind_
+### Diderot, "Letter on the Blind"
 We have made them for our eyes in the alphabet, and for our ears in articulate sounds ; but we have none for the sense of touch, although there is a way of speaking to this sense and of obtaining its responses. For lack of this **language**, there is no communication between us and those born deaf, blind, and mute...Is not this language, madam, as good as another? ...a clear and precise language of touch (89-90).
 
 ### Buck*, _The Metaphor: A Study in the Psychology of Rhetoric_
@@ -70,7 +70,8 @@ Let us turn, however, to Cicero's first theory. As stated, it seems to imply tha
 
 V. Metaphor is pleasurable to the reader, not, as we have been told, because it is a concise expression of thought, nor because it brings images before the mind, **nor because it communicates "an air of strangeness,"** nor because it economizes the reader's mental energy, nor yet because it has a generally stimulating effect, but because it incites the reader to reconstruct the mental process by which it came into being, and thus sets up in him an activity which, being both harmonious and varied, satisfies the demands of the physical organism for nicely adjusted, symmetrical, free yet unified exercise (69).
 
-
+### Nietzsche, "On Truth and Lies in a Nonmoral Sense"
+But in any case it seems to me that "the correct perception" - which would mean "the adequate expression of an object in the subject" - is a contradictory impossibility. For between two absolutely different spheres, as between subject and object, there is no causality, no correctness, and no expression; there is, at most, an aesthetic relation: I mean, a suggestive transference, **a stammering translation into a completely foreign tongue** - for which I there is required, in any case, a freely inventive intermediate sphere and mediating force (86). 
 
 ## Examples
 ### Aristotle
