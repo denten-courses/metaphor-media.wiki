@@ -48,6 +48,12 @@ Definition by Hobbes in Leviathan
 
 "The general use of Speech, is to transfer our Mental Discourse, into Verbal ; or the Trayne of our Thoughts, into a Trayne of Words ; and that for two commodities... the first use of names, is to serve for Marks, or Notes of remembrance. Another is, when many use the same words, to signify (by their connection and order,) one to another, what they conceive, or think of each matter ; and also what they desire, fear, or have any other passion for. And for this use they are called Signes" (14).
 
+Definition by Locke in An Essay on Human Understanding
+
+"Besides articulate sounds therefore, it was farther necessary, that he should be able to use these sounds as signs of internal conceptions ; and to make them stand as marks for the ideas within his own mind, whereby they might be made known to others, and the thoughts of men's minds be conveyed from one to another" (396).
+
+"Words are the sensible signs of his ideas who uses them. The use men have of these marks, being either to record their own thoughts for the assistance of their own memory, or as it were to bring out their ideas, and lay them before the view of others ; words in their primary or immediate signification stand for nothing hut the ideas in the mind of him that uses them, how imperfectly soever, or carelessly those ideas are collected from the things, which they are supposed to represent" (399).
+
 Examples of metaphors by Aristotle on Poetics (page 79)
 
 - "from genus to species, as: 'There lies my ship'; for lying at anchor is a species of lying".
@@ -90,6 +96,6 @@ Example of metaphors by Condillac on Essay on the Origin of Human Knowledge (pag
 
 - "To form the idea of a criminal action, for instance, it is not enough to observe what is exterior and visible in it, for we must also grasp things which do not appear before our eyes. We must examine the intention of the perpetrator, discover the relation of the crime to the law, and sometimes even know many circumstances that preceded it".
 
-Example (and theory) of metaphor by Hobbes (page 15)
+Example (and theory) of metaphor by Hobbes on Leviathan (page 15)
 
-- "the Name Body is of larger signification than the word Man, and comprehendeth it ; and the names Man and Rational, are of equal extent, comprehending mutually one another. But here we must take notice, that by a Name is not always understood, as in Grammar, one only Word ; but sometimes by circumlocution many words together". 
+- "the Name Body is of larger signification than the word Man, and comprehendeth it ; and the names Man and Rational, are of equal extent, comprehending mutually one another. But here we must take notice, that by a Name is not always understood, as in Grammar, one only Word; but sometimes by circumlocution many words together". 
