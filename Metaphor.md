@@ -37,6 +37,14 @@ fact, words react upon the understanding" (31)
 "The idols imposed upon the understanding by words are of two kinds. They are either the names of things which
 have no existence ... or they are the names of actual objects, but confused, badly defined, and hastily and irregularly abstracted from things" (32)
 
+Definition by Condillac on Essay on the Origin of Human Knowledge
+
+"At its origin, style was poetic because it began by painting ideas in the most sensible images and in addition was marked by its strongly rhythmic quality. But as languages became more copious, the language of action gradually dissolved, variation of voice became more moderate, and a taste for figures and metaphors imperceptibly declined as the style began to resemble our prose" (150).
+
+"[In early poems in Hebrew] poetry was extremely figurative and metaphorical, for we are informed that the Oriental languages allow figures even in their prose that are rarely used in Latin poetry".  
+
+"We should never make use of signs except to express the ideas we actually have in our minds. If it is a question of substances, the names we give them should refer only to the qualities we have observed in them and of which we have made our collections. Names of mixed modes must designate only a certain number of simple ideas, which we must be ready to specify. We must especially avoid the careless assumption that others attach to the same words the same ideas that we do" (171).
+
 Examples of metaphors by Aristotle on Poetics (page 79)
 
 - "from genus to species, as: 'There lies my ship'; for lying at anchor is a species of lying".
@@ -68,9 +76,13 @@ Example (and theory) of metaphor by Vico on Scienza Nuova (page 126-127)
 
 - "In Roman law, _nomen_ signifies fight. Similarly in Greek _nomos_ signifies law, and from _nomos_ comes _nomisma_, 'money', as Aristotle notes; and according to etymologists _nomos_ becomes in Latin _nummus_. In French, _loi_ means 'law', and _aloi_ means 'money'; and among the second barbarians the term canon was applied both to ecclesiastical law and to the annual rent paid by the feudal leaseholder to the lord of the land he held in fief. This uniformity of thinking perhaps explains why the Latins used the term _ius_ both for law and for the fat of sacrificed animals, which was Jove's due; for Jove was originally called _Ious_, from which were later derived the genitives _Iovis_ and _iuris_ (as pointed out above)"
 
-Example (and theory) of metaphor by Bacon on The New Organon (pages 32-33)
+Examples (and theory) of metaphor by Bacon on The New Organon (pages 32-33)
 
 - "Fortune, the _primum mobile_, the planetary orbits, the element of fire, and the like fictions, which owe their birth to futile and false theories, are instances of the first kind [fictional elements used in the idols of the market]"
 
 - "It will be found that the word moist is nothing but a confused sign of different actions admitted of no settled and defined uniformity. For it means that which easily diffuses itself over another body; that which is indeterminable and cannot be brought to a consistency; that which yields easily in every direction; that which is easily divided
 and dispersed; that which is easily united and collected; that which easily flows and is put in motion; that which easily adheres to, and wets another body; that which is easily reduced to a liquid state though previously solid".
+
+Example of metaphors by Condillac on Essay on the Origin of Human Knowledge (page 170)
+
+- "To form the idea of a criminal action, for instance, it is not enough to observe what is exterior and visible in it, for we must also grasp things which do not appear before our eyes. We must examine the intention of the perpetrator, discover the relation of the crime to the law, and sometimes even know many circumstances that preceded it".
