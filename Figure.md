@@ -1,4 +1,14 @@
 ## Quotes
+### Figure as "Form"
+> Deception, flattering, lying, deluding, talking behind the back, putting up a false front, living in borrowed splendor, wearing a mask, hiding behind convention, playing a role for others and for oneself -- in short, a continuous fluttering around the solitary flame of vanity -- is so much the rule and the law among men that there is almost nothing which is less comprehensible than how an honest and pure drive for truth could have arisen among them. They are deeply immersed in illusions and in dream images; their eyes merely glide over the surface of things and see **"forms"**. (80, On truth and lies...)
+
+> To begin with, a nerve stimulus is transferred into an image: first metaphor. The image, in turn, is imitated in a sound: second metaphor. ... One can imagine a man who is totally deaf and has never had a sensation of sound and music. Perhaps such a person will gaze with astonishment at Chladni's sound figures.(82)
+
+> [We] believe that we know something about the things themselves when we speak of trees, colors, snow, and flowers; and yet we possess nothing but metaphors for things. (83)
+
+> We obtain the concept, as we do the form, by overlooking what is individual and actual. (83)
+
+
 ### Figurative Language
 This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95, On Christine Doctrine)
 
