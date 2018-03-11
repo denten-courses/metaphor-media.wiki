@@ -57,4 +57,6 @@ Erasmus. Literary and Educational Writings I. Toronto, Ontario, CA: University o
 Vico, Giambattista. The New Science. Translated by Thomas Goddard Bergin and Max Harold Fisch. 3rd ed. Ithaca, NY: Cornell University Press, 1948.
 De Condillac, Étienne Bonnot. Essay on the Origin of Human Knowledge. Translated by Hans Aarsleff. Cambridge, UK: Cambridge University Press, 2001.
 Diderot. Early Philosophical Works. Translated by Margaret Jourdain. Chicago, IL: Open Court Publishing Company, 1916.
-
+Locke, John. An Essay Concerning Human Understanding. Boston, MA: Cummings & Hillard and J.T. Buckingham, 1813.
+Hobbes, Thomas. Leviathan. Cambridge, UK: Cambridge University Press, 1904.
+Kant, Immanuel. Critique of Judgement. Translated by J.H. Bernard. London, UK: MacMillan and Co,  1914.
