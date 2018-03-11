@@ -13,7 +13,7 @@ The authors are describing parables as similar to fables. However, there is a my
 **Citations:**
 
 [1] Etienne Bonnot De Condillac, Essay on the Origin of Human Knowledge , vol. Part II, Section 8-15 (1746), 182.
-   _*Note: No publisher information available from the canvas PDF _
+   _*Note: No publisher information available from the canvas PDF_
 
 [2] Augustine, On Christian Doctrine, vol. Book III (~400CE), 99.
    _*Note: No publisher information available from the canvas PDF_
