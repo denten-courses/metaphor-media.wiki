@@ -51,8 +51,18 @@ But* all this language gotten, and augmented by _Adam_ and his posterity, was ag
 
 ...you shall hardly meet with a senslesse and insignificant word, that is not made up of some Latin or Greek names. A Frenchman seldome hears our Saviour called by the name of _Parole_, but by the name of _Verde_ often; yet _Verde_ and _Parole_ differ no more, but htat one is Latin, the other French (Part One, Chapter 4, 20). 
 
-### Locke
-Thus we may conceive how _words_...as the _signs_ of their ideas; not by any natural connection that there is between particular articulate sounds and certain ideas, for then there would be but one language amongst all men; but by a voluntary imposition, whereby such a word is made arbitrarily the mark of such an idea (399). 
+### Locke, _An Essay on Human Understanding_
+Thus we may conceive how _words_...as the _signs_ of their ideas; not by any natural connection that there is between particular articulate sounds and certain ideas, for then there would be but one language amongst all men; but by a voluntary imposition, whereby such a word is made arbitrarily the mark of such an idea (Book III, Chapter 2, 399). 
+
+For is it not at least as proper and significant to say, _passage is a motion from one place to another_, as to say, _motion is a passage_, &c. This is to **translate** and not to define, when we change two words of the same signification one for another; which, when one is better understood than the other, may serve to discover what idea the unknown stand for; but is very far from a _definition_, unless we will say every _English_ word in the dictionary is the definition of the Latin word it answers, and that motion is a definition of _motus_ (Book III, Chapter 4, 420-1). 
+
+_Whereof the intranslatable Words of divers Languages are a Proof_. A moderate skill in **different languages** will easily satisfy one of the truth of this; it being so obvious to observe great store of words in one language which have not any that answer them in another. Which plainly shows that those of one country, by their customs and manner of  life, have found occasion to make several complex ideas, and given names to them, which others never collected into specific ideas. This could not have happened if these species were the steady workmanship of nature, and not collections made and abstracted by the mind, in order to naming, and for the convenience of communication (Book III, Chapter 5, 429-30). 
+
+Nay, if we look a little more nearly into this matter, and exactly compare different languages, we shall find, that, though they have words which in translations and dictionaries are supposed to answer one another, yet there is scarce one of ten amongst the names of complex ideas, especially of mixed modes, that stands for the same precise idea, which the word does that in dictionaries it is rendered by...we shall find this much more so in the names of more abstract and compounded ideas, such as are the greatest part of those which make up moral discourses; whose names, when men come curiously to compare with those they are _translated_ into, in other languages, they will find very few of them exactly to correspond in the whole extent of their significations (Book III, Chapter 5, 430).
+
+
+
+
 
 
 ## Examples
@@ -87,3 +97,8 @@ An evident confirmation of this is found in the proverbs, which are maxims of hu
 
 ### Condillac, _Essay on the Origin of Human Knowledge_
 Strictly speaking, one can even say that it is impossible to give **good translations** of poetry, for the reasons that prove that two languages cannot have the same character also prove that the same thoughts can rarely be expressed in both with the same beauties (Part II, Section 15, 195).
+
+### Locke, _An Essay on Human Understanding_
+The terms of our law, which are not empty sounds, will hardly find words that answer them in the Spanish or Italian, no scanty languages ; much less, I think, could any one translate them into the Caribbee or Westoe tongues: and the Versura of the Romans, or Corbant of the Jews, have no words in other languages to answer them ; the reason whereof is plain, from what has been said (Book III, Chapter 5, 430). 
+
+There are no ideas more common and less compounded than the measures of time, extension, and weight ; and the Latin names, hora, pes, libra, are without difficulty rendered by the English names, hour, foot, and pound : but yet there is nothing more evident than that the ideas a Roman annexed to these Latin names, were very far different from those which an Englishman expresses by those English ones (Book III, Chapter 5, 430). 
