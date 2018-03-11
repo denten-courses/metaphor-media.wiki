@@ -1,0 +1,1 @@
+-creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary, it is questionable. 
