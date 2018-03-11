@@ -4,13 +4,6 @@ OED: A pattern or model, an exemplar; (also) a typical instance of something, an
 
 From class: A generalization made by induction. Finding a pattern or a commonality with a lot of different examples. It can be used to predict something. 
 
-
-
-
-
-Example: 
-
-
 **Quotes**
 Quintilian, Institutes of Oratory (95 CE), Vol II Book V, page 273: The method of argument chiefly used by Socrates was of this nature: when he had asked a number of questions to which his adversary could only agree, he finally inferred the conclusion of the problem under discussion from its resemblance to the points already conceded. This method is known as induction, and though it cannot be used in a set speech, it is usual in a speech to assume the which takes the form of a question in dialogue. 
 
@@ -26,11 +19,10 @@ De Copia (1512) by Erasmus Volume 24, page 608: If one quoted something done or 
 
 Friedrich Nietzsche, "On Truth and Lies in a Nonmoral Sense" (1873), page 83: Just as it is certain that one leaf is never totally the same as another, so it is certain that the concept “leaf” is formed by arbitrarily discarding these individual differences and by forgetting the distinguishing aspects.
 
-
 **Citations**
 Quintilian, H. E. Butler. “The institutio oratoria of Quintilian”. Cambridge, MA: Harvard University Press., London, UK: William Heinemann LTD,1953.
 
-
+Erasmus, Desiderius. “Literary and Educational Writings I”. Toronto, Canada: University of Toronto Press, 1978.
 
 Friedrich Nietzsche, Friedrich, Breazeale, Daniel. “On Truth and Lies in a Nonmoral Sense”.  New Jersey, USA: Humanities Press.
 
