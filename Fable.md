@@ -36,6 +36,14 @@ and reverent, the dolphin an enemy of the crocodile and a friend of man,that the
 
 > Orators make use of fables (585).
 
+### Étienne Bonnot de Condillac, Essay on the Origin of Human Knowledge 
+> Those who wished to prove the advantages of obeying the laws or of following the advice of the best informed had no simpler method than to imagine circumstantial facts of an event which they presented as being adverse or favorable, depending on their point of View, with the double advantage of instruction and persuasion. This is the origin of the apologue or fable. Its first aim was evidently instruction, and consequently the subjects were chosen from the most familiar things, closely related to the senses (182).
+
+### Bacon, Novum Organum
+> Yet it is not right to suffer our belief in true history to be diminished, because it is sometimes injured and violated by fables (67).
+
+
+
 
 # Examples
 ### Aristotle, Rhetoric
@@ -55,26 +63,15 @@ In the same way a wife who tries to recall her spouse from extravagance by abusi
 2. > As for using fables, they can be indicated by a single word, just as illustrative examples can, especially if the fable is well known. You could for example say: If the ignorant criticize your work and tear it to shreds, don't be upset. Those who know anything about the subject think highly of it. After all, the cock in Aesop's fable did not appreciate the jewel. Or this: One should not despise or disregard any enemy, however weak and humble, seeing that the eagle in Aesop's tale had to pay for scorning the beetle. Or this: Rely on your own achievements, not on the glory of your ancestors,or you may suffer the same fate as Aesop's crow (631).
 3. > Menenius Agrippa persuaded the Roman populace to abandon a most dangerous sedition by inventing for the occasion the fable of the parts of the body conspiring against the belly (632).
 
+### Bacon, Novum Organum
+1. > But we may well apply to them the fable of the old man, who bequeathed to his sons some gold buried in his garden, pretending not to know the exact spot, whereupon they worked diligently in digging the vineyard, and though they found no gold, the vintage was rendered more abundant by their labor (65).
+
+### Aesop's Fables (as referenced many times in each text)
+
+1. Database of Aesop's Fables: http://read.gov/aesop/001.html
+> The Hare & the Tortoise
+
+A Hare was making fun of the Tortoise one day for being so slow. "Do you ever get anywhere?" he asked with a mocking laugh. "Yes," replied the Tortoise, "and I get there sooner than you think. I'll run you a race and prove it." The Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed. So the Fox, who had consented to act as judge, marked the distance and started the runners off. The Hare was soon far out of sight, and to make the Tortoise feel very deeply how ridiculous it was for him to try a race with a Hare, he lay down beside the course to take a nap until the Tortoise should catch up. The Tortoise meanwhile kept going slowly but steadily, and, after a time, passed the place where the Hare was sleeping. But the Hare slept on very peacefully; and when at last he did wake up, the Tortoise was near the goal. The Hare now ran his swiftest, but he could not overtake the Tortoise in time.The race is not always to the swift.
 
 
 ## Synthesis
-Examples:
-http://read.gov/aesop/001.html
-
-Database of Aesop’s fables:
-The Hare & the Tortoise
-
-A Hare was making fun of the Tortoise one day for being so slow.
-
-"Do you ever get anywhere?" he asked with a mocking laugh.
-
-"Yes," replied the Tortoise, "and I get there sooner than you think. I'll run you a race and prove it."
-
-The Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed. So the Fox, who had consented to act as judge, marked the distance and started the runners off.
-
-The Hare was soon far out of sight, and to make the Tortoise feel very deeply how ridiculous it was for him to try a race with a Hare, he lay down beside the course to take a nap until the Tortoise should catch up.
-
-
-The Tortoise meanwhile kept going slowly but steadily, and, after a time, passed the place where the Hare was sleeping. But the Hare slept on very peacefully; and when at last he did wake up, the Tortoise was near the goal. The Hare now ran his swiftest, but he could not overtake the Tortoise in time.
-
-The race is not always to the swift.
