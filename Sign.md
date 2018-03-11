@@ -47,7 +47,7 @@ Locke pg. 397
 > Besides these names which stand for ideas, there be other words which men make use of, not to signify any idea, but the want or absence of some ideas simple or complex, or all ideas together; such as are _nihil_ in Latin, and in English, _ignorance_ and _barrenness_.
 
 Kant, Critique of Judgement pg. 249
-> Thus a monarchical state is represented by a living body, if it is governed by national laws, and by a mere machine (like a hand-mill) if governed by an individual absolute will ; but in both cases only _symbolically_. 
+> Thus a monarchical state is represented by a living body, if it is governed by national laws, and by a mere machine (like a hand-mill) if governed by an individual absolute will; but in both cases only _symbolically_. 
 
 ## SYNTHESIS
 
