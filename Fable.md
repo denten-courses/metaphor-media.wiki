@@ -2,7 +2,7 @@
 
 # Definitions
 ### Dictionary.com
-A short tale to teach a moral lesson, often with animals or inanimate objects as characters; apologue: 
+A short tale to teach a moral lesson, often with animals or inanimate objects as characters.
 
 ### Oxford English Dictionary
 A fictitious narrative or statement; a story not founded on fact.
@@ -71,7 +71,7 @@ A Hare was making fun of the Tortoise one day for being so slow. "Do you ever ge
 
 ## Synthesis
 
-Fables are typically defined as concise, straightforward narratives which utilize animals or nature to achieve a particular moral or instructive purpose. Most texts we read can agree upon this point that each fable is a vivid, attractive, and illustrative way to demonstrate a key moral point. Yet, what I found so interesting upon further research into each of our texts, is that the use of a fable is proposed to have further effects: that of deception, persuasion, and historical storytelling.
+Fables are typically defined as concise, straightforward narratives which utilize animals or nature to achieve a particular moral or instructive purpose. Most texts we read can agree upon this point that each fable is a vivid, attractive, and illustrative way to demonstrate a key moral point. Yet, what I found so interesting upon further research into each of our texts, is that fables can also be used for the purpose of deception, persuasion, and historical storytelling.
 
 Aristotle in "Rhetoric" reiterates the use of animals within fables in the stag, horse, and man narrative, but he also elaborates upon the more complex rhetorical purposes due to its inventive origins and oratorical use. For Aristotle, the basis of each fable is inventive creativity, but he suggests that it is easier to invent rather than to state a factual truth; as such, he draws an inherent distinction between truth and the false imagination of fables. Augustine pushes this argument further by suggesting that the invention of these fables is based on lies, pleasure, and faulty human devices--establishing a negative connotation of fables. 
 
