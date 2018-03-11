@@ -1,6 +1,4 @@
-Giselle Valdez
-
-
+### Giselle Valdez
 
 # Definitions
 ### Dictionary.com
@@ -12,9 +10,19 @@ A fiction invented to deceive; a fabrication, falsehood.
 
 #  Quotes
 ### Aristotle, Rhetoric
-> Fables are suitable for public speak- ing, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy ; and this is easy if one studies philosophy." Thus,while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past. (277)
+> Fables are suitable for public speaking, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy; Thus,while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past. (277)
 
+### Augustine, On Christian Doctrine
+> Finally, the thousands of fables and fictions, in whose lies men take delight, are human devices, and nothing is to be considered more peculiarly man's own and derived from himself than anything that is false and lying (63).
 
+> The fables of the poets, which are but fictitious creations and things devised for the pleasure of minds (278).
+
+### Giambattista Vico's The New Science
+> It follows that the first science to be learned should be mythology or the interpretation of fables; for, as we shall see, all the histories of the gentiles have their beginnings in fables, which were the first histories of the gentile nations. By such a method the beginnings of the sciences as well as of the nations are to be dis- covered, for they sprang from the nations and from no other source. This is the proper starting-point for universal history, which all scholars say is defective in its beginnings (55).
+>For they have been misled by the fable that the Law of the Twelve Tables came from free Athens to set up popular liberty in Rome, whereas these two laws declare it to have been set up at home by the natural customs of the Romans themselves (39).
+> We inquire into the reasons why the philosophers later had such a desire to recover the wisdom of the ancients, as well as into the occasions the fables provided them for bestirring themselves to meditate lofty things in philosophy, and into the opportunities they had for reading their own hidden wisdom into the fables (44).
+> The true poetic allegories which gave the fables univocal rather than analogous
+meanings for various particulars comprised under their poetic genera. They were therefore called diversiloquid, that is, expressions comprising in one general concept various species of men, deeds, or things (67).
 
 
 # Examples
@@ -23,6 +31,11 @@ A fiction invented to deceive; a fabrication, falsehood.
  1. > A fable, to give an example, is that of Stesichorus concerning Phalaris, For Stesichorus, when the people of Himera had chosen Phalaris dictator and were on the point of giving him a body-guard, after many arguments related a fable to them : "A horse was in sole occupation of a meadow. A stag having come and done much damage to the pasture, the horse, wishing to avenge himself on the stag, asked a man whether he could help him to punish the stag. The man consented, on condition that the horse submitted to the bit and allowed him to mount him javelins in hand. The horse agreed to the terms and the man mounted him, but instead of obtaining vengeance on the stag, the horse from that timeb ecame the man's slave. So then," said he, " do you take care lest, in your desire to avenge your- selves on the enemy, you be treated like the horse. You already have the bit, since you have chosen a dictator ; if you give him a body-guard and allow him to mount you, you will at once be the slaves of Phalaris``." (275)
 2.  > Aesop, when defending at Samos a demagogue who was being tried for his life, related the following anecdote. "A fox, while crossing a river, was driven into a ravine. Being unable to get out, she was for a long time in sore distress, and a number of dog-fleas clung to her skin. A hedgehog, wandering about, saw her and, moved with com- passion, asked her if he should remove the fleas. The fox refused and when the hedgehog asked the reason, she answered,'They are already full of reason and draw little blood ; but if you take them away, others will come that are hungry and will drain what remains to me.' You in like manner, O Samians, will suffer no more harm from this man, for he is wealthy ; but if you put him to death, others will come who are poor, who will steal and squander your public funds." (277)
 
+### Giambattista Vico's The New Science
+>[One of these giants, Prometheus, steals fire from the sun. Year of the world 1856.]
+From this fable we perceive that Heaven reigned on earth, when it was believed to be no higher than the mountain tops, according to the vulgar tradition that also tells that it left great and numerous benefits to the human race (59).
+> In this fashion the first theological poets created the first divine
+fable, the greatest they ever created: that of Jove, king and father of men and gods, in the act of hurling the lightning bolt; an image so popular, disturbing and instructive that its creators themselves believed in it, and feared, revered and worshiped it (130).
 
 
 ## Synthesis
