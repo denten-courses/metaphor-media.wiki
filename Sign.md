@@ -1,7 +1,6 @@
 ## QUOTES
 Erasmus, De Copia pg. 332
 > Signification is description of something by indicating the signs that accompany it.
-Erasmus. Literary and Educational Writings I. Toronto, Ontario, CA: University of Toronto Press, 1978.
 
 Vico, the New Science pg. 114
 > the first language in the first mute times of the nations must have begun with signs, whether gestures or physical objects, which had natural relations to the ideas [to be expressed].
