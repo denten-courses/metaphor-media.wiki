@@ -58,11 +58,17 @@ For is it not at least as proper and significant to say, _passage is a motion fr
 
 _Whereof the intranslatable Words of divers Languages are a Proof_. Nay, if we look a little more nearly into this matter, and exactly compare different languages, we shall find, that, though they have words which in translations and dictionaries are supposed to answer one another, yet there is scarce one of ten amongst the names of complex ideas, especially of mixed modes, that stands for the same precise idea, which the word does that in dictionaries it is rendered by...we shall find this much more so in the names of more abstract and compounded ideas, such as are the greatest part of those which make up moral discourses; whose names, when men come curiously to compare with those they are **translated** into, in other languages, they will find very few of them exactly to correspond in the whole extent of their significations (Book III, Chapter 5, 430).
 
-### Dennis Diderot, _Letter on the Blind_
+### Diderot, _Letter on the Blind_
 We have made them for our eyes in the alphabet, and for our ears in articulate sounds ; but we have none for the sense of touch, although there is a way of speaking to this sense and of obtaining its responses. For lack of this **language**, there is no communication between us and those born deaf, blind, and mute...Is not this language, madam, as good as another? ...a clear and precise language of touch (89-90).
 
+### Buck*, _The Metaphor: A Study in the Psychology of Rhetoric_
+(*Note: Buck does not contribute directly to the discussion of "foreignness" and "strangeness" of languages, but she is in conversation with Aristotle and Cicero, who I quoted at the beginning of this dictionary entry page. Her position goes against those of the ancients.)
 
+Let us turn, however, to Cicero's first theory. As stated, it seems to imply that the novelty or remoteness of the images aroused by the metaphor accounts for the pleasure derived. It is more than probable that this conception was obtained from Aristotle, who notes " an air of strangeness " as conveyed by metaphor, having previously stated that "it is proper to invest the language with a **foreign** air, as we all admire anything which is out of the way, and there is a certain pleasure in the object of wonder." **This theory has not found favor with the modern rhetoricians; but it deserves recognition**, as bearing some relation to the hypothesis last discussed (55-6).
 
+**The air of strangeness**, observed by Aristotle, is not, as Cicero seems to think, derived from the remoteness of the images concerned, but rather from the novelty of their origin and relationship. This is but saying once more that the mind traverses new country under the spur of metaphor. But just why this should be pleasurable belongs to the inquiry which has been deferred (56).
+
+V. Metaphor is pleasurable to the reader, not, as we have been told, because it is a concise expression of thought, nor because it brings images before the mind, **nor because it communicates "an air of strangeness,"** nor because it economizes the reader's mental energy, nor yet because it has a generally stimulating effect, but because it incites the reader to reconstruct the mental process by which it came into being, and thus sets up in him an activity which, being both harmonious and varied, satisfies the demands of the physical organism for nicely adjusted, symmetrical, free yet unified exercise (69).
 
 
 
