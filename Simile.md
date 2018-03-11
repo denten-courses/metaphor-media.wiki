@@ -1,6 +1,7 @@
 ## Definitions: 
 
-Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 367. “the simile also is a metaphor; for there is very little difference. When the poet says of Achilles ‘he rushed on like a lion,’ it is a simile; if he says, ‘a lion, he rushed on,’ it is a metaphor; for because both are courageous, he transfers the sense and calls Achilles a lion. The simile is also useful in prose, but should be less frequently used, for there is something poetical about it. Similes must be used like metaphors, which only differ in the manner stated.” 
+Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 367. 
+> the simile also is a metaphor; for there is very little difference. When the poet says of Achilles ‘he rushed on like a lion,’ it is a simile; if he says, ‘a lion, he rushed on,’ it is a metaphor; for because both are courageous, he transfers the sense and calls Achilles a lion. The simile is also useful in prose, but should be less frequently used, for there is something poetical about it. Similes must be used like metaphors, which only differ in the manner stated. 
 
 Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 397. “The similes of the poets also have the same effect [as metaphors]; wherefore, if they are well constructed, an impression of smartness is produced. For the simile, as we have said, is a metaphor differing only by the addition of a word, wherefore it is less pleasant because it is longer; it does not say that this is that, so that the mind does not even examine this.” 
 
