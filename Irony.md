@@ -10,7 +10,10 @@ Cicero; Watson; _Oratory and Orators_, Harper and Brothers, LXVI 162.
   
 Quintilian; _Institutes of Oratory_, Book IX, ch III.
 > I have found some who speak of irony as dissimulation, but, in view of the fact that this latter name [p. 401] does not cover the whole range of this figure, I shall follow my general rule and rest content with the Greek term. Irony involving a figure does not differ from the irony which is a trope, as far as its genus is concerned, since in both cases we understand something which is the opposite of what is actually said; on the other hand, a careful consideration of the species of irony will soon reveal the fact that they differ.  
-  
+
+Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.
+> ...and puts it back together in an ironic fashion, pairing the most alien things and separating the closest...  
+
 # Examples  
    
 Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
@@ -21,8 +24,5 @@ Erasmus; _De Copia_, Book I, 32.
 
 Kant; J. H. Bernard; _Critique of Judgement_, Macmillan and Co, 1941. xl.
 > "Kant seems," says Goethe, "to have woven a certain element of irony into his method. For, while at one time he seemed to be bent on limiting our faculties of knowledge in the narrowest way, at another time he pointed, as it were with a side gesture, beyond the limits which he himself and drawn."
-
-Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.
-> ...and puts it back together in an ironic fashion, pairing the most alien things and separating the closest...
 
 # Synthesis  
