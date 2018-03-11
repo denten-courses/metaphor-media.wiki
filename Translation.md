@@ -58,6 +58,9 @@ For is it not at least as proper and significant to say, _passage is a motion fr
 
 _Whereof the intranslatable Words of divers Languages are a Proof_. Nay, if we look a little more nearly into this matter, and exactly compare different languages, we shall find, that, though they have words which in translations and dictionaries are supposed to answer one another, yet there is scarce one of ten amongst the names of complex ideas, especially of mixed modes, that stands for the same precise idea, which the word does that in dictionaries it is rendered by...we shall find this much more so in the names of more abstract and compounded ideas, such as are the greatest part of those which make up moral discourses; whose names, when men come curiously to compare with those they are **translated** into, in other languages, they will find very few of them exactly to correspond in the whole extent of their significations (Book III, Chapter 5, 430).
 
+### Dennis Diderot, _Letter on the Blind_
+We have made them for our eyes in the alphabet, and for our ears in articulate sounds ; but we have none for the sense of touch, although there is a way of speaking to this sense and of obtaining its responses. For lack of this **language**, there is no communication between us and those born deaf, blind, and mute...Is not this language, madam, as good as another? ...a clear and precise language of touch (89-90).
+
 
 
 
@@ -101,5 +104,5 @@ The terms of our law, which are not empty sounds, will hardly find words that an
 
 There are no ideas more common and less compounded than the measures of time, extension, and weight ; and the Latin names, hora, pes, libra, are without difficulty rendered by the English names, hour, foot, and pound : but yet there is nothing more evident than that the ideas a Roman annexed to these Latin names, were very far different from those which an Englishman expresses by those English ones (Book III, Chapter 5, 430). 
 
-### Johann Gottfried von Herder, Sculpture
+### Johann Gottfried von Herder, _Sculpture_
 Even the rays of the sun became in his optics fine tangible rods. The image which they produced upon a visible surface meant nothing to him; he considered it an ancillary concept derived from a **foreign** sense, from another world. The most difficult problem in geometry, the construction of bodies as a whole, was easy for him to demonstrate; but the easiest and most intuitive task for the sighted, the representation of figures upon a surface, was for him the most difficult. Here he had to build upon concepts that were **foreign** and intangible for him, and he had to speak to the sighted as if they were blind (Part I, 34). 
