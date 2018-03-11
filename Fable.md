@@ -2,7 +2,7 @@
 
 # Definitions
 ### Dictionary.com
-a short tale to teach a moral lesson, often with animals or inanimate objects as characters; apologue: 
+A short tale to teach a moral lesson, often with animals or inanimate objects as characters; apologue: 
 
 ### Oxford English Dictionary
 A fictitious narrative or statement; a story not founded on fact.
@@ -10,7 +10,7 @@ A fiction invented to deceive; a fabrication, falsehood.
 
 #  Quotes
 ### Aristotle, Rhetoric
-> Fables are suitable for public speaking, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy; Thus,while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past. (277)
+> Fables are suitable for public speaking, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy; Thus,while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past (277).
 
 ### Augustine, On Christian Doctrine
 > Finally, the thousands of fables and fictions, in whose lies men take delight, are human devices, and nothing is to be considered more peculiarly man's own and derived from himself than anything that is false and lying (63).
@@ -44,9 +44,9 @@ and reverent, the dolphin an enemy of the crocodile and a friend of man,that the
 
 # Examples
 ### Aristotle, Rhetoric
-> There are two kinds of examples ; namely, one which consists in relating things that have happened before,and another in inventing them oneself. The latter are subdivided into comparisons or fables, such as those of Aesop and the Libyan." (273).
+> There are two kinds of examples ; namely, one which consists in relating things that have happened before,and another in inventing them oneself. The latter are subdivided into comparisons or fables, such as those of Aesop and the Libyan (273).
  1. > A fable, to give an example, is that of Stesichorus concerning Phalaris, For Stesichorus, when the people of Himera had chosen Phalaris dictator and were on the point of giving him a body-guard, after many arguments related a fable to them : "A horse was in sole occupation of a meadow. A stag having come and done much damage to the pasture, the horse, wishing to avenge himself on the stag, asked a man whether he could help him to punish the stag. The man consented, on condition that the horse submitted to the bit and allowed him to mount him javelins in hand. The horse agreed to the terms and the man mounted him, but instead of obtaining vengeance on the stag, the horse from that time became the man's slave. So then," said he, " do you take care lest, in your desire to avenge yourselves on the enemy, you be treated like the horse. You already have the bit, since you have chosen a dictator ; if you give him a body-guard and allow him to mount you, you will at once be the slaves of Phalaris`" (275).
-2.  > Aesop, when defending at Samos a demagogue who was being tried for his life, related the following anecdote. "A fox, while crossing a river, was driven into a ravine. Being unable to get out, she was for a long time in sore distress, and a number of dog-fleas clung to her skin. A hedgehog, wandering about, saw her and, moved with com- passion, asked her if he should remove the fleas. The fox refused and when the hedgehog asked the reason, she answered,'They are already full of reason and draw little blood ; but if you take them away, others will come that are hungry and will drain what remains to me.' You in like manner, O Samians, will suffer no more harm from this man, for he is wealthy ; but if you put him to death, others will come who are poor, who will steal and squander your public funds." (277)
+2.  > Aesop, when defending at Samos a demagogue who was being tried for his life, related the following anecdote. "A fox, while crossing a river, was driven into a ravine. Being unable to get out, she was for a long time in sore distress, and a number of dog-fleas clung to her skin. A hedgehog, wandering about, saw her and, moved with com- passion, asked her if he should remove the fleas. The fox refused and when the hedgehog asked the reason, she answered,'They are already full of reason and draw little blood ; but if you take them away, others will come that are hungry and will drain what remains to me.' You in like manner, O Samians, will suffer no more harm from this man, for he is wealthy ; but if you put him to death, others will come who are poor, who will steal and squander your public funds (277).
 
 ### Giambattista Vico's The New Science
 1. >[One of these giants, Prometheus, steals fire from the sun. Year of the world 1856.]
@@ -77,7 +77,15 @@ Aristotle in "Rhetoric" reiterates the use of animals within fables in the stag,
 
 This negative deceptive purpose of fables continues in the discussion of its historical use. Vico demonstrates how each culture utilized fables to tell the history of their nation; for example, the first fable of Jove or God creating the world. The first science was then in deciphering these fables of genesis. Yet, he suggests that these fables were "defective in its beginnings" meaning that they were not accurate or truthful--a truth reiterated by Bacon who states that history is "injured by fables." To them, fables are misleading versions of truth, due to the fact that each necessitate interpretation in order to decipher their meaning and these interpretations may be faulty. 
 
-In addition to its historical / deceptive purposes, fables also serve as a means of persuasion. Aristotle states that fables were ideal for oratorical speeches, as they served a similar function to an analogy. Erasmus too agrees that the use of fables can be quite convincing, as demonstrated when Meneius Agrippa was able to convince the Roman populace to not commit sedition just by utilizing a fable in his speech. I would suggest that perhaps fables are so persuasive because they are extremely accessible. For as described by Vico, fables possess a high level of universality and univocality--they unite us in the sense that many of us can relate to the lessons within each. When we read a fable, we are entertained by the vivid narrative while having the opportunity to discern their meaning and apply it accordingly to our own lives--which is why fables can be utilized for such a wide variety of purposes such as inventive storytelling, deception, and persuasion. 
+In addition to its historical / deceptive purposes, fables also serve as a means of persuasion. Aristotle states that fables were ideal for oratorical speeches, as they served a similar function to an analogy. Erasmus too agrees that the use of fables can be quite convincing, as demonstrated when Meneius Agrippa was able to convince the Roman populace to not commit sedition just by utilizing a fable in his speech. I would suggest that perhaps fables are so persuasive because they are extremely accessible. For as described by Vico, fables possess a high level of universality and univocality--they unite us because many of us can relate to the lessons within each. When we read a fable, we are entertained by the vivid narrative while having the opportunity to discern their meaning and apply it accordingly to our own lives--which is why fables can be utilized for such a wide variety of purposes such as inventive storytelling, deception, and persuasion. 
 
 
-## Citations
+## Chicago Citations
+1. Aristotle. The Art of Rhetoric, London: The LOEB Classical Library, 4 BCE.
+2. Augustine. On Christian Doctrine, London: Hamilton, Adams, & Co, 4 BCE.
+3. Vico, Giambattista. The New Science, Ithaca: Cornell University Press, 1725.
+4. Erasmus, De Copia, Toronto: University of Toronto Press, 1512. 
+5. Condillac, Étienne Bonnot de. Essay on the Origin of Human Knowledge, 1746.
+6. Bacon, Francis Bacon. The New Organon, 1620. 
+7. Aesop, "Aesop's Fables." Library of Congress. http://read.gov/aesop/001.html. 
+
