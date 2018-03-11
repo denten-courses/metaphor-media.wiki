@@ -12,3 +12,9 @@ Friedrich Nietzsche, "On Truth and Lies in a Nonmoral Sense" (1873), page 83: a 
 
 Examples:
 Friedrich Nietzsche, "On Truth and Lies in a Nonmoral Sense" (1873), page 83: Just as it is certain that one leaf is never totally the same as another, so it is certain that the concept “leaf” is formed by arbitrarily discarding these individual differences and by forgetting the distinguishing aspects.
+
+
+**CITATIONS**
+Quintilian, H. E. Butler. “The institutio oratoria of Quintilian”. Cambridge, MA: Harvard University Press., London, UK: William Heinemann LTD,1953.
+
+Friedrich Nietzsche, Friedrich, Breazeale, Daniel. “On Truth and Lies in a Nonmoral Sense”.  New Jersey, USA: Humanities Press.
