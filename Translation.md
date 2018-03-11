@@ -35,6 +35,12 @@ Another kind of variation is provided by metaphor, for which the Latin term is *
 
 Variety is also provided by onomatopoeia or word-making...I really do not see why we should be afraid to resort to this procedure if ever our sentence requires it...Plautus was not afraid of using _vulpinari_, 'play the fox,' **translating** the Greek..._laureati_ 'laurel-decked' _nummati_ 'moneyed,' _scutati_ 'shield-bearing'... All the same I think we should sometimes be venturesome, especially in verse and in **translating** from the Greek. We can certainly make bold use of forms already in authors of the right sort, nor should we consider harsh or obsolete any word that occurs in a reputable writer. Here I totally disagree with those who wince at any word they have not actually found in Cicero, as if it were a barbarism (337-8).
 
+### Vico, _The New Science_
+How is it that there are as many different vulgar tongues as there are peoples? ...the peoples have certainly by diversity of climates acquired different natures, from which have sprung as many different customs, so from their different natures and customs as many **different languages** have arisen. For by virtue of the aforesaid diversity of their natures they have regarded the same utilities or necessities of human life from different points of view, and there have thus arisen so many national customs, for the most part differing from one another and at times contrary to each other; so and not otherwise there have arisen as many different languages as there are nations (Book II, Section II, Chapter 445, 133). 
+
+
+
+
 ### Condillac
 ...it rarely occurred that terms in two different languages showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (167).
 
@@ -75,3 +81,7 @@ It has been taken, however, in that passage to the Corinthians, where the apostl
 There are many other words which have found their way in, together with the things they name, from barbarian nations to the Greeks, and from the Greeks to us, such as _sinapi, piper, zinziber_ [mustard, pepper, ginger], etc (315).
 
 Plautus was not afraid of using _vulpinari_, 'play the fox,' **translating** the Greek..._laureati_ 'laurel-decked' _nummati_ 'moneyed,' _scutati_ 'shield-bearing'... (337-8).
+
+### Vico, _The New Science_
+An evident confirmation of this is found in the proverbs, which are maxims of human life, the same in substance but expressed from as many points of view as there are or have been different nations, as has been noted in the Axioms [161]. Thus the same heroic origins, preserved in brief in the vulgar tongues, have given rise to the phenomenon so astonishing to biblical critics: that the names of the same kings appear in one form in sacred and in another in profane history. The reason is that the one perchance considers men with regard to their appearance or power, the other with regard to their customs, undertakings, or whatever else it may have been. In the same way we still find the cities of Hungary given one name by the Hungarians, another by the Greeks, another by the Germans, another by the Turks. The German language, which is a living heroic language, transforms almost all names from foreign languages into its own. We may conjecture that the Latins and Greeks did the same when we find them discussing so many barbarian matters with Greek and Latin elegance (Book II, Section II, Chapter 445, 133). 
+
