@@ -1,4 +1,4 @@
-**Quotes: **
+**Quotes:** 
 “They studied the oddest properties of beings in order to draw intricate and delicate allusions, with the effect that the fable was gradually changed into parable, and finally made so mysterious that a mere enigma was all that remained.”^1 
 
 **Example:**
@@ -8,6 +8,7 @@
 The authors are describing parables as similar to fables. However, there is a mysterious quality to parables that need to be solved. 
 
 **Citations:**
+
 [1] Etienne Bonnot De Condillac, Essay on the Origin of Human Knowledge , vol. Part II, Section 8-15 (1746), 182.
    *Note: No publisher information available from the canvas PDF 
 [2] Augustine, On Christian Doctrine, vol. Book III (~400CE), 99.
