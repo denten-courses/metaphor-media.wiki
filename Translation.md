@@ -38,11 +38,12 @@ Variety is also provided by onomatopoeia or word-making...I really do not see wh
 ### Vico, _The New Science_
 How is it that there are as many different vulgar tongues as there are peoples? ...the peoples have certainly by diversity of climates acquired different natures, from which have sprung as many different customs, so from their different natures and customs as many **different languages** have arisen. For by virtue of the aforesaid diversity of their natures they have regarded the same utilities or necessities of human life from different points of view, and there have thus arisen so many national customs, for the most part differing from one another and at times contrary to each other; so and not otherwise there have arisen as many different languages as there are nations (Book II, Section II, Chapter 445, 133). 
 
+### Condillac, _Essay on the Origin of Human Knowledge_
+...it rarely occurred that terms in two **different languages** showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (Part II, Section 10, 167).
 
+I have no doubt there will be disagreement about what I have been saying on the character of languages...[the character] can be more or less pervasive; that depends on the number and variety of accepted expressions and on the analogy which provides the means of inventing them according to need. No one has the power to change this character entirely. The moment we no longer stay close to that character, we speak a **foreign language** and cease to be understood (Part II, Section 15, 194-5).
 
-
-### Condillac
-...it rarely occurred that terms in two different languages showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (167).
+Of all writers, it is with poets that the genius of languages finds its strongest expression. This is the source of the difficulty of **translating** the poets, which is such that it is often easier for a man of talent to surpass than to equal them (Part II, Section 15, 195).
 
 ### Hobbes
 But all this language gotten, and augmented by _Adam_ and his posterity, was again lost at the tower of _Babel_, when by teh hand of God, every man was stricken for his rebellion, with an oblivion of his former language. And being hereby forced to disperse themselves into severall parts of the world, it must needs be, that the diversity of Tongues that now is...(14).
@@ -85,3 +86,5 @@ Plautus was not afraid of using _vulpinari_, 'play the fox,' **translating** the
 ### Vico, _The New Science_
 An evident confirmation of this is found in the proverbs, which are maxims of human life, the same in substance but expressed from as many points of view as there are or have been different nations, as has been noted in the Axioms [161]. Thus the same heroic origins, preserved in brief in the vulgar tongues, have given rise to the phenomenon so astonishing to biblical critics: that the names of the same kings appear in one form in sacred and in another in profane history. The reason is that the one perchance considers men with regard to their appearance or power, the other with regard to their customs, undertakings, or whatever else it may have been. In the same way we still find the cities of Hungary given one name by the Hungarians, another by the Greeks, another by the Germans, another by the Turks. The German language, which is a living heroic language, transforms almost all names from foreign languages into its own. We may conjecture that the Latins and Greeks did the same when we find them discussing so many barbarian matters with Greek and Latin elegance (Book II, Section II, Chapter 445, 133). 
 
+### Condillac, _Essay on the Origin of Human Knowledge_
+Strictly speaking, one can even say that it is impossible to give **good translations** of poetry, for the reasons that prove that two languages cannot have the same character also prove that the same thoughts can rarely be expressed in both with the same beauties (Part II, Section 15, 195).
