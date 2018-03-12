@@ -1,16 +1,18 @@
 ## Quotes
-### Figure as "Form"
-> Deception, flattering, lying, deluding, talking behind the back, putting up a false front, living in borrowed splendor, wearing a mask, hiding behind convention, playing a role for others and for oneself -- in short, a continuous fluttering around the solitary flame of vanity -- is so much the rule and the law among men that there is almost nothing which is less comprehensible than how an honest and pure drive for truth could have arisen among them. They are deeply immersed in illusions and in dream images; their eyes merely glide over the surface of things and see **"forms"**. (80, On truth and lies...)
+### On Figurative Language
+In our readings, "figure" in general refers generically to some language that stand in the place of another
+(figurative language), be it metaphor, simile, etc. 
 
-> To begin with, a nerve stimulus is transferred into an image: first metaphor. The image, in turn, is imitated in a sound: second metaphor. ... One can imagine a man who is totally deaf and has never had a sensation of sound and music. Perhaps such a person will gaze with astonishment at Chladni's sound figures.(82)
+> Here the situations to which he naively applied the same term, seeing them as undistinguished, have grown apart; and
+lo, his simple speech has become a figure! (17, The metaphor)
 
-> [We] believe that we know something about the things themselves when we speak of trees, colors, snow, and flowers; and yet we possess nothing but metaphors for things. (83)
+> Acquiescing in the theory of rhetoric that the metaphor is an expression not necessarily of the speaker's own vision of things, but of his desire to make other people see them in a certain way, the "practical man" is straightway seized with a distrust of the **figure**, amounting almost to fear. He regards metaphors much as the old saints regarded women as charming snares, in which he may too easily be entangled. (30, On metaphor)
 
-> We obtain the concept, as we do the form, by overlooking what is individual and actual. (83)
+> This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95, On Christine Doctrine)
 
 
-### Figurative Language
-This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95, On Christine Doctrine)
+Mr. Arlo Bates declares explicitly: "The object of using figures is to add clearness, or force or elegance—or all of these—to the presentation of an idea. Constantly it happens that, by declaring that an unknown thing is like some known thing, the writer enables the reader to form an idea of it as it is Figures are used to increase the
+lucidity of style." (25, The metaphor)
 
 ### Figure - "Shape"
 The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two figures partaking of the same real essence of a circle should have different properties. 
@@ -22,6 +24,27 @@ For were there now no circle existing any where in the world (as perhaps that fi
 Thus the word statue may be explained to a blind man by other words, when picture cannot ; his senses having given him the
 idea of figure, but not of colors, which therefore words cannot excite in him. 
 
+### Figure as "Form"
+> Deception, flattering, lying, deluding, talking behind the back, putting up a false front, living in borrowed splendor, wearing a mask, hiding behind convention, playing a role for others and for oneself -- in short, a continuous fluttering around the solitary flame of vanity -- is so much the rule and the law among men that there is almost nothing which is less comprehensible than how an honest and pure drive for truth could have arisen among them. They are deeply immersed in illusions and in dream images; their eyes merely glide over the surface of things and see **"forms"**. (80, On truth and lies...)
+
+> To begin with, a nerve stimulus is transferred into an image: first metaphor. The image, in turn, is imitated in a sound: second metaphor. ... One can imagine a man who is totally deaf and has never had a sensation of sound and music. Perhaps such a person will gaze with astonishment at Chladni's sound figures.(82)
+
+> [We] believe that we know something about the things themselves when we speak of trees, colors, snow, and flowers; and yet we possess nothing but metaphors for things. (83)
+
+> We obtain the concept, as we do the form, by overlooking what is individual and actual. (83)
+
+> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37, On Metaphor)
+
 
 ## Examples
+> Our conclusions, then, as to the relationship between metaphor  and simile must be quite contrary to those commonly held by the rhetoricians. The simile is not the earlier figure, transformed into metaphor by the simple device of cutting out the connective "as" or "like": but it is a stage later than metaphor in the process of developing a vague sensuous impression into the clear-cut judgment upon a given situation. The relation between these figures is more than merely verbal. It is a fundamental relationship of thought. (40, On metaphor)
+
+> Thus the traveller putting his luggage and provisions on board and old age stowing away a stock of good works upon which to support itself through the ordeal of death are firmly spliced together and presented to the reader as a figure. (62, on metaphor)
+
+
+> If expression takes place just at the moment when the two prime elements in the figure are beginning to
+disclose themselves, we have the poetic metaphor. (68, On metaphor)
+
+> There may be a resemblance between these two things, but it is not a resemblance sufficiently obvious ever to have presented itself to the writer as total identity. It had to be sought for specifically in order that two objects might be united in a figure. And the result of thus uniting them is not metaphor, but conceit. (63, on metaphor)
+
 ## Synthesis
