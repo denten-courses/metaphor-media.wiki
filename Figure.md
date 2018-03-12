@@ -14,22 +14,29 @@ lucidity of style." (25) <sup>[1](#footnote1)</sup>
 > This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95) <sup>[2](#footnote1)</sup>
  
 
+### Figure - "Shape", "Image", that which is not real
+"Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
+> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37) <sup>[1](#footnote1)</sup>
 
-
-### Figure - "Shape", "Image"
-In Sculpture, "figure" typically alludes to a drawn image. Here, a distinction between form and figure is made. In such a way, one can think of a figure as a metaphor for an object's form.
-> The rounded form becomes a mere figure, the statue a flat engraving. Sight gives us dreams, touch gives us truth. (38, Sculpture)
-
-
-In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. 
+In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. He is one of the first authors we've read that discusses the idea of our realities relative to the words we use, so I felt that his quotes which made use of the word 'figure' were important, though 'figure' may be used differently.
  
-> The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two figures partaking of the same real essence of a circle should have different properties. 
+> The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two **figures** partaking of the same real essence of a circle should have different properties. (416) <sup>[3](#footnote3)</sup>
 
-> Essences being thus distinguished into nominal and real, we may farther observe, that in the species of simple ideas and modes, they are always the same ; but in substances always quite different. Thus a figure including a space between three lines, is the real as well as nominal essence of a triangle ; it being not only the abstract idea to which the general name is annexed, but the very essentia or being of the thing itself, that foundation from which all its properties flow, and to which they are all inseparably annexed. (416 - 417, An Essay on Human Understanding)
+> Essences being thus distinguished into nominal and real, we may farther observe, that in the species of simple ideas and modes, they are always the same ; but in substances always quite different. Thus a **figure** including a space between three lines, is the real as well as nominal essence of a triangle ; it being not only the abstract idea to which the general name is annexed, but the very essentia or being of the thing itself, that foundation from which all its properties flow, and to which they are all inseparably annexed. (416 - 417) <sup>[3](#footnote3)</sup>
 
-> For were there now no circle existing any where in the world (as perhaps that figure exists not any where exactly marked out) yet the idea annexed to that name would not cease to be what it is; nor cease to be as a pattern to determine which of the particular figures we meet with have or have not a right to the name circle, and so to show which of them, by having that essence, was of that species. (417-418)
+> For were there now no circle existing any where in the world (as perhaps that **figure** exists not any where exactly marked out) yet the idea annexed to that name would not cease to be what it is; nor cease to be as a pattern to determine which of the particular figures we meet with have or have not a right to the name circle, and so to show which of them, by having that essence, was of that species. (417-418) <sup>[3](#footnote3)</sup>
 
-> Thus the word statue may be explained to a blind man by other words, when picture cannot ; his senses having given him the idea of figure, but not of colors, which therefore words cannot excite in him. 
+> Thus the word statue may be explained to a blind man by other words, when picture cannot; his senses having given him the idea of **figure**, but not of colors, which therefore words cannot excite in him. (422) <sup>[3](#footnote3)</sup>
+
+Interesting to note, while in the above "figure" seems to refer to the physical form of something, in _Sculpture_, "figure" typically alludes to a drawn image. Here, a distinction between form and figure is made. However, there is a reoccurring theme that the "figure" is an incomplete truth:
+
+> He was taught to distinguish, to recognize visually, what he had previously known through touch, to transform figures into bodies and bodies into figures. (34) <sup>[4](#footnote4)</sup>
+
+> Every object reveals just so much of itself to me as the mirror before me reveals of myself, that is, the **figure**, the frontal aspect. In order to know that I am more than this I must employ my other senses, or deduce that there is more by means of ideas. (36) <sup>[4](#footnote4)</sup>
+
+> The rounded form becomes a mere **figure**, the statue a flat engraving. Sight gives us dreams, touch gives us truth. (38) <sup>[4](#footnote4)</sup>
+
+
 
 ### "Form"
 Nietzsche similarly makes a distinction between the names we give an object and its actual essence. However, for him, the "figure" is not the reality.
@@ -42,7 +49,6 @@ Nietzsche similarly makes a distinction between the names we give an object and 
 
 > We obtain the concept, as we do the form, by overlooking what is individual and actual. (83)
 
-> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37) <sup>[1](#footnote1)</sup>
 
 
 
@@ -64,3 +70,7 @@ disclose themselves, we have the **poetic metaphor**. (68) <sup>[1](#footnote1)<
 <a name="footnote1">1</a>. Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
 
 <a name="footnote2">2</a>. Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
+
+<a name="footnote3">3</a> Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
+
+<a name="footnote4">4</a> Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
