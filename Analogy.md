@@ -15,5 +15,8 @@ Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons,
 Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) lxv.
 > Similitude of course can be misleading, because it is only analogy. Erasmus is fond of suggesting or affirming that as a is to b, c is to d. The relation of a to b may be a fact, but in the relation of c to d there's many a slip. Rhetorically, though, if not always logically, the device can be pleasing and persuasive; sometimes it has powerful emotional effect in a particular context: As flies to wanton boys are we to th' gods: They kill us for their sport. (<- King Lear - Shakespeare)
 
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 338.
+> Other verbs in -turire that we use are cacaturire, micturire, esurire 'to want to evacuate the bowels, to make water, to eat.' Why should we not use other similar forms created by analogy: dormiturire, scripturire, proscripturire, dicturire, bellaturire, nupturire 'want to sleep, write, have a proscription, speak, fight, get married'?  
+
 ## Examples
 ## Synthesis
