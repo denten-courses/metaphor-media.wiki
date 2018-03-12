@@ -9,7 +9,7 @@ Quintilian, Institutes of Oratory (95 CE) Volume III Book VIII (p. 319)
 > "For instance, mugitus, lowing, sibilius, a hiss, and murmur owe their origin to this practice."
 
 Erasmus, De Copia (1512) Volume 24 Chapter 20 (pp. 337-338)
-> Variety is also provided by onomatopoeia or word-making, for example, taratantara for the sound of a trumpet, or sibilus, murmur, mugitus 'whistle, murmur, moo'.
+> "Variety is also provided by onomatopoeia or word-making, for example, taratantara for the sound of a trumpet, or sibilus, murmur, mugitus 'whistle, murmur, moo'."
 
 ## Synthesis
 
