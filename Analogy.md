@@ -59,5 +59,8 @@ Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan 
 > We can indeed think one of two dissimilar things, even in the very point of their dissimilarity, in accordance with the **analogy** of the other; but we cannot, from that wherein they are dissimilar, conclude from the one to the other by **analogy**, transfer from the one to the other this sign of specific distinction. Thus I can, according to the **analogy** of the law of the equality of action and reaction in the mutual attraction and repulsion of bodies, also conceive of the association of the members of a commonwealth according to rules of right; but I cannot transfer to it those specific determinations (material attraction or repulsion), and ascribe them to the citizens in order to constitute a system called a state. Just so we can indeed conceive of the causality of the original Being in respect of the things of the world, as natural purposes, according to the **analogy** of an Understanding, as ground of the forms of certain products which we call works of art (for this only takes place on behalf of the theoretical or practical use that we have to make by our cognitive faculty of this concept in respect of the natural things in the world according to a certain principle).
 
  
-## Examples
+## Definition
+A comparison between one thing and another, typically for the purpose of explanation or clarification.
+https://en.oxforddictionaries.com/definition/analogy
+
 ## Synthesis
