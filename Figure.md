@@ -38,16 +38,16 @@ Interesting to note, while in the above "figure" seems to refer to the physical 
 
 
 
-### "Form"
-Nietzsche similarly makes a distinction between the names we give an object and its actual essence. However, for him, the "figure" is not the reality.
+### Figures as "Forms" and images, that which we can sense
+Nietzsche similarly makes a distinction between our experiences and truth; in particular, he calls that which we sense "forms". I'm choosing to leave the quotes here since it deals with what we can sense, the figures we can see.
  
-> Deception, flattering, lying, deluding, talking behind the back, putting up a false front, living in borrowed splendor, wearing a mask, hiding behind convention, playing a role for others and for oneself -- in short, a continuous fluttering around the solitary flame of vanity -- is so much the rule and the law among men that there is almost nothing which is less comprehensible than how an honest and pure drive for truth could have arisen among them. They are deeply immersed in illusions and in dream images; their eyes merely glide over the surface of things and see **"forms"**. (80, On truth and lies...)
+> Deception, flattering, lying, deluding, talking behind the back, putting up a false front, living in borrowed splendor, wearing a mask, hiding behind convention, playing a role for others and for oneself -- in short, a continuous fluttering around the solitary flame of vanity -- is so much the rule and the law among men that there is almost nothing which is less comprehensible than how an honest and pure drive for truth could have arisen among them. They are deeply immersed in illusions and in dream images; their eyes merely glide over the surface of things and see "forms". (80) <sup>[5](#footnote5)</sup>
 
-> To begin with, a nerve stimulus is transferred into an image: first metaphor. The image, in turn, is imitated in a sound: second metaphor. ... One can imagine a man who is totally deaf and has never had a sensation of sound and music. Perhaps such a person will gaze with astonishment at Chladni's sound figures.(82)
+> To begin with, a nerve stimulus is transferred into an **image**: first metaphor. The image, in turn, is imitated in a sound: second metaphor. ... One can imagine a man who is totally deaf and has never had a sensation of sound and music. Perhaps such a person will gaze with astonishment at Chladni's sound figures. (82) <sup>[5](#footnote5)</sup>
 
-> [We] believe that we know something about the things themselves when we speak of trees, colors, snow, and flowers; and yet we possess nothing but metaphors for things. (83)
+> [We] believe that we know something about the things themselves when we speak of trees, colors, snow, and flowers; and yet we possess nothing but metaphors for things. (83) <sup>[5](#footnote5)</sup>
 
-> We obtain the concept, as we do the form, by overlooking what is individual and actual. (83)
+> We obtain the concept, as we do the form, by overlooking what is individual and actual. (83) <sup>[5](#footnote5)</sup>
 
 
 
@@ -74,3 +74,5 @@ disclose themselves, we have the **poetic metaphor**. (68) <sup>[1](#footnote1)<
 <a name="footnote3">3</a> Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
 
 <a name="footnote4">4</a> Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
+
+<a name="footnote5">5</a> Nietzsche, Friedrich, and Daniel Breazeale. Philosophy and Truth: Selections from Nietzsche's Notebooks of the early 1870s. NJ: Humanities Press, 1979.
