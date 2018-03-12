@@ -61,6 +61,7 @@ Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan 
  
 ## Definition
 A comparison between one thing and another, typically for the purpose of explanation or clarification.
+
 https://en.oxforddictionaries.com/definition/analogy
 
 ## Synthesis
