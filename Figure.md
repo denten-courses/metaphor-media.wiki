@@ -6,13 +6,15 @@ In our readings, "figure" in general refers generically to some language that st
 > Here the situations to which he naively applied the same term, seeing them as undistinguished, have grown apart; and
 lo, his simple speech has become a figure! (17) <sup>[1](#footnote1)</sup>
 
+> Mr. Arlo Bates declares explicitly: "The object of using figures is to add clearness, or force or elegance—or all of these—to the presentation of an idea. Constantly it happens that, by declaring that an unknown thing is like some known thing, the writer enables the reader to form an idea of it as it is Figures are used to increase the
+lucidity of style." (25) <sup>[1](#footnote1)</sup>
+
 > Acquiescing in the theory of rhetoric that the metaphor is an expression not necessarily of the speaker's own vision of things, but of his desire to make other people see them in a certain way, the "practical man" is straightway seized with a distrust of the **figure**, amounting almost to fear. He regards metaphors much as the old saints regarded women as charming snares, in which he may too easily be entangled. (30)<sup>[1](#footnote1)</sup>
 
-> This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95, On Christine Doctrine)
+> This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95) <sup>[2](#footnote1)</sup>
+ 
 
 
-Mr. Arlo Bates declares explicitly: "The object of using figures is to add clearness, or force or elegance—or all of these—to the presentation of an idea. Constantly it happens that, by declaring that an unknown thing is like some known thing, the writer enables the reader to form an idea of it as it is Figures are used to increase the
-lucidity of style." (25, The metaphor)
 
 ### Figure - "Shape", "Image"
 In Sculpture, "figure" typically alludes to a drawn image. Here, a distinction between form and figure is made. In such a way, one can think of a figure as a metaphor for an object's form.
@@ -40,25 +42,25 @@ Nietzsche similarly makes a distinction between the names we give an object and 
 
 > We obtain the concept, as we do the form, by overlooking what is individual and actual. (83)
 
-> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37, On Metaphor)
+> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37) <sup>[1](#footnote1)</sup>
 
 
 
 
 ## Examples
 There are a bunch of examples of "figure" being used to generally denote metaphorical terms (e.g. where the text refers to a specific term such as metaphor or conceit, and then later says "this figure") so these examples are not included since they're trite. 
-> Our conclusions, then, as to the relationship between metaphor  and simile must be quite contrary to those commonly held by the rhetoricians. The simile is not the earlier figure, transformed into metaphor by the simple device of cutting out the connective "as" or "like": but it is a stage later than metaphor in the process of developing a vague sensuous impression into the clear-cut judgment upon a given situation. The relation between these figures is more than merely verbal. It is a fundamental relationship of thought. (40, On metaphor)
 
-> Thus the traveller putting his luggage and provisions on board and old age stowing away a stock of good works upon which to support itself through the ordeal of death are firmly spliced together and presented to the reader as a figure. (62, on metaphor)
+> Our conclusions, then, as to the relationship between **metaphor** and **simile** must be quite contrary to those commonly held by the rhetoricians. The simile is not the earlier figure, transformed into metaphor by the simple device of cutting out the connective "as" or "like": but it is a stage later than metaphor in the process of developing a vague sensuous impression into the clear-cut judgment upon a given situation. The relation between these figures is more than merely verbal. It is a fundamental relationship of thought. (40) <sup>[1](#footnote1)</sup>
 
+> Thus the **traveller putting his luggage and provisions on board and old age stowing away a stock of good works upon which to support itself through the ordeal of death** are firmly spliced together and presented to the reader as a figure. (62) <sup>[1](#footnote1)</sup>
 
 > If expression takes place just at the moment when the two prime elements in the figure are beginning to
-disclose themselves, we have the poetic metaphor. (68, On metaphor)
+disclose themselves, we have the **poetic metaphor**. (68) <sup>[1](#footnote1)</sup>
 
-> There may be a resemblance between these two things, but it is not a resemblance sufficiently obvious ever to have presented itself to the writer as total identity. It had to be sought for specifically in order that two objects might be united in a figure. And the result of thus uniting them is not metaphor, but conceit. (63, on metaphor)
-
+> There may be a resemblance between these two things, but it is not a resemblance sufficiently obvious ever to have presented itself to the writer as total identity. It had to be sought for specifically in order that two objects might be united in a figure. And the result of thus uniting them is not metaphor, but **conceit**. (63) <sup>[1](#footnote1)</sup>
 ## Synthesis
 
 ## Footnotes
-
 <a name="footnote1">1</a>. Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
+
+<a name="footnote2">2</a>. Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
