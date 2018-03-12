@@ -12,5 +12,8 @@ Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons,
 Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 370.
 > Some have separated analogy from similitude; I consider it comprehended in similitude. For when we say, As one is to ten, so are ten to a hundred, there is similitude, as much as there is when we say, As is an enemy, so is a bad citizen.
 
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) lxv.
+> Similitude of course can be misleading, because it is only analogy. Erasmus is fond of suggesting or affirming that as a is to b, c is to d. The relation of a to b may be a fact, but in the relation of c to d there's many a slip. Rhetorically, though, if not always logically, the device can be pleasing and persuasive; sometimes it has powerful emotional effect in a particular context: As flies to wanton boys are we to th' gods: They kill us for their sport. <- King Lear - Shakespeare 
+
 ## Examples
 ## Synthesis
