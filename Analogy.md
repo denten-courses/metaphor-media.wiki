@@ -18,5 +18,14 @@ Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of T
 Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 338.
 > Other verbs in -turire that we use are cacaturire, micturire, esurire 'to want to evacuate the bowels, to make water, to eat.' Why should we not use other similar forms created by analogy: dormiturire, scripturire, proscripturire, dicturire, bellaturire, nupturire 'want to sleep, write, have a proscription, speak, fight, get married'?  
 
+Giambattista Vico, Thomas Bergin, Max Fisch, _The New Science of Giambattista Vico_, (New York: Cornell University Press, 1948) 11.
+> When men are ignorant of the natural causes producing things, and cannot even explain them by analogy with similar things, they attribute their own nature to them. The vulgar, for example, say the magnet loves the iron.
+
+Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1902) 227.
+> Substitution by analogy is useful, but less sure, and therefore to be adopted with some judgment. It serves to reduce that which is not the object of the senses to their sphere, not by the perceptible operations of the imperceptible body, but by the consideration of some similar per ceptible body.
+
+Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1902) 228.
+> Again, if the inquiry do not relate to perfect mixtures of spirits, bat merely to their composition, as whether they easily incorporate with each other, or there be rather (as an example) certain winds and exhalations, or other spiritual bodies, which do not mix with common air, but only adhere to and float in it in globules and drops, and are rather broken and pounded by the air, than received into, and incorporated with it; this cannot be perceived in common air, and other aeriform substances, on account of the rarity of the bodies, but an image, as it were, of this process may be conceived in such liquids as quicksilver, oil, water, and even air, when broken and dissipated it ascends in small portions through water, and also in the thicker kinds of smoke; lastly, in dust, raised and remaining in the air, in all of which there is no incorporation: and the above repre sentation in this respect is not a bad one, if it be first diligently investigated, whether there can be such a difference of nature between spirituous substances, as between liquids, for then these images might conveniently be substituted by analogy.
+
 ## Examples
 ## Synthesis
