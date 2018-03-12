@@ -1,5 +1,3 @@
-## Synthesis
-
 ## Definitions
 ### Aristotle, _Poetics_
 Every word is either current, or strange, or metaphorical, or ornamental, or newly-coined, or lengthened, or contracted, or altered. 
@@ -148,3 +146,5 @@ Locke, John. _An Essay Concerning Human Understanding_. Boston, MA: Cummings & H
 
 ### Johann Gottfried von Herder, _Sculpture_
 Even the rays of the sun became in his optics fine tangible rods. The image which they produced upon a visible surface meant nothing to him; he considered it an ancillary concept derived from a **foreign** sense, from another world. The most difficult problem in geometry, the construction of bodies as a whole, was easy for him to demonstrate; but the easiest and most intuitive task for the sighted, the representation of figures upon a surface, was for him the most difficult. Here he had to build upon concepts that were **foreign** and intangible for him, and he had to speak to the sighted as if they were blind (Part I, 34). 
+
+## Synthesis
