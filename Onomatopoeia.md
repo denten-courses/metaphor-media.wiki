@@ -9,4 +9,4 @@ Quintilian, Institutes of Oratory (95 CE) Vol. III Book VIII (p. 319)
 
 ## Synthesis
 
-> creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary, it is questionable. 
+> Creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary, it is questionable. 
