@@ -22,7 +22,7 @@
 
 9. Continue to update your page as the semester progresses.
 
-10. For your final project I will also ask you to write a synthesis summary which attempts to unify the quotes and the examples into a coherent quote. 
+10. For your final project I will also ask you to write a synthesis summary which attempts to unify the quotes and the examples into a coherent whole. 
 
 11. You are welcome to contribute to other people's pages as well or to work collaboratively on a dictionary entry. The GitHub system will keep track of who has done what work. Think of yourself as the editor/moderator ultimately responsible for the quality of your contribution.
 
