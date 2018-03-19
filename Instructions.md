@@ -32,4 +32,4 @@
 
 14. The history of your edits will look like [this](https://github.com/denten-courses/metaphor-media/wiki/Home/_history).
 
-14. A draft of your section is due by **March 30**.
+14. A draft of your section is due by **March 11**.
