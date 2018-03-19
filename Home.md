@@ -1,4 +1,4 @@
-# Dictionary of Metaphor
+# Dictionary of Figurative Language
 
 Please see the [[Instructions]] on how to contribute. I am adding the signups from the chalk board, feel free to change the as you see fit.
 
