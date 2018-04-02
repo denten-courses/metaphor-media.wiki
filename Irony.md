@@ -14,6 +14,9 @@ Quintilian; _Institutes of Oratory_, Book IX, ch III.
 Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.
 > ...and puts it back together in an ironic fashion, pairing the most alien things and separating the closest...  
 
+Burke; _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
+> For _irony_ we could substitute _dialectic_...A dialectic aims to give us a representation by the use of mutually related or interacting perspectives - and this resultant perspective of perspectives will necessarily be a reduction in the sense that a chart drawn to scale is a reduction of the area charted.
+
 # Examples  
    
 Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
