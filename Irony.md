@@ -17,6 +17,8 @@ Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.
 Burke; _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
 > For _irony_ we could substitute _dialectic_...A dialectic aims to give us a representation by the use of mutually related or interacting perspectives - and this resultant perspective of perspectives will necessarily be a reduction in the sense that a chart drawn to scale is a reduction of the area charted.
 
+>  Irony arises when one tries, by the interaction of terms upon one another, to produce a development which uses all the terms. Hence, from the standpoint of this total form (this "perspective of perspectives"), none of the participating "sub-perspectives" can be treated as either precisely right or precisely wrong. They are all voices, or personalities, or positions, integrally affecting one another
+
 # Examples  
    
 Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
