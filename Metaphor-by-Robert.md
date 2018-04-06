@@ -1,5 +1,5 @@
 **Buck, Gertrude, Dr. The Metaphor: A Study In The Psychology of Rhetoric. Ann Abor,**
-     **Mich: Island Press, 1899.**
+        **Mich: Island Press, 1899.**
 
 Gertrude Buck writes in her book The Metaphor: A Study in the Psychology of Rhetoric that “…all existing definitions of metaphor are practically identical…” (The Metaphor 507). Buck also states that within these definitions one will find differences, created through theories. One can agree that despite the similarities in definitions, the differing theories create an individuality in the meaning. 
 
