@@ -18,6 +18,7 @@ Metaphor “…the use of a word denoting one object to indicate another object 
 
 **Burke, Kenneth. “Four Master Tropes.” The Kenyon Review 3, no. 4 (Autumn 1941): 421- 38. **
      **Accessed April 6, 2018. http://www.jstor.org/stable/4332286.**
+
 Metaphor is a device for seeing something in terms of something else. It brings out the thisness of a that, or the thatness of a this” (Four Master Troupes 421-422).  
 
 
