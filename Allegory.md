@@ -122,8 +122,10 @@ Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</su
 
 <a name="footnote7">7</a>. 
 
- Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
-
 Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
+
+Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
+
 Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
+
 Nietzsche, Friedrich, and Daniel Breazeale. Philosophy and Truth: Selections from Nietzsche's Notebooks of the early 1870s. NJ: Humanities Press, 1979.
