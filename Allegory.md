@@ -34,6 +34,7 @@ Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</su
 >	should be compelled to investigate and learn some things themselves." (336)
  
 Étienne Bonnot de Condillac, from Essay on the Origin of Human Knowledge (1746), Part II, Section 8-15 (pp 150--195). <sup>[5](#footnote5)</sup>
+
 Although he does not specifically use the word "allegory" here, this quote discusses the evolution of the fable into enigma. Enigma and fables, to other writers, have seemed to be a subset of allegory. 
 >	"This is the origin of the apologue or fable. Its first aim was
 >	evidently instruction, and consequently the subjects were chosen
@@ -88,7 +89,16 @@ Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</su
 # Synthesis
 Cicero argued that the use case for allegory was in what he termed "jest." Cicero also tied allegory to irony (similarity of usage).
 
+Augustine relates allegory directly to the enigma, making them almost interchangeable. They are both figurative, not literal, and they both obscure. 
+
 Erasmus thought of allegory as an extension of metaphor beyond a single word. He also noted that allegory often resulted in "enigma" which wasn't a bad thing; he argued that writing should be sometimes a little mysterious, so that "people should be compelled to investigate and learn some things themselves" (336).
+
+Condillac also talks about enigma and fable, which past writers have seemed to relate to allegory either as subsets or as closely related tropes. He discusses how fable evolved into enigma, as writers changed from clarity to mystery.
+
+A lot of the early writers tended to focus on defining allegory, and fitting it in as an example of the evolution of metaphor, or an example of the evolution of language.
+
+
+
 
 # Citations
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
