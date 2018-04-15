@@ -1,7 +1,7 @@
 Allegory: a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one.
 
 # Quotes/Definitions
-Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
+### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >     "Those jests also lie in words, which spring from some allegorical
 >     phraseology, or from a metaphorical use of some one word, or from 
 >     using words ironically." (159) 
