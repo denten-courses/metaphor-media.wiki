@@ -6,14 +6,14 @@ Allegory: a story, poem, or picture that can be interpreted to reveal a hidden m
 >     phraseology, or from a metaphorical use of some one word, or from 
 >     using words ironically." (159) 
 
-Quintilian, "Institutes of Oratory Vol III Book VIII:VI <sup>[2](#footnote2)</sup>
+### Quintilian, "Institutes of Oratory Vol III Book VIII:VI <sup>[2](#footnote2)</sup>
 >     "While a temperate and timely use of metaphor is a real
 >     adornment to style, on the other hand, its frequent use serves 
 >     merely to obscure our language and weary our audience, while 
 >     if we introduce them in one continuous series, our language 
 >     will become allegorical and enigmatic" (307, 309)
 
-Augustine, On Christian Doctrine, Book III: Ch. 1-41 (pp. 80-105). <sup>[3](#footnote3)</sup>
+### Augustine, On Christian Doctrine, Book III: Ch. 1-41 (pp. 80-105). <sup>[3](#footnote3)</sup>
 >	"'They that are Christ's have crucified the flesh, with the 
 >	affections and lusts.' Only that, even in these instances, 
 >	some words are used figuratively, as for example, 'the wrath 
@@ -22,7 +22,7 @@ Augustine, On Christian Doctrine, Book III: Ch. 1-41 (pp. 80-105). <sup>[3](#foo
 >	allegorical or enigmatical, which is the kind of expression 
 >	properly called figurative." (92)
 
-Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
+### Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
 >	"Allegory has the same effect as metaphor. In fact, allegory is
 >	nothing more than a metaphor carried on beyond the bounds of a single
 >	word." (336)
@@ -33,7 +33,7 @@ Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</su
 >	write so that everyone can understand everything, but so that people
 >	should be compelled to investigate and learn some things themselves." (336)
  
-Étienne Bonnot de Condillac, from Essay on the Origin of Human Knowledge (1746), Part II, Section 8-15 (pp 150--195). <sup>[5](#footnote5)</sup>
+### Étienne Bonnot de Condillac, from Essay on the Origin of Human Knowledge (1746), Part II, Section 8-15 (pp 150--195). <sup>[5](#footnote5)</sup>
 
 Although he does not specifically use the word "allegory" here, this quote discusses the evolution of the fable into enigma. Enigma and fables, to other writers, have seemed to be a subset of allegory. 
 >	"This is the origin of the apologue or fable. Its first aim was
@@ -53,7 +53,7 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	created to ensure clarity was changed into a mystery" (182)
 
 # Examples
-Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
+### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >     "From allegorical phraseology: as when Rusca, in old times, 
 >     proposed the law to fix the ages of candidates for offices, and 
 >     Marcus Servilius, who opposed the law, said to him: _Tell me, _
@@ -61,7 +61,7 @@ Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >     _ill of me as you have spoken of others? As you shall sow,_ 
 >     replied he, _so you shall reap_" (159-160)
 
-Quintillian. Institutes of Oratory Vol II Book V:XI. <sup>[2](#footnote2)</sup>
+### Quintillian. Institutes of Oratory Vol II Book V:XI. <sup>[2](#footnote2)</sup>
 >     "fables...are specially attractive to rude and uneducated 
 >     minds, which are less suspicious than others in their 
 >     reception of fictions and, when pleased, readily agree with 
@@ -71,7 +71,7 @@ Quintillian. Institutes of Oratory Vol II Book V:XI. <sup>[2](#footnote2)</sup>
 >     'The burden is not mine to carry,' he said, 'the ox is 
 >     carrying panniers.'" (283)
 
-Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
+### Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
 >	"[F]or example, 'fight hand to hand,' equivalent to 'get down 
 >	to arguing'; 'strike at the throat,' equivalent to 'attack the 
 >	central issue'; and 'shoot a dart,' equivalent to 'try to catch out.'
