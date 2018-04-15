@@ -2,9 +2,9 @@ Allegory: a story, poem, or picture that can be interpreted to reveal a hidden m
 
 # Quotes/Definitions
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
->     "Those jests also lie in words, which spring from some allegorical
+>     Those jests also lie in words, which spring from some allegorical
 >     phraseology, or from a metaphorical use of some one word, or from 
->     using words ironically." (159) 
+>     using words ironically. (159) 
 
 ### Quintilian, "Institutes of Oratory Vol III Book VIII:VI <sup>[2](#footnote2)</sup>
 >     "While a temperate and timely use of metaphor is a real
