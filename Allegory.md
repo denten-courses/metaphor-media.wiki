@@ -100,7 +100,7 @@ Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</su
 
 	* Condillac also talks about enigma and fable, which past writers have seemed to relate to allegory either as subsets or as closely related tropes. He discusses how fable evolved into enigma, as writers changed from clarity to mystery.
 
-
+* Later writers don't discuss allegory directly. In general, later writers tend to delve into deeply specialized schools of thought, which are harder to understand and are less about the discussion of language and literary tropes, and more about linguistic disturbances and intersections. It's more interesting to read, harder to understand immediately (perhaps why it's more interesting), and also more tangentially related to allegory. 
 
 
 
