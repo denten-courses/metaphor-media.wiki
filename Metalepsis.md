@@ -1,41 +1,41 @@
 ## Quotes
-“There is but one of the tropes involving change of meaning which remains to be discussed, namely, metalepsis or transumptio, which provides a transition from one trope to another. It is (if we except comedy) but rarely used in Latin and is by no means to be commended, though it is not infrequently employed by the Greeks”  
+> There is but one of the tropes involving change of meaning which remains to be discussed, namely, metalepsis or transumptio, which provides a transition from one trope to another. It is (if we except comedy) but rarely used in Latin and is by no means to be commended, though it is not infrequently employed by the Greeks
 Quintilian, The Institutio Oratoria of Quintilian, trans. H. E. Butler (Cambridge, MA: Harvard University Press, 1953): Book VIII; VI, p. 323
 
-“It is the nature of metalsepsis to form a kind of intermediate step between the term transferred and the thing to which it is transferred, having no meaning in itself, but merely providing a transition. It is a trope with which to claim acquaintance rather than one which we are ever likely to require to use.” 
+> It is the nature of metalsepsis to form a kind of intermediate step between the term transferred and the thing to which it is transferred, having no meaning in itself, but merely providing a transition. It is a trope with which to claim acquaintance rather than one which we are ever likely to require to use.
 Quintilian, The Institutio Oratoria of Quintilian, trans. H. E. Butler (Cambridge, MA: Harvard University Press, 1953): Book VIII; VI, p. 323
 
-“We need not waste any more time over it. I can see no use in it except, as I have already said, in comedy.”  
+> We need not waste any more time over it. I can see no use in it except, as I have already said, in comedy.
 Quintilian, The Institutio Oratoria of Quintilian, trans. H. E. Butler (Cambridge, MA: Harvard University Press, 1953): Book VIII; VI, p. 323
 
-“Very similar to catachresis is metalepsis, in Latin transumptio 'transition.' In this we move by stages towards our meaning” 
+> Very similar to catachresis is metalepsis, in Latin transumptio 'transition.' > In this we move by stages towards our meaning.
 Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: p. 339
 
 
-“The use of metonymy to replace a word already used figuratively” 
+> The use of metonymy to replace a word already used figuratively
 "Metalepsis." Dictionary.com. 2018. http://www.dictionary.com/browse/metalepsis.
 
-“It is argued that the concept of metalepsis inevitably depends on a mimetic understanding of narrative and on a neat distinction between story and discourse.”  
+> It is argued that the concept of metalepsis inevitably depends on a mimetic understanding of narrative and on a neat distinction between story and discourse.
 Fludernik, Monika. "Scene Shift, Metalepsis, and the Metaleptic Mode." Style 37, no. 4 (2003)
 
-“The metalepsis is a change more of mood than of meaning, namely the transition without proof from a supposition to an assertion. But in truth no single figure of the ancient teachers suits this modern instance. We require at least two. Metalepsis carries us so far, but synecdoche must supplement it.”  
+> The metalepsis is a change more of mood than of meaning, namely the transition without proof from a supposition to an assertion. But in truth no single figure of the ancient teachers suits this modern instance. We require at least two. Metalepsis carries us so far, but synecdoche must supplement it.
 Charles Creighton, A History of Epidemies in Britain: Vol. 2 (Cambridge: University Press, 1891)
 
 
 ## Examples
-“The Greeks, for example, called ‘Chiron the Centaur’ ‘inferior’ and substitute the epithet ‘swift’ for ‘sharp’ in referring to sharp-pointed islands.”  
+> The Greeks, for example, called ‘Chiron the Centaur’ ‘inferior’ and substitute the epithet ‘swift’ for ‘sharp’ in referring to sharp-pointed islands.
 Quintilian, The Institutio Oratoria of Quintilian, trans. H. E. Butler (Cambridge, MA: Harvard University Press, 1953): Book VIII;VI,p. 323
 
-“The commonest example is the following: cano is a synonym for canto and canto for dico, therefore cano is a synonym for dico, the intermediate step being provided by canto.”  
+> The commonest example is the following: cano is a synonym for canto and canto for dico, therefore cano is a synonym for dico, the intermediate step being provided by canto.
 Quintilian, The Institutio Oratoria of Quintilian, trans. H. E. Butler (Cambridge, MA: Harvard University Press, 1953): Book VIII, p. 323
 
-“'hid in lustreless caverns'; lustreless implies black, black implies dark, dark finally black implies dropping away into vast depths.”  
+> 'hid in lustreless caverns'; lustreless implies black, black implies dark, dark finally black implies dropping away into vast depths.
 Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: p. 339
 
-“The Greeks call something 'sharp-pointed' when they mean 'swift.'”  
+> The Greeks call something 'sharp-pointed' when they mean 'swift.'
 Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: p. 339
 
-“The term variolae vaccinae is a synecdoche in that it names the cause from the effect; it is a metalepsis in that it passes abruptly from the hypothetical mood to the categorical”  
+> The term variolae vaccinae is a synecdoche in that it names the cause from the effect; it is a metalepsis in that it passes abruptly from the hypothetical mood to the categorical
 Charles Creighton, A History of Epidemies in Britain: Vol. 2 (Cambridge: University Press, 1891)
 
 
