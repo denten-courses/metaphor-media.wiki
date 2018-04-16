@@ -61,3 +61,16 @@ In the latter framework of understanding, metalepsis functions with less syntact
 
 Moreover, the metaleptic capacity to introduce a more gradual acceptance of figurative language affords insight into why Quintilian gave singular exception to its use in comedy. This is to say, the metalepsis facilitates the suspension of reality on which comedy often depends. 
 
+Works Cited
+
+Creighton, Charles. A History of Epidemies in Britain: Volume 2. Cambridge: University Press, 1891.
+
+Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973.
+
+Fludernik, Monika. "Scene Shift, Metalepsis, and the Metaleptic Mode." Style 37, no. 4 (2003): 382-400. http://www.jstor.org/stable/10.5325/style.37.4.382
+
+"Metalepsis." Dictionary.com. 2018. http://www.dictionary.com/browse/metalepsis.
+
+Quintilian. The Institutio Oratoria of Quintilian. Translated by H. E. Butler. Cambridge, MA: Harvard University Press, 1953.
+
+
