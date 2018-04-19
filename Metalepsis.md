@@ -33,7 +33,7 @@ Quintilian, _The Institutio Oratoria of Quintilian_, trans. H. E. Butler (Cambri
 
 Erasmus. _De Copia_. Toronto, Canadá: University of Toronto, 1973: p. 339
 
-“The rhetorical figure consisting in the metonymical substitution of one word for another which is itself a metonym; (more generally) any metaphorical usage resulting from a series or succession of figurative substitutions”  
+> The rhetorical figure consisting in the metonymical substitution of one word for another which is itself a metonym; (more generally) any metaphorical usage resulting from a series or succession of figurative substitutions.
 
 "Metalepsis," _Oxford Dictionaries | English_, 2018, https://en.oxforddictionaries.com/definition/metalepsis.
 
