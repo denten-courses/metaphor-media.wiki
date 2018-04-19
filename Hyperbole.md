@@ -25,6 +25,12 @@ Dennis Diderot - "Letter on the Blind"
 * “We have such a strong desire to exaggerate our qualities, and make little of our defects, that it would seem man’s part to write a treatise on force, and animals’ on reason.” pg. 76
 * “He is so sensitive to the least atmospheric change, that he can distinguish between a street and a closed alley.” pg. 77
 
+Viktor Shklovsky - "Art, As Device" 
+* "Automatization eats things, clothes, furniture, your wife, and the fear of war." pg. 162
+
+The Philosophy of Rhetoric (1936) by I.A. Richards, Lectures V, VI
+* "If we call some one a pig or a duck, for example, it is little use looking for some actual re- semblance to a pig or a duck as the ground. We do not call someone a duck to imply that she has a bill and paddles or is good to eat. The ground of the shift is much more recondite. The Oxford Dictionary hints at it by defining a 'duck' in this use as 'a charming or delightful object.'"
+
 ### **Examples**
 * Being told something a million times
 * Being so hungry one could eat a horse
@@ -35,9 +41,19 @@ Dennis Diderot - "Letter on the Blind"
 
 ### **Citations**
 Aristotle, and John Henry. Freese. The art of rhetoric. With an English translation by John Henry Freese. London: Heinemann, 1982.
+
 BUTCHER, S.H. The Poetics of Aristotle. London: MacMillan, 1907.
+
 Condillac, Etienne Bonnot de, and Hans Aarsleff. Essay on the origin of human knowledge. New York: Cambridge University Press, 2001.
+
 Diderot, Denis, and Margaret Jourdain. Early philosophical works. Chicago and London: Open Court, 1916.
+
 Erasmus, Desiderius, Desiderius Erasmus, and Craig R. Thompson. Collected works of Erasmus. Literary and educational writings ; 2. Toronto: Univ. of Toronto Pr., 1978.
+
 "Hyperbole." Literary Devices. Accessed February 21, 2018. https://literarydevices.net/hyperbole/.
+
 Quintilian, Harold Edgeworth. Butler, and James Loeb. The institutio oratoria of Quintilian. Cambridge, MA: Harvard University Press., 1953.
+
+Richards, I.A., The Philosophy of Rhetoric (1936) 
+
+Shklovsky, Viktor. "Art, As Device." Poetics Today 1. September 2015. 
