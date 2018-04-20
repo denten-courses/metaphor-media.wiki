@@ -55,3 +55,8 @@ Vico, Giambattista. _The New Science_. (Ithaca: Cornell University Press, 1948).
 > by it; and the chain of communication between them. This chain of communication is no other than the association of ideas."
 
 Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. (Ann Arbor: The Island Press, 1899).
+
+# Examples
+
+
+# Synthesis
