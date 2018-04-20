@@ -39,7 +39,7 @@ Vico, Giambattista. _The New Science_. (Ithaca: Cornell University Press, 1948).
 > yet it is not the only nor' perhaps even the principal source of this form
 > of speech. Tropes have arisen more frequently and spread themselves
 > wider from the influence which imagination possesses over language."*
-> But by far the most definitive separation of metaphors into two classes^ on the basis of their origin has been made by Max Miiller. "I call it radical metaphor, " he says, ' ' when a root which means to shine is applied
+> But by far the most definitive separation of metaphors into two classes^ on the basis of their origin has been made by Max Miller. "I call it radical metaphor, " he says, ' ' when a root which means to shine is applied
 > to form the names not only of the fire or the sun, but of the spring of the
 > year, the morning light, the brightness of thought, or the joyousout burst
 > of hymns of praise From this we must distinguish poetical
@@ -61,13 +61,13 @@ Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. (Ann Arbor:
 >  The "literal" or "realistic" applications of the four tropes
 >  usually go by a different set of names. Thus:
 >
->  For metaphor we could substitute perspective;
+>  For _metaphor_ we could substitute _perspective_;
 >
->  For metonymy we could substitute reduction;
+>  For _metonymy_ we could substitute _reduction_;
 >
->  For synecdoche we could substitute representation;
+>  For _synecdoche_ we could substitute _representation_;
 >
->  For irony we could substitute dialect
+>  For _irony_ we could substitute _dialectic_.
 
 Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. http://www.jstor.org/stable/4332286.
 # Examples
