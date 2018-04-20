@@ -4,7 +4,7 @@
 ### **Quotes**
 
 Quintilian - Institutes of Oratory - Vol. III Book VIII
-“It means an elegant straining of the truth, and may be employed indifferently for exaggeration or attenuation. It can be used in various ways. We may say more than the actual facts, as when Cicero says, “He vomited and filled his lap and the whole tribunal with fragments of food or when Virgil speaks of ‘Twin rocks that threaten heaven.’”
+* “It means an elegant straining of the truth, and may be employed indifferently for exaggeration or attenuation. It can be used in various ways. We may say more than the actual facts, as when Cicero says, “He vomited and filled his lap and the whole tribunal with fragments of food or when Virgil speaks of ‘Twin rocks that threaten heaven.’”
 “Hyperbole may be heightened by the addition of another, as when Cicero in denouncing Antony says: ‘What Charybdis ever existed, she was but a single monster. By heaven, even Oceans self, methinks, could scarce have engulfed so many things, so widely scattered in such distant places, in such  a twinkling of the eye’.”
 “For although every hyperbole involves the incredible, it must not go too far in this direction, which provides the easiest road to extravagant affectation…It is enough to say that hyperbole lies, though without any intention to deceive. (We must therefore be all the more careful to consider how far we may go in exaggerating faces which our audience may refuse to believe. Again hyperbole will often cause a laugh. If that was what the orator desired, we may give him credit for it; otherwise we can only call him a fool. Hyperbole is employed even by peasants and uneducated persons, for the good reason that everybody has an innate passion for exaggeration or attenuation of actual facts and no one is ever contented with the simple truth…Hyperbole is, moreover, a virtue, when the subject on which we have to speak is abnormal . For we are allowed to amplify, when the magnitude of the facts passes all words, and in such circumstances our language will be more effective if it goes beyond the truth than if it falls short."
 
@@ -22,8 +22,8 @@ Dennis Diderot - "Letter on the Blind"
 
 * Being so hungry one could eat a horse
 
-* Aristotle, Poetics 
-“Sometimes an expression is metaphorical as ‘Now all gods and men were sleeping through the night’…’All’ is here used metaphorically for ‘many’ all being a species of many. So in the verse ‘alone she hath no part…,’alone’ is metaphorical; for the best known may be called the only one.” Book XXV Verse 10
+Aristotle, Poetics 
+* “Sometimes an expression is metaphorical as ‘Now all gods and men were sleeping through the night’…’All’ is here used metaphorically for ‘many’ all being a species of many. So in the verse ‘alone she hath no part…,’alone’ is metaphorical; for the best known may be called the only one.” Book XXV Verse 10
 
 Aristotle - Rhetoric
 * “For departure from the ordinary makes it appear more dignified.” Book III, Ch. 2
