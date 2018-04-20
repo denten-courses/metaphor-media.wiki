@@ -31,6 +31,6 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Synecdoche]] (Madeline)
 - [[Translation]] (Isabel)
 - [[Trans-mediation]]    
-- [[Trope]]  
+- [[Trope]] (Adrian)
 
 Website editorial and design team: denten, Amol, Robert
