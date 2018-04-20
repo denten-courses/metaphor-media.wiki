@@ -31,6 +31,10 @@ Viktor Shklovsky - "Art, As Device"
 The Philosophy of Rhetoric (1936) by I.A. Richards, Lectures V, VI
 * "If we call some one a pig or a duck, for example, it is little use looking for some actual re- semblance to a pig or a duck as the ground. We do not call someone a duck to imply that she has a bill and paddles or is good to eat. The ground of the shift is much more recondite. The Oxford Dictionary hints at it by defining a 'duck' in this use as 'a charming or delightful object.'"
 
+Stanley Jeyaraja Tambiah's - "The Magical Power of Words" 
+* "Head parts enumerated:
+My head (boils); my nose, my occiput, my tongue, my larynx, my speaking organ, my mouth." pg. 192
+
 ### **Examples**
 * Being told something a million times
 * Being so hungry one could eat a horse
