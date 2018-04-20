@@ -56,6 +56,20 @@ Vico, Giambattista. _The New Science_. (Ithaca: Cornell University Press, 1948).
 
 Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. (Ann Arbor: The Island Press, 1899).
 
+
+***
+>  The "literal" or "realistic" applications of the four tropes
+>  usually go by a different set of names. Thus:
+>
+>  For metaphor we could substitute perspective;
+>
+>  For metonymy we could substitute reduction;
+>
+>  For synecdoche we could substitute representation;
+>
+>  For irony we could substitute dialect
+
+Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. http://www.jstor.org/stable/4332286.
 # Examples
 
 
