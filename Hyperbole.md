@@ -44,7 +44,16 @@ Stanley Jeyaraja Tambiah's - "The Magical Power of Words"
 My head (boils); my nose, my occiput, my tongue, my larynx, my speaking organ, my mouth." pg. 192
 
 ### **Synthesis**
-* Hyperbole is an exaggeration of anything. People use hyperbole to stress an idea or create importance around something that may not actually be as important as one makes it out to be.
+
+Hyperbole is the use of exaggeration as a rhetorical device, often used to emphasize and create feelings of strong emotions or impressions. Hyperbole though is not only used for the purpose of rhetoric, but rather it is used in every day language to deepen an impression.
+
+Quintilian, portrayed this idea best: “an elegant straining of the truth.” When hyperbole is used, the author is not lying to the reader and trying steer him or her off course, but rather the author is making a big deal about one even. It is important though to note that when a hyperbole is employed the author cannot exaggerate their point too much; this action could cause the audience to reject the preaching from the text. Hyperbole should be used as a microphone to explain and amplify the idea at hand.
+
+In accordance with Quintilian, Erasmus, noted that we can know the truth by hearing falsities first, and also through hearing hyperboles. This is an interesting idea because within the two – falsehoods and hyperboles – there must be some exemplification of truth. It seems here that not only can hyperbole be used for exaggeration of an idea for rhetorical purposes, but also as a more practical way to find the truth. Hyperbole seems to have transformed poetry and other rhetorical methods into something practical.
+
+Poetry did not initially begin this way as Condillac explains; poetry was once intended to create figurative and metaphorical pieces of work. This initial form of poetry was just meant to be beautiful and exemplify the beauty of metaphor rather than to include harsh exaggerations. But as people became more passionate about their works it was only natural for poetry to develop into some sort of exaggeration or strain of the truth, which follows a similar sentiment to Diderot. Diderot said we have a desire to exaggerate our qualities. Our qualities often stem from our passions, so due to this we place a great emphasis on both.
+
+Hyperbole began as merely a rhetorical device but evolved to be something we find ourselves using in everyday life. We do this because we like people to know our passions and our best qualities, as Diderot explained. The use of hyperbole will only further evolve from here as people find new ideas or topics to emphasize.
 
 ### **Citations**
 Aristotle, and John Henry. Freese. The art of rhetoric. With an English translation by John Henry Freese. London: Heinemann, 1982.
