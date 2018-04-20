@@ -61,3 +61,5 @@ Quintilian, Harold Edgeworth. Butler, and James Loeb. The institutio oratoria of
 Richards, I.A., The Philosophy of Rhetoric (1936) 
 
 Shklovsky, Viktor. "Art, As Device." Poetics Today 1. September 2015. 
+
+Tambiah, S. J. "The Magical Power of Words." Man, New Series, 3, no. 2 (1968): 175-208. 
