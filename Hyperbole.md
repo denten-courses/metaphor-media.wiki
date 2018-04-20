@@ -2,13 +2,6 @@
 * The use of exaggeration as a rhetorical device or figure of speech. Often it emphasizes strong feelings and creates strong impressions.
 
 ### **Quotes**
-Aristotle - Poetics
-* “Sometimes an expression is metaphorical as ‘Now all gods and men were sleeping through the night’…’All’ is here used metaphorically for ‘many’ all being a species of many. So in the verse ‘alone she hath no part…,’alone’ is metaphorical; for the best known may be called the only one.” Book XXV Verse 10
-* “The impossible must be justified by reference to artistic requirements or to the higher reality, or to received opinion. With respect to the requirements of art, a probable impossibility is to be preferred to a thing improbable and yet possible.” Book XXV Verse 17
-
-Aristotle - Rhetoric
-* “For departure from the ordinary makes it appear more dignified.” Book III, Ch. 2
-* “Men admire what is remote, and that which excited admiration is pleasant.” Book III, Ch. 2
 
 Quintilian - Institutes of Oratory - Vol. III Book VIII
 “It means an elegant straining of the truth, and may be employed indifferently for exaggeration or attenuation. It can be used in various ways. We may say more than the actual facts, as when Cicero says, “He vomited and filled his lap and the whole tribunal with fragments of food or when Virgil speaks of ‘Twin rocks that threaten heaven.’”
@@ -23,22 +16,32 @@ Erasmus - De Copia
 
 Dennis Diderot - "Letter on the Blind"
 * “We have such a strong desire to exaggerate our qualities, and make little of our defects, that it would seem man’s part to write a treatise on force, and animals’ on reason.” pg. 76
+
+### **Examples**
+* Being told something a million times
+
+* Being so hungry one could eat a horse
+
+* Aristotle, Poetics 
+“Sometimes an expression is metaphorical as ‘Now all gods and men were sleeping through the night’…’All’ is here used metaphorically for ‘many’ all being a species of many. So in the verse ‘alone she hath no part…,’alone’ is metaphorical; for the best known may be called the only one.” Book XXV Verse 10
+
+Aristotle - Rhetoric
+* “For departure from the ordinary makes it appear more dignified.” Book III, Ch. 2
+* “Men admire what is remote, and that which excited admiration is pleasant.” Book III, Ch. 2
+* “He rushed on like a lion” —> “a lion, he rushed on” Book III, Ch. 4
+
+Dennis Diderot - "Letter on the Blind"
 * “He is so sensitive to the least atmospheric change, that he can distinguish between a street and a closed alley.” pg. 77
 
 Viktor Shklovsky - "Art, As Device" 
 * "Automatization eats things, clothes, furniture, your wife, and the fear of war." pg. 162
 
 The Philosophy of Rhetoric (1936) by I.A. Richards, Lectures V, VI
-* "If we call some one a pig or a duck, for example, it is little use looking for some actual re- semblance to a pig or a duck as the ground. We do not call someone a duck to imply that she has a bill and paddles or is good to eat. The ground of the shift is much more recondite. The Oxford Dictionary hints at it by defining a 'duck' in this use as 'a charming or delightful object.'"
+* "If we call some one a pig or a duck, for example, it is little use looking for some actual resemblance to a pig or a duck as the ground. We do not call someone a duck to imply that she has a bill and paddles or is good to eat. The ground of the shift is much more recondite. The Oxford Dictionary hints at it by defining a 'duck' in this use as 'a charming or delightful object.'"
 
 Stanley Jeyaraja Tambiah's - "The Magical Power of Words" 
 * "Head parts enumerated:
 My head (boils); my nose, my occiput, my tongue, my larynx, my speaking organ, my mouth." pg. 192
-
-### **Examples**
-* Being told something a million times
-* Being so hungry one could eat a horse
-* Aristotle, Rhetoric - “He rushed on like a lion” —> “a lion, he rushed on” Book III, Ch. 4
 
 ### **Synthesis**
 * Hyperbole is an exaggeration of anything. People use hyperbole to stress an idea or create importance around something that may not actually be as important as one makes it out to be.
