@@ -74,3 +74,6 @@ Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38.
 
 
 # Synthesis
+These various characterizations of a trope are all fairly different, but their strongest unifying feature is the notion of some recurring form of symbolism. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. 
+
+Burke assumes that a trope is a superset of metaphors and their cousins - irony, metonymy, and synecdoche. But, like a lot of the other texts we've read, this is a fairly prescriptive approach. Other terms we've discussed, like allegories and fables, still fall under the broader definition of tropes. However, it's hard to find a place for them in the four iron categories that Burke has defined.
