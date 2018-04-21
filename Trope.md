@@ -36,10 +36,10 @@ Vico, Giambattista. _The New Science_. (Ithaca: Cornell University Press, 1948).
 > Hugh Blair states the rationale of this division somewhat decisively
 > in the following passage: "But although the barrenness of language
 > and the want of words be doubtless one cause of the invention of tropes,
-> yet it is not the only nor' perhaps even the principal source of this form
+> yet it is not the only nor perhaps even the principal source of this form
 > of speech. Tropes have arisen more frequently and spread themselves
-> wider from the influence which imagination possesses over language."*
-> But by far the most definitive separation of metaphors into two classes^ on the basis of their origin has been made by Max Miller. "I call it radical metaphor, " he says, ' ' when a root which means to shine is applied
+> wider from the influence which imagination possesses over language."
+> But by far the most definitive separation of metaphors into two classes on the basis of their origin has been made by Max Miller. "I call it radical metaphor," he says, "when a root which means to shine is applied
 > to form the names not only of the fire or the sun, but of the spring of the
 > year, the morning light, the brightness of thought, or the joyousout burst
 > of hymns of praise From this we must distinguish poetical
@@ -74,6 +74,8 @@ Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38.
 
 
 # Synthesis
-These various characterizations of a trope are all fairly different, but their strongest unifying feature is the notion of some recurring form of symbolism. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. 
+These various characterizations of a trope are all fairly cohesive. Their strongest unifying feature is the notion of some recurring form of symbolism and its relation to other literary devices. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. A trope is similar to a metaphor in that both are shorthand for meaning, but 
 
-Burke assumes that a trope is a superset of metaphors and their cousins - irony, metonymy, and synecdoche. But, like a lot of the other texts we've read, this is a fairly prescriptive approach. Other terms we've discussed, like allegories and fables, still fall under the broader definition of tropes. However, it's hard to find a place for them in the four iron categories that Burke has defined.
+Burke and Buck assume that a trope is a superset of metaphors and their cousins - irony, metonymy, and synecdoche. But, like a lot of the other texts we've read, these are fairly prescriptive approaches. Other terms we've discussed, like allegories and fables, still fall under the broader definition of tropes. However, it's hard to find a place for them in the four iron categories that they have defined.
+
+A trope can also draw from other materials and themes. In addition to a metaphor invoking some "tension" in the reader that then creates the metaphor's power upon release, a trope transcends the written text by inducing recall - the reader associates the context with the last time they encountered a similar device. The literary power of the trope comes not from the tension it creates, but the connections. 
