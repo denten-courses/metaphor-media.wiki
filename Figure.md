@@ -9,11 +9,7 @@ If the term "figurative language" stems from the Aristotelian idea that language
 
 Though "figurative language" is clearly related to the concept of "figures", a theorist named Richards asserts that figurative language need not rely on literal figures or images. He believed that the relationship between the tenor and the vehicle (the idea and the language used to convey it) need not be illustrative in nature, so long as some sort of relationship was present. Perhaps to him, the act of describing language as "figurative" is itself figurative as it does not connect directly to the literal definition of a “figure”. Ironically, here, the word "figure" has become a figure and symbol itself; it no longer carries solely its literal meaning of "shape" and "image", but is used to convey the idea of symbolic representation. Just as the figure of an object represents part of its reality, figurative language represents some part of the idea being conveyed. 
 
-Thus, "figurative language" when defined may be recursively figurative: "figurative" refers not to literal definition of "figure" which is synonymous with "image", but to a more abstract definition of "figure" that is synonymous with symbolic representation. Since “figure” have been used liberally and persistently throughout the literature presented, there is no consistent and universal definition of "figure". Regardless, "figurative language" conveys the idea of language that is symbolic and abstract in nature, whether it implies the evocation of actual images or if it simply refers to language in the place of another.
-
-
-
-
+Thus, "figurative language" when defined may be recursively figurative: "figurative" refers not to literal definition of "figure" which is synonymous with "image", but to a more abstract definition of "figure" that is synonymous with symbolic representation. Since “figure” have been used liberally and persistently throughout the literature presented, there is no consistent and universal definition of "figure". However, through an analysis of the different usages of "figure", it is easy to reconcile its different meanings and understand how "figurative language" was so named.
 
 
 ## Quotes 
