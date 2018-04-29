@@ -61,6 +61,14 @@ Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Sha
 
 Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
+>Or, to make a more exact comparison, what would the most elementary arithmetic feel like, if we used the word twelve (12) sometimes for the number one (1), sometimes for the number two (2) and sometimes for the number twenty-one (21) as well, and had somehow to remember, or see, unassisted by our notation, which uses we were making of it at different places in our calculations? All these words, meaning, expression, metaphor, comparison, subject, **figure**, image, behave so, and
+when we recognize this we need look no further for a part, at least, of the explanation of the backward state of the study. Why rhetoricians have not long ago remedied this defect of language for their purpose, would perhaps be a profitable matter for reflection. (97)
+
+Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
+
+>The words 'figure' and 'image' are especially and additionally misleading here. They both sometimes stand for the whole double unit and sometimes for one member of it, the vehicle, as opposed to the other. But in addition they bring in a confusion with the sense in which an image is a copy or revival of a sense-perception of some sort, and so have made rhetoricians think that a figure of speech, an image, or imaginative comparison, must have something to do with the presence of images, in this other sense, in the mind's eye or the mind's ear. But, of course, it need not. No images of this sort need come in at any point.  ... We cannot too firmly recognize that how a figure of speech works has nothing necessarily to do with how any images, as copies or duplicates of sense perceptions, may, for reader or writer, be backing up his words.
+
+Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
 
 
 ## Examples
