@@ -44,13 +44,17 @@ Locke, John. An Essay Concerning Human Understanding. With a Life of the Author.
 
 Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
 
-> Thus the word statue may be explained to a blind man by other words, when picture cannot; his senses having given him the idea of **figure**, but not of colors, which therefore words cannot excite in him. (422) <sup>[3](#footnote3)</sup>
+> Thus the word statue may be explained to a blind man by other words, when picture cannot; his senses having given him the idea of **figure**, but not of colors, which therefore words cannot excite in him. (422) 
+
+Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
 
 
 > He was taught to distinguish, to recognize visually, what he had previously known through touch, to transform figures into bodies and bodies into figures. (34) 
+
 Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
 > Every object reveals just so much of itself to me as the mirror before me reveals of myself, that is, the **figure**, the frontal aspect. In order to know that I am more than this I must employ my other senses, or deduce that there is more by means of ideas. (36) 
+
 Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
 > The rounded form becomes a mere **figure**, the statue a flat engraving. Sight gives us dreams, touch gives us truth. (38) 
