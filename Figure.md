@@ -66,10 +66,13 @@ when we recognize this we need look no further for a part, at least, of the expl
 
 Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
 
->The words 'figure' and 'image' are especially and additionally misleading here. They both sometimes stand for the whole double unit and sometimes for one member of it, the vehicle, as opposed to the other. But in addition they bring in a confusion with the sense in which an image is a copy or revival of a sense-perception of some sort, and so have made rhetoricians think that a figure of speech, an image, or imaginative comparison, must have something to do with the presence of images, in this other sense, in the mind's eye or the mind's ear. But, of course, it need not. No images of this sort need come in at any point.  ... We cannot too firmly recognize that how a figure of speech works has nothing necessarily to do with how any images, as copies or duplicates of sense perceptions, may, for reader or writer, be backing up his words.
+>The words 'figure' and 'image' are especially and additionally misleading here. They both sometimes stand for the whole double unit and sometimes for one member of it, the vehicle, as opposed to the other. But in addition they bring in a confusion with the sense in which an image is a copy or revival of a sense-perception of some sort, and so have made rhetoricians think that a figure of speech, an image, or imaginative comparison, must have something to do with the presence of images, in this other sense, in the mind's eye or the mind's ear. But, of course, it need not. No images of this sort need come in at any point.  ... We cannot too firmly recognize that how a figure of speech works has nothing necessarily to do with how any images, as copies or duplicates of sense perceptions, may, for reader or writer, be backing up his words. (98)
 
 Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
 
+> Kames himself elsewhere takes some pride, and justifiably, in pointing out a type of figure which does not depend upon resemblance but upon other relations between tenor and vehicle. (106)
+
+Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
 
 ## Examples
 There are a bunch of examples of "figure" being used to generally denote metaphorical terms (e.g. where the text refers to a specific term such as metaphor or conceit, and then later says "this figure") so these examples are not included since they're trite. 
@@ -87,6 +90,9 @@ Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, 
 disclose themselves, we have the **poetic metaphor**. (68) <sup>[1](#footnote1)</sup>
 
 > There may be a resemblance between these two things, but it is not a resemblance sufficiently obvious ever to have presented itself to the writer as total identity. It had to be sought for specifically in order that two objects might be united in a figure. And the result of thus uniting them is not metaphor, but **conceit**. (63) <sup>[1](#footnote1)</sup>
+
+>Giddy brink, jovial wine, daring wound are examples of this figure. Here are adjectives that cannot be made to signify any quality of the substantives to which they are joined: (106-107)
+Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
 
 
 ## Footnotes
