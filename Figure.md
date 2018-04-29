@@ -17,21 +17,18 @@ Interesting to note, while in the above "figure" seems to refer to the physical 
 
 Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
 
-
-
-> Here the situations to which he naively applied the same term, seeing them as undistinguished, have grown apart; and
-lo, his simple speech has become a figure! (17) <sup>[1](#footnote1)</sup>
-
 > Mr. Arlo Bates declares explicitly: "The object of using figures is to add clearness, or force or elegance—or all of these—to the presentation of an idea. Constantly it happens that, by declaring that an unknown thing is like some known thing, the writer enables the reader to form an idea of it as it is Figures are used to increase the
 lucidity of style." (25) <sup>[1](#footnote1)</sup>
 
+Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
+
+
+
 > Acquiescing in the theory of rhetoric that the metaphor is an expression not necessarily of the speaker's own vision of things, but of his desire to make other people see them in a certain way, the "practical man" is straightway seized with a distrust of the **figure**, amounting almost to fear. He regards metaphors much as the old saints regarded women as charming snares, in which he may too easily be entangled. (30)<sup>[1](#footnote1)</sup>
 
+Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
 
  
-
-
-> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37) <sup>[1](#footnote1)</sup>
 
 
  
@@ -77,6 +74,11 @@ Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Sha
 
 ## Examples
 There are a bunch of examples of "figure" being used to generally denote metaphorical terms (e.g. where the text refers to a specific term such as metaphor or conceit, and then later says "this figure") so these examples are not included since they're trite. 
+
+
+> The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37) <sup>[1](#footnote1)</sup>
+
+Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
 
 > Our conclusions, then, as to the relationship between **metaphor** and **simile** must be quite contrary to those commonly held by the rhetoricians. The simile is not the earlier figure, transformed into metaphor by the simple device of cutting out the connective "as" or "like": but it is a stage later than metaphor in the process of developing a vague sensuous impression into the clear-cut judgment upon a given situation. The relation between these figures is more than merely verbal. It is a fundamental relationship of thought. (40) <sup>[1](#footnote1)</sup>
 
