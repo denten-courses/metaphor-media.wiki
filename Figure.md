@@ -1,19 +1,24 @@
 ## Synthesis
-The word "figure" refers to any use of language that is not literal and concrete in its meaning. In some texts, there is some conflation between what it means to be "metaphorical" and what it means to be "figurative". While some theorists, particularly in our earlier readings, seem to use the terms interchangeably, later theorists in particular become more discerning as they formalise the languages we use to describe language itself. Overall, there seems to be a trend that broadens the category of "figurative language" to include metaphorical language. 
+The word "figure" refers to any use of language that is not literal and concrete in its meaning. In some texts, there is some conflation between what it means to be "metaphorical" and what it means to be "figurative". While some theorists, particularly in our earlier readings, seem to use the terms interchangeably, later theorists in particular become more discerning as they formalise the languages we use to describe language itself. As theorists begin to explore the relationship between human language and a greater truth, "figure" increasingly begins to refer to a subset of the truth that we can experience, and "figurative language" begins to take on the meaning that "figure" often does in syllogism; that is, "figure" begins to refer to language that inherently points ideas not explicitly stated. Overall, there seems to be a trend that broadens the category of "figurative language" to include metaphorical language.
 
-Largely, the idea of metaphor relies on the idea of the transference of knowledge in the form of lexicon across domains. Consider the earliest discussions of "simile" in Aristotle's _Rhetoric_: He considers simile to be a type of metaphor since it implies this type of movement of knowledge. If we take "metaphor" to refer to the use of language that moves knowledge through transferred lexicon, using this formalised language, the earliest occurrences of the word "figure" in our literature can be best defined as a pronoun of sorts for _metaphorical_ language. In early literature, the word "figure" is used most often to stand in the place of words such as "simile", "metaphor", "metonymy", etc. 
+In our earliest readings, the word "figure" is itself a syllogistic figure that stands in the place of any type of metaphorical language. Largely, the idea of metaphor relies on the idea of the transference of knowledge in the form of lexicon across domains. Consider the earliest discussions of "simile" in Aristotle's _Rhetoric_: simile is categorised as a type of metaphor since it implies a movement of knowledge. If we take "metaphor" to refer to any use of language that moves knowledge through lexicon, then the earliest occurrences of the word "figure" in our literature functions linguistically similar to a pronoun of sorts for _metaphorical_ language; it is used most often to stand in the place of words such as "simile", "metaphor", "metonymy", etc.
 
-While metaphor has perpetually referred specifically to language that transfers word and meaning across domains of knowledge, figurative language has grown to refer to language that simply stands in the place of another. 
+Some theorists would later explore the truth and its relationship to human language. In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. He is one of the first authors we've read that discusses the idea of our realities relative to the words we use, so I felt that his quotes which made use of the word 'figure' were important, though 'figure' may be used differently.
+
+In these readings, the term "figure" refers often to the shape of an object. "Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
 
 
+
+
+***
 
 
 
 In the works of later authors, such as Richards, the term "figurative language" is inherently metaphorical itself. 
 
-"Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
 
-In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. He is one of the first authors we've read that discusses the idea of our realities relative to the words we use, so I felt that his quotes which made use of the word 'figure' were important, though 'figure' may be used differently.
+
+
 
 Nietzsche similarly makes a distinction between our experiences and truth; in particular, he calls that which we sense "forms". I'm choosing to leave the quotes here since it deals with what we can sense, the figures we can see.
 
