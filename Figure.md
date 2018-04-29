@@ -1,6 +1,7 @@
 ## Synthesis
-In our readings, "figure" in general refers generically to some language that stand in the place of another
-(figurative language), be it metaphor, simile, etc. 
+Throughout our readings over the course of the semester, there has been much scholarly debate over the definition of the word metaphor. While in early readings, many authors used the word "metaphor" to generally refer to the use of language that transfers meaning from one domain to another, later authors were more discerning. Though "metaphorical" and "figurative" is often used interchangeably, it can be argued that "figure" is more general. Figurative language refers to language that stands in the place of another, be it metaphor, simile, metalepsis, etc. 
+
+In the works of later authors, such as Richards, the term "figurative language" is inherently metaphorical itself. 
 
 "Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
 
