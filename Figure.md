@@ -3,7 +3,6 @@ In our readings, "figure" in general refers generically to some language that st
 (figurative language), be it metaphor, simile, etc. 
 
 "Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
-## Quotes
 
 In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. He is one of the first authors we've read that discusses the idea of our realities relative to the words we use, so I felt that his quotes which made use of the word 'figure' were important, though 'figure' may be used differently.
 
@@ -71,7 +70,7 @@ There are a bunch of examples of "figure" being used to generally denote metapho
 disclose themselves, we have the **poetic metaphor**. (68) <sup>[1](#footnote1)</sup>
 
 > There may be a resemblance between these two things, but it is not a resemblance sufficiently obvious ever to have presented itself to the writer as total identity. It had to be sought for specifically in order that two objects might be united in a figure. And the result of thus uniting them is not metaphor, but **conceit**. (63) <sup>[1](#footnote1)</sup>
-## Synthesis
+
 
 ## Footnotes
 <a name="footnote1">1</a>. Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
