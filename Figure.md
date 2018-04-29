@@ -1,5 +1,13 @@
 ## Synthesis
-Throughout our readings over the course of the semester, there has been much scholarly debate over the definition of the word metaphor. While in early readings, many authors used the word "metaphor" to generally refer to the use of language that transfers meaning from one domain to another, later authors were more discerning. Though "metaphorical" and "figurative" is often used interchangeably, it can be argued that "figure" is more general. Figurative language refers to language that stands in the place of another, be it metaphor, simile, metalepsis, etc. 
+The word "figure" refers to any use of language that is not literal and concrete in its meaning. In some texts, there is some conflation between what it means to be "metaphorical" and what it means to be "figurative". While some theorists, particularly in our earlier readings, seem to use the terms interchangeably, later theorists in particular become more discerning as they formalise the languages we use to describe language itself. Overall, there seems to be a trend that broadens the category of "figurative language" to include metaphorical language. 
+
+Largely, the idea of metaphor relies on the idea of the transference of knowledge in the form of lexicon across domains. Consider the earliest discussions of "simile" in Aristotle's _Rhetoric_: He considers simile to be a type of metaphor since it implies this type of movement of knowledge. If we take "metaphor" to refer to the use of language that moves knowledge through transferred lexicon, using this formalised language, the earliest occurrences of the word "figure" in our literature can be best defined as a pronoun of sorts for _metaphorical_ language. In early literature, the word "figure" is used most often to stand in the place of words such as "simile", "metaphor", "metonymy", etc. 
+
+While metaphor has perpetually referred specifically to language that transfers word and meaning across domains of knowledge, figurative language has grown to refer to language that simply stands in the place of another. 
+
+
+
+
 
 In the works of later authors, such as Richards, the term "figurative language" is inherently metaphorical itself. 
 
