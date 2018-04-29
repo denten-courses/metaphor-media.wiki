@@ -92,8 +92,12 @@ disclose themselves, we have the **poetic metaphor**. (68) <sup>[1](#footnote1)<
 > There may be a resemblance between these two things, but it is not a resemblance sufficiently obvious ever to have presented itself to the writer as total identity. It had to be sought for specifically in order that two objects might be united in a figure. And the result of thus uniting them is not metaphor, but **conceit**. (63) <sup>[1](#footnote1)</sup>
 
 >Giddy brink, jovial wine, daring wound are examples of this figure. Here are adjectives that cannot be made to signify any quality of the substantives to which they are joined: (106-107)
+
 Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 1965.
 
+> He knows that "shame," for instance, is not merely a "state," but  a movement of the eye, a color of the cheek, a certain quality of voice and set of the muscles; he knows this as "behavioristically" as the formal scientific behaviorist who would "reduce" the state itself to these corresponding bodily equivalents. He also knows, however, that these bodily equivalents are but part of the idiom of expression involved in the act. They are "figures." They are hardly other than "symbolizations". (425-426)
+
+Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. Accessed April 15, 2018. http://www.jstor.org/stable/4332286.
 
 ## Footnotes
 <a name="footnote1">1</a>. Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
