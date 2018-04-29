@@ -13,6 +13,12 @@ Interesting to note, while in the above "figure" seems to refer to the physical 
 
 ## Quotes 
 
+> This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95) 
+
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
+
+
+
 > Here the situations to which he naively applied the same term, seeing them as undistinguished, have grown apart; and
 lo, his simple speech has become a figure! (17) <sup>[1](#footnote1)</sup>
 
@@ -21,7 +27,7 @@ lucidity of style." (25) <sup>[1](#footnote1)</sup>
 
 > Acquiescing in the theory of rhetoric that the metaphor is an expression not necessarily of the speaker's own vision of things, but of his desire to make other people see them in a certain way, the "practical man" is straightway seized with a distrust of the **figure**, amounting almost to fear. He regards metaphors much as the old saints regarded women as charming snares, in which he may too easily be entangled. (30)<sup>[1](#footnote1)</sup>
 
-> This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95) <sup>[2](#footnote1)</sup>
+
  
 
 
@@ -29,20 +35,30 @@ lucidity of style." (25) <sup>[1](#footnote1)</sup>
 
 
  
-> The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two **figures** partaking of the same real essence of a circle should have different properties. (416) <sup>[3](#footnote3)</sup>
+> The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two **figures** partaking of the same real essence of a circle should have different properties. (416) 
 
-> Essences being thus distinguished into nominal and real, we may farther observe, that in the species of simple ideas and modes, they are always the same ; but in substances always quite different. Thus a **figure** including a space between three lines, is the real as well as nominal essence of a triangle ; it being not only the abstract idea to which the general name is annexed, but the very essentia or being of the thing itself, that foundation from which all its properties flow, and to which they are all inseparably annexed. (416 - 417) <sup>[3](#footnote3)</sup>
+Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
 
-> For were there now no circle existing any where in the world (as perhaps that **figure** exists not any where exactly marked out) yet the idea annexed to that name would not cease to be what it is; nor cease to be as a pattern to determine which of the particular figures we meet with have or have not a right to the name circle, and so to show which of them, by having that essence, was of that species. (417-418) <sup>[3](#footnote3)</sup>
+> Essences being thus distinguished into nominal and real, we may farther observe, that in the species of simple ideas and modes, they are always the same ; but in substances always quite different. Thus a **figure** including a space between three lines, is the real as well as nominal essence of a triangle ; it being not only the abstract idea to which the general name is annexed, but the very essentia or being of the thing itself, that foundation from which all its properties flow, and to which they are all inseparably annexed. (416 - 417) 
+
+Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
+
+> For were there now no circle existing any where in the world (as perhaps that **figure** exists not any where exactly marked out) yet the idea annexed to that name would not cease to be what it is; nor cease to be as a pattern to determine which of the particular figures we meet with have or have not a right to the name circle, and so to show which of them, by having that essence, was of that species. (417-418) 
+
+Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
 
 > Thus the word statue may be explained to a blind man by other words, when picture cannot; his senses having given him the idea of **figure**, but not of colors, which therefore words cannot excite in him. (422) <sup>[3](#footnote3)</sup>
 
 
-> He was taught to distinguish, to recognize visually, what he had previously known through touch, to transform figures into bodies and bodies into figures. (34) <sup>[4](#footnote4)</sup>
+> He was taught to distinguish, to recognize visually, what he had previously known through touch, to transform figures into bodies and bodies into figures. (34) 
+Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
-> Every object reveals just so much of itself to me as the mirror before me reveals of myself, that is, the **figure**, the frontal aspect. In order to know that I am more than this I must employ my other senses, or deduce that there is more by means of ideas. (36) <sup>[4](#footnote4)</sup>
+> Every object reveals just so much of itself to me as the mirror before me reveals of myself, that is, the **figure**, the frontal aspect. In order to know that I am more than this I must employ my other senses, or deduce that there is more by means of ideas. (36) 
+Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
-> The rounded form becomes a mere **figure**, the statue a flat engraving. Sight gives us dreams, touch gives us truth. (38) <sup>[4](#footnote4)</sup>
+> The rounded form becomes a mere **figure**, the statue a flat engraving. Sight gives us dreams, touch gives us truth. (38) 
+
+Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
 
 
