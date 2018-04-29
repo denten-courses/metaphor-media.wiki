@@ -1,7 +1,18 @@
-## Quotes
-### On Figurative Language
+## Synthesis
 In our readings, "figure" in general refers generically to some language that stand in the place of another
 (figurative language), be it metaphor, simile, etc. 
+
+"Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
+## Quotes
+
+In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. He is one of the first authors we've read that discusses the idea of our realities relative to the words we use, so I felt that his quotes which made use of the word 'figure' were important, though 'figure' may be used differently.
+
+Nietzsche similarly makes a distinction between our experiences and truth; in particular, he calls that which we sense "forms". I'm choosing to leave the quotes here since it deals with what we can sense, the figures we can see.
+
+Interesting to note, while in the above "figure" seems to refer to the physical form of something, in _Sculpture_, "figure" typically alludes to a drawn image. Here, a distinction between form and figure is made. However, there is a reoccurring theme that the "figure" is an incomplete truth:
+
+
+## Quotes 
 
 > Here the situations to which he naively applied the same term, seeing them as undistinguished, have grown apart; and
 lo, his simple speech has become a figure! (17) <sup>[1](#footnote1)</sup>
@@ -14,11 +25,10 @@ lucidity of style." (25) <sup>[1](#footnote1)</sup>
 > This seems to enjoin a crime or a vice ; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95) <sup>[2](#footnote1)</sup>
  
 
-### Figure - "Shape", "Image", that which is not real
-"Figure" is often used to denote that which is not reality. Not only does it refer specifically to different types of figurative language, it refers to other imitations of the truth. 
+
 > The metaphor grown entirely conscious of itself, conscious of the gap between reality and figure; divided into (a) Implied simile: 'he is a lion' and (b) Stated simile: 'he like a lion" (37) <sup>[1](#footnote1)</sup>
 
-In "An Essay on Human Understanding", Locke tends to use the word "figure" in reference to shape. He uses the figure of circles and triangles to illustrate his point about the fundamental disconnect between nature and the names we give. He is one of the first authors we've read that discusses the idea of our realities relative to the words we use, so I felt that his quotes which made use of the word 'figure' were important, though 'figure' may be used differently.
+
  
 > The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two **figures** partaking of the same real essence of a circle should have different properties. (416) <sup>[3](#footnote3)</sup>
 
@@ -28,7 +38,6 @@ In "An Essay on Human Understanding", Locke tends to use the word "figure" in re
 
 > Thus the word statue may be explained to a blind man by other words, when picture cannot; his senses having given him the idea of **figure**, but not of colors, which therefore words cannot excite in him. (422) <sup>[3](#footnote3)</sup>
 
-Interesting to note, while in the above "figure" seems to refer to the physical form of something, in _Sculpture_, "figure" typically alludes to a drawn image. Here, a distinction between form and figure is made. However, there is a reoccurring theme that the "figure" is an incomplete truth:
 
 > He was taught to distinguish, to recognize visually, what he had previously known through touch, to transform figures into bodies and bodies into figures. (34) <sup>[4](#footnote4)</sup>
 
@@ -38,9 +47,7 @@ Interesting to note, while in the above "figure" seems to refer to the physical 
 
 
 
-### Figures as "Forms" and images, that which we can sense
-Nietzsche similarly makes a distinction between our experiences and truth; in particular, he calls that which we sense "forms". I'm choosing to leave the quotes here since it deals with what we can sense, the figures we can see.
- 
+
 > Deception, flattering, lying, deluding, talking behind the back, putting up a false front, living in borrowed splendor, wearing a mask, hiding behind convention, playing a role for others and for oneself -- in short, a continuous fluttering around the solitary flame of vanity -- is so much the rule and the law among men that there is almost nothing which is less comprehensible than how an honest and pure drive for truth could have arisen among them. They are deeply immersed in illusions and in dream images; their eyes merely glide over the surface of things and see "forms". (80) <sup>[5](#footnote5)</sup>
 
 > To begin with, a nerve stimulus is transferred into an **image**: first metaphor. The image, in turn, is imitated in a sound: second metaphor. ... One can imagine a man who is totally deaf and has never had a sensation of sound and music. Perhaps such a person will gaze with astonishment at Chladni's sound figures. (82) <sup>[5](#footnote5)</sup>
