@@ -1,11 +1,9 @@
 ## Synthesis
-The word "figure" has been used in many ways throughout the course; while it most often refers to any non-literal use of language, "figure" has also been used to mean "shape". These two definitions are intrinsically inseparable; an understanding of what has been considered "figurative language" rests on what it means to be "figure", and in particular, the relationship of the "figure" with the "truth". 
-
-In texts, there is often some conflation between "metaphor" and "figure". While some translators, particularly in earlier readings, seem to use the terms interchangeably, later theorists become more discerning as they formalise the languages used describe language itself. Overall, there seems to be a trend that broadens the category of "figurative language" to include metaphorical language. While at first it may have at first referred to only  metaphorical language,  “figurative language” seems to have come to encompass any usage of language that describes an idea indirectly. 
+The word "figure" has been used in many ways throughout the course. First, there is often some conflation of "metaphor" with "figure". While some translators of earlier readings seem to use the two terms interchangeably, later theorists become more discerning as they formalise the languages used describe language itself. There seems to be a trend of broadening the category of "figurative language" such that it includes metaphorical language; as such, "figure" is often used to refer to any non-literal use of language. However, "figure" has also been used to mean "shape". These two usages are intrinsically inseparable since "figurative" so clearly stems from "figure"; so, an understanding of the relationship between the figurative and the literal can perhaps be reached from an exploration of the relationship of the "figure" to the "truth". 
 
 In our earliest readings, the word "figure" refers to metaphorical language. In this era of literature, metaphor primarily refers to the transference of knowledge across domains in the form of lexicon. Consider the earliest discussions of "simile" in Aristotle's _Rhetoric_: simile is categorised as a type of metaphor since it implies a similar movement of knowledge. If metaphor is indeed formally defined as language that moves knowledge across domains, then in the translations of the earliest literature, the word “figure” functions as a pronoun of sorts for _metaphorical_ language; it is used most to refer to words such as "simile", "metaphor", "metonymy", etc. Linguistically, the word “figure” serves as a syllogistic figure itself. It refers generically to any type of metaphorical language.
 
-As literature regarding metaphor and figurative language progresses, it is clear that there is a distinction between the figurative, whatever the figurative may be, and the literal/real. The translation of Augustine was perhaps the first example where the "real" and the "figure" is made to be mutually exclusive. Since any scripture that engenders vice is meant to be taken figuratively and not literally, there is the implication that the "figure" is in fact opposite of the truth. 
+As literature regarding metaphor and figurative language progresses, it is clear that there is a distinction between the figurative, whatever the figurative may be, and the literal/real. The translation of Augustine was perhaps the first example where the "real" and the "figure" is made to be mutually exclusive. Since any scripture that engenders vice is meant to be taken figuratively and not literally, there is the implication that the "figure", unrecognised, is in fact opposite of the truth. 
 
 In order to analyse the relationship between the figurative and the real, perhaps it is worthwhile to consider the literal meaning of a figure. Particularly, if the use of "figure" in "figurative language" stems from the Aristotelian idea that the strongest language sets an image, a figure, before men's eyes, then it is necessary to consider the relationship of figures as images to what is considered real.
 
@@ -13,31 +11,26 @@ Indeed, as philosophers begin to explore the relationship between human language
 
 A more recent literary theorist, Burkes, seems to subscribe to this idea. For example, he uses the physical expressions of an emotion to differentiate between the physical cues of an emotion from and the emotion itself. He calls the observable physical manifestations of shame “figures” and “symbols” of what is within. 
 
-If indeed the term “figurative language” stems from the intrinsic connection between “figures” and observable “images”, this implies that figurative images are poor representations of reality. More egregiously, it does not preclude the possibility that the figurative is exact opposite of reality (as is the case of "figures" in _On Christine Doctrine_). This seems to cause a contradiction in epistemological value of figurative language: If metaphors are indeed the transference of knowledge across domains, and metaphors are a form of figurative language, and figurative language is inherently an incomplete representation of the objects it seeks to describe, does this not imply that knowledge gleaned through metaphor is similarly incomplete and flawed?
+If indeed the term “figurative language” stems from the intrinsic connection between “figures” and observable “images”, this implies that figurative images are poor representations of reality. More egregiously, it does not preclude the possibility that the figurative is exact opposite of reality (as is the case of "figures" in _On Christine Doctrine_). On the surface, this seems to cause a contradiction in epistemological value of figurative language: If metaphors are indeed the transference of knowledge across domains, and metaphors are a form of figurative language, and figurative language is inherently an incomplete representation of the objects it seeks to describe, does this not imply that knowledge gleaned through metaphor is similarly incomplete and flawed?
 
 One author, Richards, will make the assertion that figurative language need not actually rely on images. Figurative language need not rely on direct image representations of a subject matter. As long as there is some relation between what he calls the “tenor” and “vehicle” (the subject and that which is used to describe the subject), not exclusively a imagistic one, then a language can be a figure. Perhaps to him, the term "figurative language" is itself figurative as it does not connect to the literal definition of a “figure”.
 
-Ironically, the word "figure" in the study of metaphors has become a metaphor itself; it no longer carries solely its literal meaning of "shape" and "image", but also conveys a sense of symbolism and representation. Thus, "figurative language" is itself recursively figurative: "figurative" refers not to literal definition of "figure" which is synonymous with "image", but to a more abstract definition of "figure" rooted in some logical connection between an idea and the language used to describe it. Since “figure” and “metaphor” have been used liberally and persistently throughout the literature presented, there have been many takes on what it means to be “figure” and “metaphor”. Though “figure” has been used in many ways throughout this course - first to refer to metaphorical language, second to refer to the shape of an object, third to refer to symbols, and fourth as a broad categorisation of language - the usage of “figure” need not be contradictory.
+Ironically, the word "figure" in the study of metaphors has become a metaphor itself; it no longer carries solely its literal meaning of "shape" and "image", but also conveys a sense of symbolism and representation: analogously, just as the figure of an object represents part of its reality, some figurative language represents some part of the idea being conveyed. Thus, "figurative language" is itself recursively figurative: "figurative" refers not to literal definition of "figure" which is synonymous with "image", but to a more abstract definition of "figure" rooted in some logical connection between an idea and the language used to describe it. Since “figure” and “metaphor” have been used liberally and persistently throughout the literature presented, there have been many takes on what it means to be “figure” and “metaphor”. Though “figure” has been used in many ways throughout this course - first to refer to metaphorical language, second to refer to the shape of an object, third to refer to symbols, and fourth as a broad categorisation of language - the usage of “figure” need not be contradictory.
 
 ## Quotes 
 
-> This seems to enjoin a crime or a vice; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us. (95) 
+> This seems to enjoin a crime or a vice; it is therefore a figure, enjoining that we should have a share in the sufferings of our Lord, and that we should retain a sweet and profitable memory of the fact that His flesh was wounded and crucified for us.
 
-Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p. 95
 
 > Mr. Arlo Bates declares explicitly: "The object of using figures is to add clearness, or force or elegance—or all of these—to the presentation of an idea. Constantly it happens that, by declaring that an unknown thing is like some known thing, the writer enables the reader to form an idea of it as it is Figures are used to increase the
-lucidity of style." (25) <sup>[1](#footnote1)</sup>
+lucidity of style."
 
-Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
+Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric._ (Ann Arbor, MI: The Inland Press, 1899): p. 25
 
+> Acquiescing in the theory of rhetoric that the metaphor is an expression not necessarily of the speaker's own vision of things, but of his desire to make other people see them in a certain way, the "practical man" is straightway seized with a distrust of the **figure**, amounting almost to fear. He regards metaphors much as the old saints regarded women as charming snares, in which he may too easily be entangled.
 
-
-> Acquiescing in the theory of rhetoric that the metaphor is an expression not necessarily of the speaker's own vision of things, but of his desire to make other people see them in a certain way, the "practical man" is straightway seized with a distrust of the **figure**, amounting almost to fear. He regards metaphors much as the old saints regarded women as charming snares, in which he may too easily be entangled. (30)<sup>[1](#footnote1)</sup>
-
-Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
-
- 
-
+Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric._ (Ann Arbor, MI: The Inland Press, 1899): p. 30
 
  
 > The frequent productions of monsters, in all the species of animals, and of changelings, and other strange issues of human birth, carry with them difficulties not possible to consist with this hypothesis: since it is as impossible, that two things, partaking exactly of the same real essence, should have different properties, as that two **figures** partaking of the same real essence of a circle should have different properties. (416) 
@@ -107,10 +100,12 @@ Richards, I. A. The Philosophy of Rhetoric. London: Oxford University Press, 196
 
 Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. Accessed April 15, 2018. http://www.jstor.org/stable/4332286.
 
-## Footnotes
+## Works Cited
+
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
+
 <a name="footnote1">1</a>. Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, MI: The Inland Press, 1899.
 
-<a name="footnote2">2</a>. Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
 
 <a name="footnote3">3</a> Locke, John. An Essay Concerning Human Understanding. With a Life of the Author. Vol. I. 2 vols. Boston: Cummings & Hilliard, 1813.
 
