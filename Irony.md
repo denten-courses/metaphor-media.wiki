@@ -1,7 +1,7 @@
-# Synthesis  
+## Synthesis  
+Irony
 
-
-# Definitions  
+## Definitions  
 Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 > And with those who employ irony, when they themselves are in earnest for irony shows contempt.  
  
@@ -22,7 +22,9 @@ Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.
 
 >  Irony arises when one tries, by the interaction of terms upon one another, to produce a development which uses all the terms. Hence, from the standpoint of this total form (this "perspective of perspectives"), none of the participating "sub-perspectives" can be treated as either precisely right or precisely wrong. They are all voices, or personalities, or positions, integrally affecting one another
 
-# Examples  
+Merriam-Webster’s collegiate dictionary (10th ed.). _Irony_. (2018). Springfield, MA: Merriam-Webster Incorporated.  
+
+## Examples  
    
 Aristotle,  Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
 > Or ironically, as for instance, " He said this and I answered that what would he have done, if he had proved this, and not simply that?"
@@ -33,7 +35,7 @@ Erasmus. _De Copia_, Book I, 32.
 Kant, Bernard. _Critique of Judgement_, Macmillan and Co, 1941. xl.
 > "Kant seems," says Goethe, "to have woven a certain element of irony into his method. For, while at one time he seemed to be bent on limiting our faculties of knowledge in the narrowest way, at another time he pointed, as it were with a side gesture, beyond the limits which he himself and drawn."
   
-# Citations  
+## Citations  
 Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 Cicerom Watson. _Oratory and Orators_, Harper and Brothers, LXVI 162.  
 Erasmus. _De Copia_, Book I, 32.  
@@ -41,3 +43,4 @@ Quintilian. _Institutes of Oratory_, Book IX, ch III.
 Kant, Bernard. _Critique of Judgement_, Macmillan and Co, 1941. xl.  
 Nietzsche, Breazeale. _Philosophy and Truth_, Humanities Press, NJ. 90.  
 Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
+Merriam-Webster’s collegiate dictionary (10th ed.). (2018). Springfield, MA: Merriam-Webster Incorporated.  
