@@ -1,3 +1,6 @@
+# Synthesis  
+
+
 # Definitions  
 Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 > And with those who employ irony, when they themselves are in earnest for irony shows contempt.  
@@ -5,7 +8,7 @@ Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.
 Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
 > We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another.  
   
-Cicero; Watson; _Oratory and Orators_, Harper and Brothers, LXVI 162.
+Cicero; Watson; _Oratory and Orators_, Harper and Brothers, LXVI 162.  
 > It is an elegant kind of humor, satirical with a mixture of gravity, and adapted to oratory as well as to polite conversation. 
   
 Quintilian; _Institutes of Oratory_, Book IX, ch III.
@@ -29,5 +32,12 @@ Erasmus; _De Copia_, Book I, 32.
 
 Kant; J. H. Bernard; _Critique of Judgement_, Macmillan and Co, 1941. xl.
 > "Kant seems," says Goethe, "to have woven a certain element of irony into his method. For, while at one time he seemed to be bent on limiting our faculties of knowledge in the narrowest way, at another time he pointed, as it were with a side gesture, beyond the limits which he himself and drawn."
-
-# Synthesis  
+  
+# Citations  
+Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
+Cicero; Watson; _Oratory and Orators_, Harper and Brothers, LXVI 162.  
+Erasmus; _De Copia_, Book I, 32.  
+Quintilian; _Institutes of Oratory_, Book IX, ch III.  
+Kant; J. H. Bernard; _Critique of Judgement_, Macmillan and Co, 1941. xl.  
+Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.  
+Burke; _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
