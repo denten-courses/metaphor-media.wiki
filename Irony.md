@@ -2,42 +2,42 @@
 
 
 # Definitions  
-Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
+Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 > And with those who employ irony, when they themselves are in earnest for irony shows contempt.  
  
-Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
+Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
 > We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another.  
   
-Cicero; Watson; _Oratory and Orators_, Harper and Brothers, LXVI 162.  
+Cicero, Watson. _Oratory and Orators_, Harper and Brothers, LXVI 162.  
 > It is an elegant kind of humor, satirical with a mixture of gravity, and adapted to oratory as well as to polite conversation. 
   
-Quintilian; _Institutes of Oratory_, Book IX, ch III.
+Quintilian. _Institutes of Oratory_, Book IX, ch III.
 > I have found some who speak of irony as dissimulation, but, in view of the fact that this latter name [p. 401] does not cover the whole range of this figure, I shall follow my general rule and rest content with the Greek term. Irony involving a figure does not differ from the irony which is a trope, as far as its genus is concerned, since in both cases we understand something which is the opposite of what is actually said; on the other hand, a careful consideration of the species of irony will soon reveal the fact that they differ.  
 
-Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.
+Nietzsche, Breazeale. _Philosophy and Truth_, Humanities Press, NJ. 90.
 > ...and puts it back together in an ironic fashion, pairing the most alien things and separating the closest...  
 
-Burke; _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
+Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
 > For _irony_ we could substitute _dialectic_...A dialectic aims to give us a representation by the use of mutually related or interacting perspectives - and this resultant perspective of perspectives will necessarily be a reduction in the sense that a chart drawn to scale is a reduction of the area charted.
 
 >  Irony arises when one tries, by the interaction of terms upon one another, to produce a development which uses all the terms. Hence, from the standpoint of this total form (this "perspective of perspectives"), none of the participating "sub-perspectives" can be treated as either precisely right or precisely wrong. They are all voices, or personalities, or positions, integrally affecting one another
 
 # Examples  
    
-Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
+Aristotle,  Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
 > Or ironically, as for instance, " He said this and I answered that what would he have done, if he had proved this, and not simply that?"
   
-Erasmus; _De Copia_, Book I, 32.
+Erasmus. _De Copia_, Book I, 32.
 > Or we can use irony (ironia): 'You did not win much praise' can be rephrased as 'That was indeed splendid praise you won' 
 
-Kant; J. H. Bernard; _Critique of Judgement_, Macmillan and Co, 1941. xl.
+Kant, Bernard. _Critique of Judgement_, Macmillan and Co, 1941. xl.
 > "Kant seems," says Goethe, "to have woven a certain element of irony into his method. For, while at one time he seemed to be bent on limiting our faculties of knowledge in the narrowest way, at another time he pointed, as it were with a side gesture, beyond the limits which he himself and drawn."
   
 # Citations  
-Aristotle; John Freese; _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
-Cicero; Watson; _Oratory and Orators_, Harper and Brothers, LXVI 162.  
-Erasmus; _De Copia_, Book I, 32.  
-Quintilian; _Institutes of Oratory_, Book IX, ch III.  
-Kant; J. H. Bernard; _Critique of Judgement_, Macmillan and Co, 1941. xl.  
-Nietzsche; Breazeale; _Philosophy and Truth_, Humanities Press, NJ. 90.  
-Burke; _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
+Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
+Cicerom Watson. _Oratory and Orators_, Harper and Brothers, LXVI 162.  
+Erasmus. _De Copia_, Book I, 32.  
+Quintilian. _Institutes of Oratory_, Book IX, ch III.  
+Kant, Bernard. _Critique of Judgement_, Macmillan and Co, 1941. xl.  
+Nietzsche, Breazeale. _Philosophy and Truth_, Humanities Press, NJ. 90.  
+Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
