@@ -2,25 +2,25 @@
 
 ## Definitions
 ### Aristotle, _Poetics_
-> Every word is either current, or strange, or metaphorical, or ornamental, or newly-coined, or lengthened, or contracted, or altered. 
-> By a current or proper word I mean one which is in general use among a people; by a **strange** word, one which is in use in another country (_Poetics_, Chapter XXI, 77).
+Every word is either current, or strange, or metaphorical, or ornamental, or newly-coined, or lengthened, or contracted, or altered. 
+By a current or proper word I mean one which is in general use among a people; by a **strange** word, one which is in use in another country (_Poetics_, Chapter XXI, 77).
 
-> A diction that is made up of strange (or rare) terms is a **jargon**. A certain infusion, therefore, of these elements is necessary to style; for the strange (or rare) word, the metaphorical, the ornamental, and the other kinds above mentioned, will raise it above the commonplace and mean, while the use of proper words will make it perspicuous (_Poetics_, Chapter XXII, 83).
+A diction that is made up of strange (or rare) terms is a **jargon**. A certain infusion, therefore, of these elements is necessary to style; for the strange (or rare) word, the metaphorical, the ornamental, and the other kinds above mentioned, will raise it above the commonplace and mean, while the use of proper words will make it perspicuous (_Poetics_, Chapter XXII, 83).
 
-> Metaphor is the application of an **alien** name by transference either from genus to species, or from species to genus, or from species to species, or by analogy, that is, proportion...There is another way in which this kind of metaphor may be employed. We may apply an **alien** term, and then deny of that term one of its proper attributes; as if we were to call the shield, not 'the cup of Ares,' but 'the wineless cup' (_Poetics_, Chapter XXI, 78-9). 
+Metaphor is the application of an **alien** name by transference either from genus to species, or from species to genus, or from species to species, or by analogy, that is, proportion...There is another way in which this kind of metaphor may be employed. We may apply an **alien** term, and then deny of that term one of its proper attributes; as if we were to call the shield, not 'the cup of Ares,' but 'the wineless cup' (_Poetics_, Chapter XXI, 78-9). 
 
 Aristotle. _The Poetics of Aristotle_. London: Macmillan and Co., Limited, 1902.
 
 ### Aristotle, _The Art of Rhetoric_
-> ...for departure from the ordinary makes it appear more dignified. In this respect men feel the same in regard to style as in regard to **foreigners** and fellow-citizens. Wherefore we should give our language a “**foreignd** air”; for men admire what is remote, and that which excites admiration is pleasant (_Rhetoric_, Book III, Chapter 2, 351).
+...for departure from the ordinary makes it appear more dignified. In this respect men feel the same in regard to style as in regard to **foreigners** and fellow-citizens. Wherefore we should give our language a “**foreignd** air”; for men admire what is remote, and that which excites admiration is pleasant (_Rhetoric_, Book III, Chapter 2, 351).
 
-> Footnote: It is impossible to find a satisfactory English equivalent for the terms ξένος, ξενικός, τὸ ξενίζον, as applied to style. “**Foreign**” does not really convey the idea, which is rather that of something opposed to “home-like,”—out-of-the way, as if from “abroad.” Jebb suggests “distinctive” (_Rhetoric_, Book III, Chapter 2, 351). 
+Footnote: It is impossible to find a satisfactory English equivalent for the terms ξένος, ξενικός, τὸ ξενίζον, as applied to style. “**Foreign**” does not really convey the idea, which is rather that of something opposed to “home-like,”—out-of-the way, as if from “abroad.” Jebb suggests “distinctive” (_Rhetoric_, Book III, Chapter 2, 351). 
 
-> It is metaphor above all that gives perspicuity, pleasure, and a **foreign** air, and it cannot be learnt from anyone else... (_Rhetoric_, Book III, Chapter 2, 355)
+It is metaphor above all that gives perspicuity, pleasure, and a **foreign** air, and it cannot be learnt from anyone else... (_Rhetoric_, Book III, Chapter 2, 355)
 
-> This is why compound words are especially employed by dithyrambic poets, who are full of noise; strange words by epic poets, for they imply dignity and self-assertion... (_Rhetoric_, Book III, Chapter 3, 365)
+This is why compound words are especially employed by dithyrambic poets, who are full of noise; strange words by epic poets, for they imply dignity and self-assertion... (_Rhetoric_, Book III, Chapter 3, 365)
 
-> Now we do not know the meaning of **strange** words, and proper terms we know already...as to words, they are popular if they contain metaphor, provided it be neither **strange**, for then it is difficult to take in at a glance, nor superficial... (_Rhetoric_, Book III, Chapter 10, 397-9) 
+Now we do not know the meaning of **strange** words, and proper terms we know already...as to words, they are popular if they contain metaphor, provided it be neither **strange**, for then it is difficult to take in at a glance, nor superficial... (_Rhetoric_, Book III, Chapter 10, 397-9) 
 
 Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996.
 
