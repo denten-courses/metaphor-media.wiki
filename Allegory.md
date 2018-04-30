@@ -1,6 +1,6 @@
 Allegory: a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one.
 
-# Quotes/Definitions
+## Quotes/Definitions
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >	Those jests also lie in words, which spring from some allegorical
 >	phraseology, or from a metaphorical use of some one word, or from 
@@ -52,7 +52,7 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	people, with the result that the language which had been 
 >	created to ensure clarity was changed into a mystery" (182)
 
-# Examples
+## Examples
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >	"From allegorical phraseology: as when Rusca, in old times, 
 >	proposed the law to fix the ages of candidates for offices, and 
@@ -86,7 +86,7 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	treacherous and shifty person must be countered with lies and cunning.'
 
 
-# Synthesis
+## Synthesis
 * A lot of the early writers tended to focus on defining allegory, and fitting it in as an example of the evolution of metaphor or of another literary trope. 
 
 	* Cicero argued that the use case for allegory was in what he termed "jest." Cicero also tied allegory to irony (similarity of usage). 
@@ -107,7 +107,7 @@ Although he does not specifically use the word "allegory" here, this quote discu
 
 
 
-# Citations
+## Citations
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
 
 <a name="footnote2">2</a>. Quintilian, Harold Edgeworth. Butler, and James Loeb. The institutio oratoria of Quintilian. Cambridge, MA: Harvard University Press., 1953.
