@@ -1,5 +1,9 @@
 ## Synthesis  
-Irony is 
+Irony is a class of metaphor that in the broadest sense is used to indicate something different from surface meaning. Irony can take many forms, including as a rhetorical device, a literary technique, a dramatic presentation, or an situation. Unlike the definitions of many other metaphorical constructs, the basic definition of irony has remained relatively consistent. While there has been discussion and disagreement over the different classes of irony, this dictionary entry serves to give a broader overview of the term and so will only provide a cursory look at these classes.  
+  
+Irony derives from the Greek dramatic tradition. The earliest uses of irony relates to Greek drama, in which the term ironia was used to describe the construct of a particular event that was seen as ironic on stage or in real life situations that were then metaphorically retrofitted to have similar context to the stage. Such events are generally ironic because the observer - in the dramatic tradition, the literal audience - is aware of some outside information that the actors of the event are not privy to, with such information being important to determining how said actors intend to behave. The idea of hidden information separate from surface presentation forms the root of all derivative definitions of 'irony'.  
+  
+
 
 ## Definitions  
 Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
