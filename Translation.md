@@ -12,15 +12,15 @@
 Aristotle. _The Poetics of Aristotle_. London: Macmillan and Co., Limited, 1902.
 
 ### Aristotle, _The Art of Rhetoric_
-...for departure from the ordinary makes it appear more dignified. In this respect men feel the same in regard to style as in regard to **foreigners** and fellow-citizens. Wherefore we should give our language a “**foreignd** air”; for men admire what is remote, and that which excites admiration is pleasant (_Rhetoric_, Book III, Chapter 2, 351).
+> ...for departure from the ordinary makes it appear more dignified. In this respect men feel the same in regard to style as in regard to **foreigners** and fellow-citizens. Wherefore we should give our language a “**foreignd** air”; for men admire what is remote, and that which excites admiration is pleasant (_Rhetoric_, Book III, Chapter 2, 351).
 
-Footnote: It is impossible to find a satisfactory English equivalent for the terms ξένος, ξενικός, τὸ ξενίζον, as applied to style. “**Foreign**” does not really convey the idea, which is rather that of something opposed to “home-like,”—out-of-the way, as if from “abroad.” Jebb suggests “distinctive” (_Rhetoric_, Book III, Chapter 2, 351). 
+> Footnote: It is impossible to find a satisfactory English equivalent for the terms ξένος, ξενικός, τὸ ξενίζον, as applied to style. “**Foreign**” does not really convey the idea, which is rather that of something opposed to “home-like,”—out-of-the way, as if from “abroad.” Jebb suggests “distinctive” (_Rhetoric_, Book III, Chapter 2, 351). 
 
-It is metaphor above all that gives perspicuity, pleasure, and a **foreign** air, and it cannot be learnt from anyone else... (_Rhetoric_, Book III, Chapter 2, 355)
+> It is metaphor above all that gives perspicuity, pleasure, and a **foreign** air, and it cannot be learnt from anyone else... (_Rhetoric_, Book III, Chapter 2, 355)
 
-This is why compound words are especially employed by dithyrambic poets, who are full of noise; strange words by epic poets, for they imply dignity and self-assertion... (_Rhetoric_, Book III, Chapter 3, 365)
+> This is why compound words are especially employed by dithyrambic poets, who are full of noise; strange words by epic poets, for they imply dignity and self-assertion... (_Rhetoric_, Book III, Chapter 3, 365)
 
-Now we do not know the meaning of **strange** words, and proper terms we know already...as to words, they are popular if they contain metaphor, provided it be neither **strange**, for then it is difficult to take in at a glance, nor superficial... (_Rhetoric_, Book III, Chapter 10, 397-9) 
+> Now we do not know the meaning of **strange** words, and proper terms we know already...as to words, they are popular if they contain metaphor, provided it be neither **strange**, for then it is difficult to take in at a glance, nor superficial... (_Rhetoric_, Book III, Chapter 10, 397-9) 
 
 Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996.
 
