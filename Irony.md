@@ -1,5 +1,5 @@
 ## Synthesis  
-Irony
+Irony is 
 
 ## Definitions  
 Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
@@ -22,7 +22,10 @@ Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.
 
 >  Irony arises when one tries, by the interaction of terms upon one another, to produce a development which uses all the terms. Hence, from the standpoint of this total form (this "perspective of perspectives"), none of the participating "sub-perspectives" can be treated as either precisely right or precisely wrong. They are all voices, or personalities, or positions, integrally affecting one another
 
-Merriam-Webster’s collegiate dictionary (10th ed.). _Irony_. (2018). Springfield, MA: Merriam-Webster Incorporated.  
+Merriam-Webster’s collegiate dictionary (10th ed.). _Irony_. (2018). Springfield, MA: Merriam-Webster Inc.  
+> The use of words to express something other than and especially the opposite of the literal meaning.  
+> Incongruity between the actual result of a sequence of events and the normal or expected result.   
+
 
 ## Examples  
    
