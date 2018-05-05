@@ -1,4 +1,20 @@
-Allegory: a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one.
+## Synthesis
+The Oxford English Dictionary defines allegory as "a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one." Allegory, however, has evolved over the years, both in terms of usage and definition.
+
+* A lot of the early writers tended to focus on defining allegory, and fitting it in as an example of the evolution of metaphor or of another literary trope. 
+
+	* Cicero argued that the use case for allegory was in what he termed "jest." Cicero also tied allegory to irony (similarity of usage). 
+
+* Early writers also tended to discuss various forms of allegory, such as fables and what they termed "enigmas" (which are basically obscure/confusing allegories).
+
+	* Augustine relates allegory directly to the enigma, making them almost interchangeable. They are both figurative, not literal, and they both obscure. Augustine wrestles with allegory and enigma strictly within the Christian context. But he is not the only writer we have read with a heavy Christian bent. 
+	* Hobbes based the origin of language with Christianity. He said that "[t]he first author of Speech was God himself" (13)<sup>[6](#footnote6)</sup>. What is interesting is that he describes metaphor as an abuse of language for "deceiv[ing] others" when used "in other sense than that they are ordained for" (15). Allegory, by extension, would fall under a deception. Yet at the same time, God and many Christian texts are laden with allegory, something that Augustine wrestled with many many years earlier!
+
+	* Erasmus thought of allegory as an extension of metaphor beyond a single word. He also noted that allegory often resulted in "enigma" which wasn't a bad thing; he argued that writing should be sometimes a little mysterious, so that "people should be compelled to investigate and learn some things themselves" (336).
+
+	* Condillac also talks about enigma and fable, which past writers have seemed to relate to allegory either as subsets or as closely related tropes. He discusses how fable evolved into enigma, as writers changed from clarity to mystery.
+
+* Later writers don't discuss allegory directly. In general, later writers tend to delve into deeply specialized schools of thought, which are harder to understand and are less about the discussion of language and literary tropes, and more about linguistic disturbances and intersections. It's more interesting to read, harder to understand immediately (perhaps why it's more interesting), and also more tangentially related to allegory. 
 
 ## Quotes/Definitions
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
@@ -84,28 +100,6 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	wine needs no bush,' that is, 'a good thing does not need any other
 >	recommendation'; 'treat a Cretan like a Cretan,' that is, 'a 
 >	treacherous and shifty person must be countered with lies and cunning.'
-
-
-## Synthesis
-* A lot of the early writers tended to focus on defining allegory, and fitting it in as an example of the evolution of metaphor or of another literary trope. 
-
-	* Cicero argued that the use case for allegory was in what he termed "jest." Cicero also tied allegory to irony (similarity of usage). 
-
-* Early writers also tended to discuss various forms of allegory, such as fables and what they termed "enigmas" (which are basically obscure/confusing allegories).
-
-	* Augustine relates allegory directly to the enigma, making them almost interchangeable. They are both figurative, not literal, and they both obscure. Augustine wrestles with allegory and enigma strictly within the Christian context. But he is not the only writer we have read with a heavy Christian bent. 
-	* Hobbes based the origin of language with Christianity. He said that "[t]he first author of Speech was God himself" (13)<sup>[6](#footnote6)</sup>. What is interesting is that he describes metaphor as an abuse of language for "deceiv[ing] others" when used "in other sense than that they are ordained for" (15). Allegory, by extension, would fall under a deception. Yet at the same time, God and many Christian texts are laden with allegory, something that Augustine wrestled with many many years earlier!
-
-	* Erasmus thought of allegory as an extension of metaphor beyond a single word. He also noted that allegory often resulted in "enigma" which wasn't a bad thing; he argued that writing should be sometimes a little mysterious, so that "people should be compelled to investigate and learn some things themselves" (336).
-
-	* Condillac also talks about enigma and fable, which past writers have seemed to relate to allegory either as subsets or as closely related tropes. He discusses how fable evolved into enigma, as writers changed from clarity to mystery.
-
-* Later writers don't discuss allegory directly. In general, later writers tend to delve into deeply specialized schools of thought, which are harder to understand and are less about the discussion of language and literary tropes, and more about linguistic disturbances and intersections. It's more interesting to read, harder to understand immediately (perhaps why it's more interesting), and also more tangentially related to allegory. 
-
-
-
-
-
 
 ## Citations
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
