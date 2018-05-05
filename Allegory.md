@@ -1,21 +1,25 @@
 ## Synthesis
-The Oxford English Dictionary defines allegory as "a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one." Allegory, however, has evolved over the years, both in terms of usage and definition.
+The Oxford English Dictionary defines allegory as "a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one." This definition of allegory, however, is not completely comprehensive. Early writers were more concerned with allegory as a literary trope, and thus defined it based on use cases or in relation to other literary/rhetorical tropes such as metaphor and irony; many early writers also separated allegory into "allegory" and "enigma" which will be discussed later. Later writers made few direct references to allegory, instead pushing literary tropes (including allegory) in progressively figurative ways. In general, allegory can be examined along two lines of analysis: through its usage as a literary trope (and relatedly, its composition), and through the effect on the reader/receiver. 
 
-A lot of the early writers tended to focus on defining allegory, and fitting it in as an example of the evolution of metaphor or of another literary trope. Cicero argued that the use case for allegory was in what he termed "jest." Cicero also tied allegory to irony (similarity of usage). 
+Allegory was born in a storytelling tradition, and its origins as such are noted in Greco-Roman writings. For example, Cicero never directly defined allegory, instead choosing to present it in relation to dramatic/comedic oration, along with metaphor and irony. Cicero relates allegory, metaphor, and irony in terms of their use case: as comedic "jest" (an insipid or witty response of one character to another). An allegory was not constrained to being a story/poem/picture, but could simply be a phrase from another source that revealed a hidden (comedic) meaning. This use case is one dimensional and simplistic - summarized as allegory is used for comedic effect/surprise on the audience. Yet this is problematic in the case where the source reference is lost or otherwise not understood by the audience. 
 
-Early writers also tended to discuss various forms of allegory, such as fables and what they termed "enigmas" (which are basically obscure/confusing allegories).
+Similarly, allegory is also presented in relation to other literary tropes based on composition. For example, Erasmus thought of allegory as simply a broad metaphor extended over multiple words. The metaphor in this instance would not have to be a reference to another specific work, just simply a substitution of something else in general. This definition, however, does not address the effect on the receiver.
 
-	* Augustine relates allegory directly to the enigma, making them almost interchangeable. They are both figurative, not literal, and they both obscure. Augustine wrestles with allegory and enigma strictly within the Christian context. But he is not the only writer we have read with a heavy Christian bent. 
-	* Hobbes based the origin of language with Christianity. He said that "[t]he first author of Speech was God himself" (13)<sup>[6](#footnote6)</sup>. What is interesting is that he describes metaphor as an abuse of language for "deceiv[ing] others" when used "in other sense than that they are ordained for" (15). Allegory, by extension, would fall under a deception. Yet at the same time, God and many Christian texts are laden with allegory, something that Augustine wrestled with many many years earlier!
+The analysis of allegory in general becomes much more interesting when the effect on the receiver is taken into account. Previously we have noted allegory's potential problem of confusion if the audience does not understand the reference; when that obscurity is intentional, the allegory is then what other writers termed "enigma." This categorization/definition of allegory based solely on effect on the receiver - allegory if understood, enigma if not understood - is also problematic because it is inherently subjective and has to be applied on a case-by-case basis. However, "enigma" is often discussed in a Christian context, where the subjectivity is almost treated as intentional (e.g. God's words have many meanings).
 
-	* Erasmus thought of allegory as an extension of metaphor beyond a single word. He also noted that allegory often resulted in "enigma" which wasn't a bad thing; he argued that writing should be sometimes a little mysterious, so that "people should be compelled to investigate and learn some things themselves" (336).
+For example, the Christian theologian Augustine discusses allegory and enigma interchangeably. He describes them based on their usage and characteristics (allegory is figurative, therefore obscure language), and then wrestles with the outcomes of obscurity. One warning he gives is to interpret rationally, and the example he gives is that keeping a harlot is sinful, but when done in course of prophecy (prophet Hosea), it is an allegory for the people's unfaithfulness by practicing idolatry and not be read as in its sinful context but in its allegorical context. Thus, the obscurity heightens the allegory, forcing readers to investigate the text further to understand the allegory. This is a sentiment that Erasmus also shared (citing that texts should be "a little mysterious" so that readers would "learn some things themselves" [336]).
+
+As an aside, Hobbes bases the origin of language with Christianity (he said that "[t]he first author of Speech was God himself" (13)<sup>[6](#footnote6)</sup>). What is interesting is that he describes metaphor as an abuse of language for "deceiv[ing] others" when used "in other sense than that they are ordained for" (15). Allegory, by extension, would fall under a deception. Yet at the same time, God and many Christian texts are laden with allegory, something that Augustine wrestled with many many years earlier.
 
 	* Condillac also talks about enigma and fable, which past writers have seemed to relate to allegory either as subsets or as closely related tropes. He discusses how fable evolved into enigma, as writers changed from clarity to mystery.
 
 Later writers don't discuss allegory directly. In general, later writers tend to delve into deeply specialized schools of thought, which are harder to understand and are less about the discussion of language and literary tropes, and more about linguistic disturbances and intersections. It's more interesting to read, harder to understand immediately (perhaps why it's more interesting), and also more tangentially related to allegory. 
 
-## Quotes/Definitions
+## Quotes
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
+>	Such jests are insipid, or witty only when another answer is expected;
+> 	for our surprise (as I observed before) naturally amuses us; and thus
+>	when we are deceived, as it were, in our expectation, we laugh.
 >	Those jests also lie in words, which spring from some allegorical
 >	phraseology, or from a metaphorical use of some one word, or from 
 >	using words ironically. (159) 
@@ -35,6 +39,11 @@ Later writers don't discuss allegory directly. In general, later writers tend to
 >	placed in such a way as to obscure the sense, and make it 
 >	allegorical or enigmatical, which is the kind of expression 
 >	properly called figurative." (92)
+
+>	"And everything of this nature is there narrated we are to take
+>	not only its historical and literal, but also in its figurative
+>	and prophetical sense, and to interpret as bearing ultimately 
+>	upon the end of love towards God or our neighbour, or both." (93)
 
 ### Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
 >	"Allegory has the same effect as metaphor. In fact, allegory is
@@ -74,6 +83,17 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	_Marcus Pinarius Rusca, if I speak against you, will you speak _
 >	_ill of me as you have spoken of others? As you shall sow,_ 
 >	replied he, _so you shall reap_" (159-160)
+
+### Augustine, On Christian Doctrine, Book III: Ch. 1-41 (pp. 80-105). <sup>[3](#footnote3)</sup>
+>	"Keeping company with a harlot, for example, is one thing when
+>	it is the result of abandoned manners, another thing when it is
+>	done in the course of his prophecy by the prophet Hosea." (92)
+
+>	"But in the saying addressed to Jeremiah, 'See, I have this day
+>	set thee over the nations, and over the kingdom, to root out, to
+>	pull down, and to destroy, and to throw down, there is no doubt
+>	that the whole of the language is figurative, and to be referred
+> 	to the end I have spoken of." (93)
 
 ### Quintillian. Institutes of Oratory Vol II Book V:XI. <sup>[2](#footnote2)</sup>
 >	"fables...are specially attractive to rude and uneducated 
