@@ -1,9 +1,17 @@
 ## Synthesis
-These various characterizations of a trope are all fairly cohesive. Their strongest unifying feature is the notion of some recurring form of symbolism and its relation to other literary devices. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. A trope is similar to a metaphor in that both are shorthand for meaning, but 
+The dictionary definition of a trope is simply a "figurative or metaphorical use of a word or expression" (Merriam-Webster) which is a huge umbrella over other literary terms. Metaphor, therefore, falls under the subset of tropes, as well as nearly any other form of figurative language.
 
 Burke and Buck assume that a trope is a superset of metaphors and their cousins - irony, metonymy, and synecdoche. But, like a lot of the other texts we've read, these are fairly prescriptive approaches. Other terms we've discussed, like allegories and fables, still fall under the broader definition of tropes. However, it's hard to find a place for them in the four iron categories that they have defined.
 
 A trope can also draw from other materials and themes. In addition to a metaphor invoking some "tension" in the reader that then creates the metaphor's power upon release, a trope transcends the written text by inducing recall - the reader associates the context with the last time they encountered a similar device. The literary power of the trope comes not from the tension it creates, but the connections. 
+
+These various characterizations of a trope are all fairly cohesive. Their strongest unifying feature is the notion of some recurring form of symbolism and its relation to other literary devices. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. A trope is similar to a metaphor in that both are shorthand for meaning, but tropes are much more broad.
+
+Hobbes counters this idea by introducing the trope as distinct from a metaphor, mentioning them both in the same sentence but perhaps implying they're different things: "Metaphors, and Tropes of speech". However, he does mention them in a fairly dismissive tone, so his distinctions between the two aren't as thoughtfully prescriptive as his other distinctions.
+
+Tropes are usually mentioned in modern language with some context (like "the trope of x") instead of brought up on their own. For example, the trope of assigning real-life office metaphors to operating systems occurs incredibly often. This happens because it has proven to be useful. The trope of the shoehorned romantic relationship in blockbuster films is also a recurring event, but in entertainment a narrative trope is usually viewed negatively since it implies a lack of creativity.
+
+Merriam-Webster Dictionary, 3rd ed., s.v. "trope."
 
 ## Quotes
 
@@ -67,3 +75,11 @@ Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38.
 Hobbes, Thomas. _Leviathan_. (London: Cambridge University Press, 1904).
 
 ***
+
+>  It is an evanescent moment that we
+>  shall deal with - for not only does the dividing line between
+>  the figurative and literal usages shift, but also the four tropes
+>  shade into one another. Give a man but one of them, tell him
+>  to exploit its possibilities, and if he is thorough in doing so, he
+>  will come upon the other three.
+Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. http://www.jstor.org/stable/4332286.
