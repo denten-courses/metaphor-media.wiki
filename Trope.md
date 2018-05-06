@@ -1,16 +1,11 @@
-# Definition
-_noun_
-1. a figurative or metaphorical use of a word or expression
-2. a significant or recurrent theme; a motif
+## Synthesis
+These various characterizations of a trope are all fairly cohesive. Their strongest unifying feature is the notion of some recurring form of symbolism and its relation to other literary devices. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. A trope is similar to a metaphor in that both are shorthand for meaning, but 
 
-_verb_
-1. to create a trope
+Burke and Buck assume that a trope is a superset of metaphors and their cousins - irony, metonymy, and synecdoche. But, like a lot of the other texts we've read, these are fairly prescriptive approaches. Other terms we've discussed, like allegories and fables, still fall under the broader definition of tropes. However, it's hard to find a place for them in the four iron categories that they have defined.
 
-# Origins
-from _-tropos_
-1. a suffix meaning "one turned toward" 
+A trope can also draw from other materials and themes. In addition to a metaphor invoking some "tension" in the reader that then creates the metaphor's power upon release, a trope transcends the written text by inducing recall - the reader associates the context with the last time they encountered a similar device. The literary power of the trope comes not from the tension it creates, but the connections. 
 
-# Quotes
+## Quotes
 > "And therefore in reasoning, a man must
 > take heed of words ; which besides the signification of what we
 > imagine of their nature, have a signification also of the nature,
@@ -70,12 +65,4 @@ Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. (Ann Arbor:
 >  For _irony_ we could substitute _dialectic_.
 
 Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. http://www.jstor.org/stable/4332286.
-# Examples
-
-
-# Synthesis
-These various characterizations of a trope are all fairly cohesive. Their strongest unifying feature is the notion of some recurring form of symbolism and its relation to other literary devices. A metaphor is defined by its self-contained meaning, but a trope is defined by its relation to the surrounding corpus: how it repeats itself across cultures and media, regardless of its content. A trope is similar to a metaphor in that both are shorthand for meaning, but 
-
-Burke and Buck assume that a trope is a superset of metaphors and their cousins - irony, metonymy, and synecdoche. But, like a lot of the other texts we've read, these are fairly prescriptive approaches. Other terms we've discussed, like allegories and fables, still fall under the broader definition of tropes. However, it's hard to find a place for them in the four iron categories that they have defined.
-
-A trope can also draw from other materials and themes. In addition to a metaphor invoking some "tension" in the reader that then creates the metaphor's power upon release, a trope transcends the written text by inducing recall - the reader associates the context with the last time they encountered a similar device. The literary power of the trope comes not from the tension it creates, but the connections. 
+## Examples
