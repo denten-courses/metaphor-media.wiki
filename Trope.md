@@ -6,21 +6,6 @@ Burke and Buck assume that a trope is a superset of metaphors and their cousins 
 A trope can also draw from other materials and themes. In addition to a metaphor invoking some "tension" in the reader that then creates the metaphor's power upon release, a trope transcends the written text by inducing recall - the reader associates the context with the last time they encountered a similar device. The literary power of the trope comes not from the tension it creates, but the connections. 
 
 ## Quotes
-> "And therefore in reasoning, a man must
-> take heed of words ; which besides the signification of what we
-> imagine of their nature, have a signification also of the nature,
-> disposition, and interest of the speaker; such as are the names
-> of Vertues, and Vices; For one man calleth Wisdome, what
-> another calleth feare; and one cruelty, what another justice; one
-> prodigality, what another magnanimity ; and one gravity, what
-> another stupidity, &c. And therefore such names can never be
-> true grounds of any ratiocination. No more can Metaphors,
-> and Tropes of speech : but these are less dangerous, because
-> they profess their inconstancy; which the other do not. " 
-
-Hobbes, Thomas. _Leviathan_. (London: Cambridge University Press, 1904).
-
-***
 
 > From all this it follows that all the tropes (and they are all reducible to the four types above discussed), which have hitherto been considered ingenious inventions of writers, were necessary modes of expression of all the first poetic nations, and had originally their full native propriety. But these expressions of the first nations later became figurative when, with the further development of the human mind, words were invented which signified abstract forms or genera comprising their species or relating parts with their wholes. And here begins the overthrow of two common errors of the grammarians: that prose speech is proper speech, and poetic speech improper; and that prose speech came first, and afterwards speech in verse.
 
@@ -66,3 +51,19 @@ Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. (Ann Arbor:
 
 Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. http://www.jstor.org/stable/4332286.
 ## Examples
+
+> "And therefore in reasoning, a man must
+> take heed of words ; which besides the signification of what we
+> imagine of their nature, have a signification also of the nature,
+> disposition, and interest of the speaker; such as are the names
+> of Vertues, and Vices; For one man calleth Wisdome, what
+> another calleth feare; and one cruelty, what another justice; one
+> prodigality, what another magnanimity ; and one gravity, what
+> another stupidity, &c. And therefore such names can never be
+> true grounds of any ratiocination. No more can Metaphors,
+> and Tropes of speech : but these are less dangerous, because
+> they profess their inconstancy; which the other do not. " 
+
+Hobbes, Thomas. _Leviathan_. (London: Cambridge University Press, 1904).
+
+***
