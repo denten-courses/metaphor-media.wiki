@@ -1,7 +1,7 @@
 Allegory: "a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one" (Oxford English Dictionary).
 
 ## Synthesis
-The Oxford English Dictionary definition of allegory, despite being what most will learn in grade school, is not completely comprehensive. Early writers were more concerned with allegory as a literary trope, and thus defined it based on use cases or in relation to other literary/rhetorical tropes such as metaphor and irony; many early writers also separated allegory into "allegory" and "enigma" which will be discussed later. In general, allegory can be examined along two lines of analysis: through its usage as a literary trope (and relatedly, its composition), and through the effect on the reader/receiver. Later writers, though, made few direct or indirect references to allegory, instead pushing literary tropes (including allegory) in progressively figurative ways. 
+The Oxford English Dictionary definition of allegory, despite being what most will learn in grade school, is not comprehensive. Early writers were more concerned with allegory as a literary trope, and thus defined it based on use cases or in relation to other literary/rhetorical tropes such as metaphor and irony; many early writers also separated allegory into "allegory" and "enigma" which will be discussed later. In general, allegory can be examined along two lines of analysis: through its usage as a literary trope (and relatedly, its composition), and through the effect on the reader/receiver. Later writers, though, made few direct or indirect references to allegory, instead pushing literary tropes (including allegory) in progressively figurative ways. 
 
 Allegory was borne from a storytelling tradition, and its origins as such are noted in Greco-Roman writings. For example, Cicero never directly defined allegory, instead choosing to present it in relation to dramatic/comedic oration, along with metaphor and irony. Cicero relates allegory, metaphor, and irony in terms of their use case: as comedic "jest" (an insipid or witty response of one character to another). The example he gives is listed under "Examples" section, but the allegory in his example is simply an idiomatic rebuttal. In Cicero's definition, an allegory was not constrained to being a story/poem/picture, but could simply be a phrase from another source that revealed a hidden (comedic) meaning, which in fact makes it basically the same as allusion. This use case is one dimensional and simplistic, a trope simply for comedic effect/surprise on the audience. The simplicity is problematic in the case where the source reference is lost or otherwise not understood by the audience. 
 
@@ -13,9 +13,7 @@ For example, the Christian theologian Augustine discusses allegory and enigma in
 
 As an aside, Hobbes bases the origin of language with Christianity (he said that "[t]he first author of Speech was God himself" (13)<sup>[6](#footnote6)</sup>). What is interesting is that he describes metaphor as an abuse of language for "deceiv[ing] others" when used "in other sense than that they are ordained for" (15). Allegory, by extension, would fall under a deception. Yet at the same time, God and many Christian texts are laden with allegory, something that Augustine wrestled with many many years earlier.
 
-In almost all cases, allegory is regarded as a subset of metaphor, a more specific case of figurative language. Later writers, however, were less concerned with defining allegory as a literary trope and more concerned with the broadening of metaphor in general. For example, Condillac discusses allegory in relation to evolution of language: as writers moved from clarity to mystery, so to did allegory transform into enigma. 
-
-Most other writers don't discuss allegory directly. In general, later writers tend to delve into deeply specialized schools of thought, which are harder to understand and are less about the discussion of language and literary tropes, and more about linguistic disturbances and intersections. It's more interesting to read, harder to understand immediately (perhaps why it's more interesting), and also more tangentially related to allegory. 
+In almost all cases, allegory is regarded as a subset of metaphor, a more specific case of figurative language. Later writers, however, were less concerned with defining allegory as a literary trope and more concerned with the broadening of metaphor in general. For example, Condillac discusses fable (as a subset of allegory) in relation to evolution of language: as writers moved from clarity to mystery, so to did fable transform into enigma. Similarly, Viktor Shklovsky thought on the fable as an expansion of the poetic form.
 
 ## Quotes
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
@@ -77,6 +75,29 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	people, with the result that the language which had been 
 >	created to ensure clarity was changed into a mystery" (182)
 
+### Viktor Shklovsky, "Art, As Device" (1917)
+>	And so this thing we call art exists in order to restore the sensation of life,
+in order to make us feel things, in order to make a stone stony. The goal of art
+is to create the sensation of seeing, and not merely recognizing, things;
+the device of art is the “enstrangement” of things and the complication
+of the form, which increases the duration and complexity of perception, as
+the process of perception is, in art, an end in itself and must be prolonged. Art
+is the means to live through the making of a thing; what has been made does
+not matter in art.
+>	
+>	The life of a poetic (artistic) text proceeds from seeing to recognizing, from
+poetry to prose, from the concrete to the general, from Don Quixote—a
+scholar and poor aristocrat, half-consciously suffering humiliation at a duke’s
+court—to Turgenev’s generalized and hollow Don Quixote, from Charles
+the Great to the mere name of “king.” Art and its works expand when dying:
+a fable is more symbolic than a poem, a saying more symbolic than a fable.
+This is why Potebnya’s theory is least self-contradictory when discussing
+the fable, a genre which he was, in his own view, able to analyze in full. His
+theory did not fit “thingish” artistic texts, and thus Potebnya’s book could not
+be finished. As we know, Notes on Literary Theory [Iz zapisok po teorii slovesnosti ]
+was published in 1905, 13 years after the death of the author. Potebnya
+himself could only complete the chapter on the fable. (162 - 163)
+
 ## Examples
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >	"From allegorical phraseology: as when Rusca, in old times, 
@@ -121,6 +142,23 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	recommendation'; 'treat a Cretan like a Cretan,' that is, 'a 
 >	treacherous and shifty person must be countered with lies and cunning.'
 
+### Viktor Shklovsky, "Art, As Device" (1917)
+> Another example: “This joke is old hat. I heard it ages ago.” This image is a poetic
+trope. (In one case, the word hat was used metonymically, in the other,
+metaphorically. But this is not what I want to point out here.) The poetic
+image is a way to create the strongest impression. It is a device that has the
+same task as other poetic devices, such as ordinary or negative parallelism,
+comparison, repetition, symmetry, hyperbole; equal to that which is commonly
+designated as rhetorical figures, equal to all these methods of increasing
+the impact of a thing (words and even sounds of the text itself are things,
+too). But the poetic image bears only superficial resemblance to images-as-
+fables, to patterns of thought, such as a girl calling a sphere “a little
+watermelon.” The poetic image is a device of poetic language. The prosaic
+image is a device of abstraction: a watermelon instead of a round lamp shade
+or a watermelon instead of a head merely abstracts a particular quality of an
+object. It’s like saying: head = sphere, watermelon = sphere. This is thinking,
+but it has nothing in common with poetry. (160)
+
 ## Citations
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
 
@@ -143,3 +181,5 @@ Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor, 
 Herder, Johann Gottfried., and Jason Gaiger. Sculpture: Some Observations on Shape and Form from Pygmalions Creative Dream. University of Chicago Press, 2002.
 
 Nietzsche, Friedrich, and Daniel Breazeale. Philosophy and Truth: Selections from Nietzsche's Notebooks of the early 1870s. NJ: Humanities Press, 1979.
+
+Shklovsky, Viktor. "Art, As Device" (1917)
