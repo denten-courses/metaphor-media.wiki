@@ -1,5 +1,5 @@
 
-#Synthesis: 
+# Synthesis: 
 
 Synecdoche is defined as using a part to represent the whole, or the whole to represent a part. For example, we might use the term "wheels" to refer to a car, or "the sea" to refer to a wave. Within that definition, "part for whole" is the more common usage. 
 
@@ -14,7 +14,7 @@ A notable exception is Kenneth Burke's 1941 essay, "Four Master Tropes." While a
 
 
 
-#Definitions: 
+# Definitions: 
 
 > And to this figure is closely allied another [synecdoche] . . . as when we would have the whole of a thing understood from a part . . . or a part from the whole . . . or when we signify the plural from the singular . . . or when the singular is understood from the plural . . .or in whatever way, by this figure, the sense is to be understood, not as it is expressed, but as it is meant."
 Cicero, Marcus Tullius, and J. S. Watson. Cicero on oratory and orators. New York: Harper & Bros., 1860, Ch. XLII, 241. 
