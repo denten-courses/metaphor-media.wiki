@@ -29,68 +29,69 @@ A notable exception is Kenneth Burke's 1941 essay, "Four Master Tropes." While a
 
 # Examples: 
 
-Cicero, On Oratory and Orators, Ch. XLII, 241:
+## Cicero, On Oratory and Orators, Ch. XLII, 241:
 
-walls or roof for a whole building;
+> Walls or roof for a whole building;
 
-when we call one troop the cavalry of the roman people; 
+> When we call one troop the cavalry of the roman people; 
 
-“But still the Roman, though the affair has been conducted well, is anxious in his heart;
+> But still the Roman, though the affair has been conducted well, is anxious in his heart.
 
-“we that were Rudians once are Romans now.” 
+> We that were Rudians once are Romans now. 
 
-Quintillion, The Institutio Oratoria, Vol. III, Book VIII, 311-312:
+## Quintillion, The Institutio Oratoria, Vol. III, Book VIII, 311-312:
 
-mucro, the point, for the whole sword, 
-tectum, roof, for a whole house, 
-ferrum, the steel, may be used to indicate a sword
-Livy frequently says, "The Roman won the day," when he means that the Romans were victorious;
-Cicero in a letter to Brutus says, "We have imposed on the people and are regarded as orators," when he is speaking of himself alone.
-"Behold, the steers/Bring back the plough suspended from the yoke," from which we infer the approach of night. 
-
-
-Augustine, Book 3, Ch. XXXV, 113:
-
-As, for example, in reference to the time when, in the presence of only three of His disciples, our Lord was transfigured on the mount, so that His face shone as the sun, and His raiment was white as snow, one evangelist says that this event occurred " after eight days," while another says that it occurred " after six days."  Now both of these statements about the number of days cannot be true, unless we suppose that the writer who says " after eight days," counted the latter part of the day on which Christ uttered the prediction and the first part of the day on which he showed its fulfilment as two whole days; while the writer who says " after six days," counted only the whole unbroken days between these two. This figure of speech, which puts the part for the whole, explains also the great question about the resurrection of Christ. For unless to the latter part of the day on which He suffered we join the previous night, and count it as a whole day, and to the latter part of the night in which He arose we join the Lord's day which was just dawning, and count it also a whole day, we cannot make out the three days and three nights during which He foretold that He would be in the heart of the earth.
+> mucro, the point, for the whole sword, 
+> tectum, roof, for a whole house, 
+> ferrum, the steel, may be used to indicate a sword
+> Livy frequently says, "The Roman won the day," when he means that the Romans were victorious;
+> Cicero in a letter to Brutus says, "We have imposed on the people and are regarded as orators," when he is speaking of himself alone.
+> Behold, the steers/Bring back the plough suspended from the yoke," from which we infer the approach of night. 
 
 
-Erasmus, Collected Works, De Copia, Vol. 24, Ch. 23/ Variety (11), 341: 
+## Augustine, Book 3, Ch. XXXV, 113:
 
-the Roman, victorious in battle'
-'the Carthaginian routed' for 'Carthaginians.' 
-We can also understand the whole from the part, for example, blade for sword, roof for house. 
-Or the other way round: 'A mighty sea crashing down from the heights'; or 'Others brought fountain and fire': sea is for (storming)wave,fountain for a portion of spring-water. 
- Or we can understand a class from one example: 'More stormy than the Adriatic' (Horace) for sea in general; 'draughts of Achelous' (Virgil) for any river. 
-Or the thing made from the material employed: steel for sword, fir or pine for ship. 
-Or subsequent actions from previous ones: broke her virgin-knot,that is, deflowered; spurred on his horse, that is, galloped; washed and oiled, that is, clean and shining.
+> As, for example, in reference to the time when, in the presence of only three of His disciples, our Lord was transfigured on the mount, so that His face shone as the sun, and His raiment was white as snow, one evangelist says that this event occurred " after eight days," while another says that it occurred " after six days."  Now both of these statements about the number of days cannot be true, unless we suppose that the writer who says " after eight days," counted the latter part of the day on which Christ uttered the prediction and the first part of the day on which he showed its fulfilment as two whole days; while the writer who says " after six days," counted only the whole unbroken days between these two. This figure of speech, which puts the part for the whole, explains also the great question about the resurrection of Christ. For unless to the latter part of the day on which He suffered we join the previous night, and count it as a whole day, and to the latter part of the night in which He arose we join the Lord's day which was just dawning, and count it also a whole day, we cannot make out the three days and three nights during which He foretold that He would be in the heart of the earth.
 
-they have lived, that is, they are dead;
-'we too once knew our glory'; 
-'we Trojans are no more'; 
-'yonder, smoke is rising from the farm- house roofs.' In this last example we understand that night is falling, though something very different is said. 
+
+## Erasmus, Collected Works, De Copia, Vol. 24, Ch. 23/ Variety (11), 341: 
+
+> The Roman, victorious in battle.
+> The Carthaginian routed' for 'Carthaginians. 
+> We can also understand the whole from the part, for example, blade for sword, roof for house. 
+> Or the other way round: 'A mighty sea crashing down from the heights'; or 'Others brought fountain and fire': sea is for (storming) wave,fountain for a portion of spring-water. 
+> Or we can understand a class from one example: 'More stormy than the Adriatic' (Horace) for sea in general; 'draughts of Achelous' (Virgil) for any river. 
+> Or the thing made from the material employed: steel for sword, fir or pine for ship. 
+> Or subsequent actions from previous ones: broke her virgin-knot,that is, deflowered; spurred on his horse, that is, galloped; washed and oiled, that is, clean and shining.
+> They have lived, that is, they are dead
+> We too once knew our glory 
+> We Trojans are no more 
+> Yonder, smoke is rising from the farm- house roofs.' In this last example we understand that night is falling, though something very different is said. 
 
 3 Synecdoche] See Quintilian 8.6.i9ff; Ad Herennuim 4.33.44; Diomedes Ars grammatica u in Keil i 459. 
 5 earlier]Chap13 10 Virgil]Aeneid 1.114; 12.119 12 Horace] Odes 3.9.23 12 Virgil] Georgics 1.9 
 16  virgin-knot]See Catullus 67.28.  17  spurred on his horse] Livy 2.20.2  17 washed and oiled] Terence Phormio 339 
 20 they have lived] vixerunt, used euphemistically to avoid the word 'dead'; see Plutarch Cicero 22.2, where it is used by Cicero to announce the execution of the Catilinarian conspirators. 
-20 knew our glory] Ovid Tristia 5.8.19 21 are no more] Virgil Aeneid 2.325; for these last three examples see Adagia i ix 50. 21 farm-house roofs] Virgil Eclogues 1.83 (END OF FN FROM ERASMUS)
+20 knew our glory] Ovid Tristia 5.8.19 21 are no more] Virgil Aeneid 2.325; for these last three examples see Adagia i ix 50. 21 farm-house roofs] Virgil Eclogues 1.83 
 
 					
+## Vico, Giambattista, Thomas Goddard Bergin and Max Harold Fisch. The New Science of Giambattista Vico. Ithaca: Cornell Univ. Press, 1948, Book II Poetic Wisdom, Ch. II, sec. 407, 117:
 
+> The use of "head' for man or person, so frequent in vulgar Latin, was due to the fact that in the forests only the head of a man could be seen from a distance. 
+> In the same way, ttgnum and culmen, "log" and "top," came to be used with entire propriety when thatching was the practice for rafter and thatch; and later, with the adornment of cities, they signified all the materials and trim of a building. 
+> Again, tectum, "roof," came to mean a whole house because in the first times a covering sufficed for a house. 
+> Similarly, puppis, "poop," for a ship, because it was the highest part and therefore the first to be 
+seen by those on shore; as in the returned barbarian times a ship was called a sail. 
+> Similarly, mucro, "point," for sword, because it is an abstract word and as in a genus comprehends pummel, hilt, edge and point; it was the point they felt which aroused their fear. 
+> Similarly, the material for the formed whole, as iron for sword, because they did not know how to abstract the form from the material. 
 
+## Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 427-428.
 
-Vico, Giambattista, Thomas Goddard Bergin and Max Harold Fisch. The New Science of Giambattista Vico. Ithaca: Cornell Univ. Press, 1948, Book II Poetic Wisdom, Ch. II, sec. 407, 117:
+> The "noblest synecdoche," the perfect paradigm or prototype for all lesser usages, is found in metaphysical doctrines proclaiming the identity of "microcosm" and "macrocosm." In such doctrines, where the individual is treated as a replica of the universe, and vice versa, we have the ideal synecdoche, since microcosm is related to macrocosm as part to whole, and either the whole can represent the part or the part can represent the whole. (For "represent" here we could substitute "be identified with.") One could thus look through the remotest astronomical distances to the "truth within," or could look within to learn the "truth in all the universe without." Leibniz's monadology is a good instance of the synecdochic on this grand scale. (And "representation" is his  word for this synecdochic relationship.) 
 
-Synecdoche developed into metaphor as particulars were elevated into universals or parts united with the other parts together with which they make  up their wholes. Thus the term "mortals" was originally and properly applied only to men, as the only beings whose mortality there was any occasion to notice. The use of "head' for man or person, so frequent in vulgar Latin, was due to the fact that in the forests only the head of a man could be seen from a distance. The word "man" itself is abstract, comprehending as in a philosophic genus the body and all its parts, the mind and all its faculties, the spirit and all its dispositions. In the same way, ttgnum and culmen, "log" and "top," came to be used with entire propriety when thatching was the practice for rafter and thatch; and later, with the adornment of cities, they signified all the materials and trim of a building. Again, tectum, "roof," came to mean a whole house because in the first times a covering sufficed for a house. Similarly, puppis, "poop," for a ship, because it was the highest part and therefore the first to be 
-seen by those on shore; as in the returned barbarian times a ship was called a sail. Similarly, mucro, "point," for sword, because it is an abstract word and as in a genus comprehends pummel, hilt, edge and point; it was the point they felt which aroused their fear. Similarly, the material for the formed whole, as iron for sword, because they did not know how to abstract the form from the material. That bit of synecdoche and metonymy, Tertia messis erat, "it was the third harvest," was doubtless born of a natural necessity, for it took more than a thousand years for the astronomical term "year" to arise among the nations; and even now the Florentine peasantry say "we have reaped so many times" when they mean "so many years." And that knot of two synecdoches and a metonymy, Post aliquot, mca regna vidcns, mirabor, aristas? ("After a few harvests shall I wonder at seeing my kingdoms?"), betrays only too well the poverty of expression of the first rustic times, in which the phrase "so many ears of wheat" even more particular than harvests was used for "so many years." And because of the excessive poverty of the expression, the grammarians have assumed an excess of art behind it. 
+> A similar synecdochic form is present in all theories of political representation, where some part of the social body (either traditionally established, or elected, or coming into authority by revolution) is held to be "representative" of the society as a whole. 
 
-Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 427-428.
+> Sensory representation is, of course, synecdochic in that the senses abstract certain qualities from some bundle of electrochemical activities we call, say, a tree, and these qualities (such as size,shape, color, texture, weight, etc.) can be said "truly to represent" a tree. Similarly, artistic representation is synecdochic, in that certain relations within the medium "stand for" corresponding relations outside it. There is also a sense in which the well-formed work of art is internally synecdochic.  
 
-The "noblest synecdoche," the perfect paradigm or prototype for all lesser usages, is found in metaphysical doctrines proclaiming the identity of "microcosm" and "macrocosm." In such doctrines, where the individual is treated as a replica of the universe, and vice versa, we have the ideal synecdoche, since microcosm is related to macrocosm as part to whole, and either the whole can represent the part or the part can represent the whole. (For "represent" here we could substitute "be identified with.") One could thus look through the remotest astronomical distances to the "truth within," or could look within to learn the "truth in all the universe without." Leibniz's monadology is a good instance of the synecdochic on this grand scale. (And "representation" is his  word for this synecdochic relationship.) 
-
-A similar synecdochic form is present in all theories of political representation, where some part of the social body (either traditionally established, or elected, or coming into authority by revolution) is held to be "representative" of the society as a whole. 
-
-Sensory representation is, of course, synecdochic in that the senses abstract certain qualities from some bundle of electrochemical activities we call, say, a tree, and these qualities (such as size,shape, color, texture, weight, etc.) can be said "truly to represent" a tree. Similarly, artistic representation is synecdochic, in that certain relations within the medium "stand for" corresponding relations outside it. There is also a sense in which the well-formed work of art is internally synecdochic.  
-
-Similarly, the realm of psychology (and particularly the psychology of art) requires the use of the synecdochic reversals. Indeed, I would want deliberately to "coach" the concept of the synecdochic by extending it to cover such relations (and their reversals) as: before for after, implicit for explicit, temporal sequence for logical sequence, name for narrative, disease for cure, hero for villain, active for passive. At the opening of The Ancient Mariner, for instance, the Albatross is a gerundive: its nature when introduced is that of something to be murdered, and it implicitly contains the future that is to become explicit. In Moby Dick, Ahab as pursuer is pursued; his action is a passion. 
+> Similarly, the realm of psychology (and particularly the psychology of art) requires the use of the synecdochic reversals. Indeed, I would want deliberately to "coach" the concept of the synecdochic by extending it to cover such relations (and their reversals) as: before for after, implicit for explicit, temporal sequence for logical sequence, name for narrative, disease for cure, hero for villain, active for passive. At the opening of The Ancient Mariner, for instance, the Albatross is a gerundive: its nature when introduced is that of something to be murdered, and it implicitly contains the future that is to become explicit. In Moby Dick, Ahab as pursuer is pursued; his action is a passion. 
 
