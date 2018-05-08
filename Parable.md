@@ -36,22 +36,35 @@ The strength of the parable as a literary device is not that it is just a compel
 
   [1] "Parable." Google Search. Accessed May 08, 2018. https://www.google.com/search?q=parable&oq=parable &aqs=chrome..69i57j69i60l3j0j69i59.1206j0j7&sourceid=chrome&ie=UTF-8.
 Google Definition of Parable
+
  [2] "Parable." Merriam-Webster.com. Accessed May 7, 2018. https://www.merriam-webster.com/dictionary/parable.
+
  [3] Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 131.
+
 [4]  Etienne Bonnot De Condillac, Essay on the Origin of Human Knowledge, vol. Part II, Section 8-15 (1746), 182. 
 *Note: No publisher information available from the canvas PDF
+
 [5]  Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 99.
+
 [6]  Etienne Bonnot De Condillac, Essay on the Origin of Human Knowledge, vol. Part II, Section 8-15 (1746), 182. 
 *Note: No publisher information available from the canvas PDF
+
 [7]  Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 99.
+
 [8]  Augustine, On Christian Doctrine, vol. Book III (~400CE), 99. 
 *Note: No publisher information available from the canvas PDF
+
 [9]  Etienne Bonnot De Condillac, Essay on the Origin of Human Knowledge, vol. Part II, Section 8-15 (1746), 182. 
 *Note: No publisher information available from the canvas PDF
+
 [10]  Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 131.
+
 [11]  Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 99.
+
 [12]  Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 131.
+
 [13]  Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 92.
+
 [14]  Augustine, On Christian Doctrine, vol. Book III (~400CE), 99. 
 *Note: No publisher information available from the canvas PDF
 
