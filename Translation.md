@@ -43,10 +43,6 @@ Vico, Giambattista. _The New Science_. Translated by Thomas Goddard Bergin and M
 ### Condillac, _Essay on the Origin of Human Knowledge_
 ...it rarely occurred that terms in two **different languages** showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (Part II, Section 10, 167).
 
-I have no doubt there will be disagreement about what I have been saying on the character of languages...[the character] can be more or less pervasive; that depends on the number and variety of accepted expressions and on the analogy which provides the means of inventing them according to need. No one has the power to change this character entirely. The moment we no longer stay close to that character, we speak a **foreign language** and cease to be understood (Part II, Section 15, 194-5).
-
-Of all writers, it is with poets that the genius of languages finds its strongest expression. This is the source of the difficulty of **translating** the poets, which is such that it is often easier for a man of talent to surpass than to equal them (Part II, Section 15, 195).
-
 De Condillac, Étienne Bonnot. _Essay on the Origin of Human Knowledge_. Translated by Hans Aarsleff. Cambridge, UK: Cambridge University Press, 2001.
 
 ### Hobbes, _Leviathan_
