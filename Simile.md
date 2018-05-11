@@ -1,3 +1,15 @@
+## Synthesis:
+
+The overwhelming consensus regarding simile, from Aristotle to the twentieth century, is that it is merely a variation on metaphor, with no meaningful differences between the two. Its place in the history of rhetoric is mostly relegated to a side-note in more comprehensive discussions on metaphor, following Aristotle who stated that “the simile also is a metaphor; for there is very little difference.” 
+
+That “very little difference” is usually configured in two ways. Some critics, like Aristotle and Quintilian, focus on the semantic difference, suggesting that what separates the simile from the metaphor is the comparative preposition “as” or “like.” Others, following Erasmus, place the difference in the manner of conveying the metaphorical meaning, stating that the simile makes explicit the similarity which the metaphor only implies.
+
+However, the assumption that simile is not meaningfully distinguished from metaphor, dominating the rhetorical approach to this trope, is sporadically challenged by more recent critics—specifically in the field of cognitive studies of metaphor. Gertrude Buck’s 1899 essay (cited below) prefigures this cognitive approach by focusing on the psychology of the rhetorical trope of metaphor. It suggests that the simile is a distinct stage in the development of language, which moves from metaphorical conception of objects (that is, calling one thing by the name of another because of an inability to recognize the two objects as distinct) to what we understand as plain (i.e. literal) statements. Simile, in this model, is an intermediary stage, where the distinctness of objects begins to emerge. 
+
+Buck’s model of language development, and the role metaphor and simile play in it, may be unfounded, but more recent work in the field of cognitive studies of metaphor suggest that she was right in claiming that mentally processing metaphor and simile are in fact two distinct cognitive functions. Several studies—some examples of which are cited here under “further reading”—have demonstrated that for readers, metaphors and similes express different types of relationships and similarities between the two parts of the comparison (the tenor and vehicle, or the source and target domains). For example, Sam Glucksberg and Catrinel Haught’s 2006 essay, “On the Relation Between Metaphor and Simile,” shows that readers’ interpretation of similes relies on specific attributes of the objects used to construct the comparison, while metaphors are interpreted based on their more abstract or relational qualities. 
+
+Therefore, while throughout most of its history metaphor theory has minimized the importance of the distinction between metaphor and simile, it seems that the presence or absence of the comparative preposition actually has significant influence on the way we mentally process these tropes. 
+
 ## Definitions: 
 
 > the simile also is a metaphor; for there is very little difference. When the poet says of Achilles ‘he rushed on like a lion,’ it is a simile; if he says, ‘a lion, he rushed on,’ it is a metaphor; for because both are courageous, he transfers the sense and calls Achilles a lion. The simile is also useful in prose, but should be less frequently used, for there is something poetical about it. Similes must be used like metaphors, which only differ in the manner stated. 
@@ -61,3 +73,30 @@ Quintilian. _The Institutio Oratoria of Quintilian_. Translated by H. E. Butler.
 > The following type may be regarded as commonplace and useful only as helping to create an impression of sincerity: ‘as the soil is improved and rendered more fertile by culture, so is the mind by education,’ or ‘as physicians amputate mortified limbs, so must we lop away foul and dangerous criminals, even though they be bound to us by ties of blood.’ Far finer is the following from Cicero’s defense of Archias: ‘rocks and deserts reply to the voice of man, savage beasts are oft-times tamed by the power of music and stay their onslaught.’
 
 Quintilian. _The Institutio Oratoria of Quintilian_. Translated by H. E. Butler. Vol. III. Cambridge: Harvard University Press, 1922, 253. 
+
+## Works Cited:
+
+Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese, William Heinemann, 1996.
+
+Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_. The Inland Press, 1899.
+
+Erasmus, Desiderius. _Collected Works of Erasmus_. Edited by Craig R. Thompson, vol. 23, University of Toronto Press, 1978.
+
+Hill, Adams Sherman. _The Principles of Rhetoric_. American Book Company, 1895.
+
+Quintilian. _The Institutio Oratoria of Quintilian_. Translated by H. E. Butler, Vol. III, Harvard University Press, 1922.
+
+Whately, Richard. _Elements of Rhetoric_. Harper & Brothers, 1880.
+
+## Further Reading:
+
+Aisenman, Ravid A. “Structure-Mapping and the Simile – Metaphor Preference.” _Metaphor and Symbol_, vol. 14, no. 1, Jan. 1999, pp. 45–51.
+
+Chiappe, Dan L., and John M. Kennedy. “Literal Bases for Metaphor and Simile.” _Metaphor and Symbol_, vol. 16, no. 3–4, Oct. 2001, pp. 249–76. 
+
+Gibb, Heather, and Roger Wales. “Metaphor or Simile: Psychological Determinants of the Differential Use of Each Sentence Form.” _Metaphor and Symbolic Activity_, vol. 5, no. 4, Dec. 1990, pp. 199–213. 
+
+Haught, Catrinel. “A Tale of Two Tropes: How Metaphor and Simile Differ.” _Metaphor and Symbol_, vol. 28, no. 4, Oct. 2013, pp. 254–74. 
+
+Sam, Glucksberg, and Haught Catrinel. “On the Relation Between Metaphor and Simile: When Comparison Fails.” _Mind & Language_, vol. 21, no. 3, June 2006, pp. 360–78.
+
