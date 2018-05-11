@@ -60,11 +60,6 @@ _Whereof the intranslatable Words of divers Languages are a Proof_. Nay, if we l
 
 Locke, John. _An Essay Concerning Human Understanding_. Boston, MA: Cummings & Hillard and J.T. Buckingham, 1813.
 
-### Diderot, "Letter on the Blind"
-We have made them for our eyes in the alphabet, and for our ears in articulate sounds ; but we have none for the sense of touch, although there is a way of speaking to this sense and of obtaining its responses. For lack of this **language**, there is no communication between us and those born deaf, blind, and mute...Is not this language, madam, as good as another? ...a clear and precise language of touch (89-90).
-
-Diderot. _Early Philosophical Works_. Translated by Margaret Jourdain. Chicago, IL: Open Court Publishing Company, 1916.
-
 ### Buck*, _The Metaphor: A Study in the Psychology of Rhetoric_
 (*Note: Buck does not contribute directly to the discussion of "foreignness" and "strangeness" of languages, but she is in conversation with Aristotle and Cicero, who I quoted at the beginning of this dictionary entry page. Her position goes against those of the ancients.)
 
