@@ -44,6 +44,7 @@ Definition by Condillac on Essay on the Origin of Human Knowledge
 "[In early poems in Hebrew] poetry was extremely figurative and metaphorical, for we are informed that the Oriental languages allow figures even in their prose that are rarely used in Latin poetry".  
 
 "We should never make use of signs except to express the ideas we actually have in our minds. If it is a question of substances, the names we give them should refer only to the qualities we have observed in them and of which we have made our collections. Names of mixed modes must designate only a certain number of simple ideas, which we must be ready to specify. We must especially avoid the careless assumption that others attach to the same words the same ideas that we do" (171).
+
 Definition by Hobbes in Leviathan
 
 "The general use of Speech, is to transfer our Mental Discourse, into Verbal ; or the Trayne of our Thoughts, into a Trayne of Words ; and that for two commodities... the first use of names, is to serve for Marks, or Notes of remembrance. Another is, when many use the same words, to signify (by their connection and order,) one to another, what they conceive, or think of each matter ; and also what they desire, fear, or have any other passion for. And for this use they are called Signes" (14).
