@@ -35,21 +35,10 @@ Variety is also provided by onomatopoeia or word-making...I really do not see wh
 
 Erasmus. _Literary and Educational Writings I_. Toronto, Ontario, CA: University of Toronto Press, 1978.
 
-### Vico, _The New Science_
-How is it that there are as many different vulgar tongues as there are peoples? ...the peoples have certainly by diversity of climates acquired different natures, from which have sprung as many different customs, so from their different natures and customs as many **different languages** have arisen. For by virtue of the aforesaid diversity of their natures they have regarded the same utilities or necessities of human life from different points of view, and there have thus arisen so many national customs, for the most part differing from one another and at times contrary to each other; so and not otherwise there have arisen as many different languages as there are nations (Book II, Section II, Chapter 445, 133). 
-
-Vico, Giambattista. _The New Science_. Translated by Thomas Goddard Bergin and Max Harold Fisch. 3rd ed. Ithaca, NY: Cornell University Press, 1948.
-
 ### Condillac, _Essay on the Origin of Human Knowledge_
 ...it rarely occurred that terms in two **different languages** showed perfect conformity. On the contrary, even in the same language, one could very often find terms whose sense was not clearly determined, with the consequence that they were open to a thousand applications (Part II, Section 10, 167).
 
 De Condillac, Étienne Bonnot. _Essay on the Origin of Human Knowledge_. Translated by Hans Aarsleff. Cambridge, UK: Cambridge University Press, 2001.
-
-### Hobbes, _Leviathan_
-But* all this language gotten, and augmented by _Adam_ and his posterity, was again lost at the tower of _Babel_, when by teh hand of God, every man was stricken for his rebellion, with an oblivion of his former language. And being hereby forced to disperse themselves into severall parts of the world, it must needs be, that the diversity of Tongues that now is...(Part One, Chapter 4, 14).
-(*Note: the quote above is only somewhat relevant, as it is on the birth of different languages, and not a definition of "translation" or "foreign language," but I quite like it, as it offers a nice biblical genealogy.)
-
-Hobbes, Thomas. _Leviathan_. Cambridge, UK: Cambridge University Press, 1904.
 
 ### Locke, _An Essay on Human Understanding_
 Thus we may conceive how _words_...as the _signs_ of their ideas; not by any natural connection that there is between particular articulate sounds and certain ideas, for then there would be but one language amongst all men; but by a voluntary imposition, whereby such a word is made arbitrarily the mark of such an idea (Book III, Chapter 2, 399). 
