@@ -2,9 +2,9 @@
 
 ## Definitions
 ### Aristotle, _Poetics_
-> By a current or proper word I mean one which is in general use among a people; by a **strange** word, one which is in use in another country (_Poetics_, Chapter XXI, 77).
+By a current or proper word I mean one which is in general use among a people; by a **strange** word, one which is in use in another country (_Poetics_, Chapter XXI, 77).
 
-> Metaphor is the application of an **alien** name by transference either from genus to species, or from species to genus, or from species to species, or by analogy, that is, proportion...There is another way in which this kind of metaphor may be employed. We may apply an **alien** term, and then deny of that term one of its proper attributes; as if we were to call the shield, not 'the cup of Ares,' but 'the wineless cup' (_Poetics_, Chapter XXI, 78-9). 
+Metaphor is the application of an **alien** name by transference either from genus to species, or from species to genus, or from species to species, or by analogy, that is, proportion...There is another way in which this kind of metaphor may be employed. We may apply an **alien** term, and then deny of that term one of its proper attributes; as if we were to call the shield, not 'the cup of Ares,' but 'the wineless cup' (_Poetics_, Chapter XXI, 78-9). 
 
 Aristotle. _The Poetics of Aristotle_. London: Macmillan and Co., Limited, 1902.
 
@@ -15,7 +15,7 @@ Footnote: It is impossible to find a satisfactory English equivalent for the ter
 
 It is metaphor above all that gives perspicuity, pleasure, and a **foreign** air, and it cannot be learnt from anyone else... (_Rhetoric_, Book III, Chapter 2, 355)
 
-This is why compound words are especially employed by dithyrambic poets, who are full of noise; strange words by epic poets, for they imply dignity and self-assertion... (_Rhetoric_, Book III, Chapter 3, 365)
+This is why compound words are especially employed by dithyrambic poets, who are full of noise; **strange** words by epic poets, for they imply dignity and self-assertion... (_Rhetoric_, Book III, Chapter 3, 365)
 
 Now we do not know the meaning of **strange** words, and proper terms we know already...as to words, they are popular if they contain metaphor, provided it be neither **strange**, for then it is difficult to take in at a glance, nor superficial... (_Rhetoric_, Book III, Chapter 10, 397-9) 
 
@@ -23,11 +23,6 @@ Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William
 
 ### Cicero, _On Oratory_
 The third mode, that of using words in a _metaphorical_ sense, is widely prevalent...for when that which can scarcely be signified by its proper word is expressed by one used in a metaphorical sense, the similitude taken from that which we indicate by a **foreign** term gives clearness to that which we wish to be understood (XXXVIII, 236).
-
-### Augustine, _On Christian Doctrine_
-It is therefore very rare and very difficult to find any ambiguity in the case of proper words, as far at least as Holy Scripture is concerned, which neither the context, showing the design of the writer, nor a comparison of **translations**, nor a reference to the original tongue, will suffice to explain. (Book Third, Chapter 4, 85-6).
-
-Augustine. _On Christian Doctrine_. London: Hamilton, Adams, & Co, 4 BCE.
 
 ### Erasmus, _De Copia_
 **Foreign** words also have a charm of their own when introduced in the appropriate place... (314).
