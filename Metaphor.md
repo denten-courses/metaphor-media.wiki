@@ -16,6 +16,16 @@ otherwise there will be a lack of propriety, because it is when placed in juxtap
 Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 355
 
 
+> The third mode, that of using words in a metaphorical sense, is widely prevalent, a mode of which necessity was the parent, compelled by the sterility and narrowness of language ; but afterward delight and pleasure made it frequent ... These metaphors, therefore, are a species of borrowing, as you take from something else that which you have not of your own. 
+
+Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 236-237
+
+
+> As an example of a necessary metaphor I may quote the following usages in vogue with peasants when they call a _vinebud gemma_, a gem (what other term is there which they could use?), or to speak of the _crops being thirsty_ or the _fruit suffering_ … we say that a _man is kindled to anger_ or _on fire with greed_ or that he has _fallen into error_ ... But it is a purely ornamental metaphor when we speak of _brilliance of style_, _splendor of birth_, _tempestuous public assemblies_, thunderbolts of eloquence_  
+
+Quintilian. _The Institutio of Oratoria of Quintillian_. Edited  and translated by H. E. Butler. (Cambridge: Harvard University Press, 1921); 303,305
+
+
 > if ever any of them endeavored to make it out that their idols were only signs, yet still they used them in reference to the worship and adoration of the creature. What difference does it make to me, for instance, that the image of Neptune is not itself to be considered a god, but only as representing the wide ocean, and all the other waters besides that spring out of fountains? ... to take signs for the things that are signified by them, is a mark of weakness and bondage ; so to interpret signs wrongly is the result of being misled by error
 
 Augustine, Aurelius. _On Christian Doctrine_. Translated by Professor J. F. Shaw. (Edinburgh: T. & T. Clark, 1873); 87,89
@@ -73,6 +83,13 @@ Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: Will
 > pirates now call themselves 'purveyors' ; and so it is allowable to say that the man who has committed a crime has 'made a mistake', that the man who has 'made a mistake' is " guilty of crime," and that one who has committed a theft has either  'taken' or 'ravaged'
 
 Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 357
+
+
+> in old times, on the death of Marcus Cato, any one had said that the senate was left ' an orphan,' the ex pression had been rather bold ; but, ' so to speak, an orphan,'
+
+Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 240
+
+
 
 
 > One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death. 
