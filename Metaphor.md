@@ -2,11 +2,12 @@
 
 Definition by Aristotle on Poetics 
 
-"Words are two kinds, simple and double… Metaphor is the application of an alien name by transference either from genus to species or from species to genus, or from species to species or by analogy, that is, proportion…So, again, if we take a strange (or rare) words, a metaphor, or any similar mode of expression, and replace it by the current or proper term, the truth of our observation be manifest" (77-79; 85).
+> "Words are two kinds, simple and double… Metaphor is the application of an alien name by transference either from genus to species or from species to genus, or from species to species or by analogy, that is, proportion…So, again, if we take a strange (or rare) words, a metaphor, or any similar mode of expression, and replace it by the current or proper term, the truth of our observation be manifest" (77-79; 85).
 
 Definition by Aristotle on Rhetoric
 
-“In regard to style, one of its chief merits may be defined as perspicuity. This is shown by the fact that the speech, if it does not make the meaning clear, will not perform its proper function neither must It be mean, nor above the dignity of the subject, but appropriate to it; for the poetic style may be is not mean, but it is not appropriate to prose... In this respect men feel the same in regard to style as in regard to foreigners and fellow-citizens. Wherefore we should give our language a ‘foreign air’; for men admire what is remote, and that which excites admiration is pleasant. In poetry many things conduce to this and there it is appropriate ; for the subjects and persons spoken of are more out of the common". (351)
+> “In regard to style, one of its chief merits may be defined as perspicuity. This is shown by the fact that the speech, if it does not make the meaning clear, will not perform its proper function neither must It be mean, nor above the dignity of the subject, but appropriate to it; for the poetic style may be is not mean, but it is not appropriate to prose... In this respect men feel the same in regard to style as in regard to foreigners and fellow-citizens. Wherefore we should give our language a ‘foreign air’; for men admire what is remote, and that which excites admiration is pleasant. In poetry many things conduce to this and there it is appropriate ; for the subjects and persons spoken of are more out of the common". 
+Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 367
 
 "in prose such methods are appropriate in much fewer instances, for the subject is less elevated ; and even in poetry, if fine language were used by a slave or a very young man, or about quite unimportant matters, it would be hardly becoming".(353)
 
