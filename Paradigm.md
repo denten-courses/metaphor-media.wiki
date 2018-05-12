@@ -11,7 +11,7 @@ Lakoff, in "The Death of Dead Metaphor", posits that metaphors 'die' when we sto
 
 OED: A pattern or model, an exemplar; (also) a typical instance of something, an example.
 
-From class: A generalization made by induction. Finding a pattern or a commonality with a lot of different examples. It can be used to predict something. 
+From class: A generalization made by induction. Finding a pattern or a commonality with a lot of different examples. It can be used to predict something. Also, a system of interrelated metaphors.
 
 # Quotes:
 > The method of argument chiefly used by Socrates was of this nature: when he had asked a number of questions to which his adversary could only agree, he finally inferred the conclusion of the problem under discussion from its resemblance to the points already conceded. This method is known as induction, and though it cannot be used in a set speech, it is usual in a speech to assume the which takes the form of a question in dialogue. 
