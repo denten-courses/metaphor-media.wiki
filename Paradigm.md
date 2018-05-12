@@ -5,7 +5,7 @@ After this ancient period, although the word 'paradigm' is rarely specifically m
 
 In the modern texts that we read, 'paradigm' finds its most clear expression in Lakoff and Johnson's study of metaphor itself in "Metaphors We Live By". From collecting and examining various turns of phrases, common expressions, and just common language, they find the overarching paradigm/general pattern/structuring metaphor, such as "time is money" and "argument is war". Paradigm here is thus a system of related metaphors. The main thesis of this work is that these paradigmatic metaphors not only structure our language, but structure the way our minds think about things and in turn majorly affect the way we behave in the world. 
 
-Lakoff, in "The Death of Dead Metaphor", posits that metaphors 'die' when we stop taking them figuratively and start taking them literally. That when we say 'he won the argument', we are not using it figuratively, but that the metaphor has become so ingrained in our thought and behavior that we truly mean what we say and truly think that that person 'won the argument'. 
+Lakoff, in "The Death of Dead Metaphor", posits that metaphors 'die' when we stop taking them figuratively and start taking them literally. That when we say 'he won the argument', we are not using it figuratively, but that the metaphor has become so ingrained in our thought and behavior that we truly mean what we say and truly think that that person 'won the argument'. Metaphors become paradigmatic, or more alive and relevant in our daily lives, once they have become invisible clichés and are what is traditionally thought of as 'dead'. 
 
 # Definitions:
 
