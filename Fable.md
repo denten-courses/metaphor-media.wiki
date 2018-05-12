@@ -95,5 +95,10 @@ Aesop, "Aesop's Fables." Library of Congress. http://read.gov/aesop/001.html.
 
 
 ## Works Cited
-1.  Aesop, "Aesop's Fables." Library of Congress. http://read.gov/aesop/001.html. 
+ Aesop, "Aesop's Fables." Library of Congress. http://read.gov/aesop/001.html.
+ Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996.
+ Bacon, Francis, and F. H. Anderson. The New Organon. New York: Macmillan, 1987.
+ Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973.
+ Vico, Giambattista. The New Science, Ithaca: Cornell University Press, 1725.
+ Marcus Dods Augustine, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873.
 
