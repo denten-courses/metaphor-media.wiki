@@ -1,6 +1,6 @@
-**Synthesis:**	
+## Synthesis:
 
-A parable is usually defined as “a simple story used to illustrate a moral or spiritual lesson, as told by Jesus in the Gospels”^1  or “a usually short fictitious story that illustrates a moral attitude or a religious principle.”^2  Primarily associated with the New Testament teachings of Jesus, an aura of spirituality is invariably connected with the parable and gives even modern versions some of the mysticism of the ancient stories. 
+A parable is usually defined as “a simple story used to illustrate a moral or spiritual lesson, as told by Jesus in the Gospels”<sup>[1](#footnote1)</sup>  or “a usually short fictitious story that illustrates a moral attitude or a religious principle.”^2  Primarily associated with the New Testament teachings of Jesus, an aura of spirituality is invariably connected with the parable and gives even modern versions some of the mysticism of the ancient stories. 
 
 Teaching through analogy is the most appealing aspect of the parable. The parable serves as an overriding metaphor that is relatable and memorable. “Take metaphor and parable, parabolc, away from the Prophets and the Gospels, and you will find that a great part of their charm has gone.”^3  The parable can be used both as a tool of persuasion and as a mantra for divine guidance.
 
@@ -34,7 +34,7 @@ The strength of the parable as a literary device is not that it is just a compel
 
 **Citations:**
 
-  [1] "Parable." Google Search. Accessed May 08, 2018. https://www.google.com/search?q=parable&oq=parable &aqs=chrome..69i57j69i60l3j0j69i59.1206j0j7&sourceid=chrome&ie=UTF-8.
+<a name="footnote1">1</a>. "Parable." Google Search. Accessed May 08, 2018. https://www.google.com/search?q=parable&oq=parable &aqs=chrome..69i57j69i60l3j0j69i59.1206j0j7&sourceid=chrome&ie=UTF-8.
 Google Definition of Parable
 
  [2] "Parable." Merriam-Webster.com. Accessed May 7, 2018. https://www.merriam-webster.com/dictionary/parable.
