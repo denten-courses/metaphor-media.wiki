@@ -13,6 +13,7 @@ In addition to its historical / deceptive purposes, fables also serve as a means
 #  Quotes
 ### Aristotle, Rhetoric
 > Fables are suitable for public speaking, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy; Thus,while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past.
+
 Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 277.
 
 ### Augustine, On Christian Doctrine
