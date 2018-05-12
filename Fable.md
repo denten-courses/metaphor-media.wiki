@@ -10,9 +10,6 @@ This negative deceptive purpose of fables continues in the discussion of its his
 
 In addition to its historical / deceptive purposes, fables also serve as a means of persuasion. Aristotle states that fables were ideal for oratorical speeches, as they served a similar function to an analogy. Erasmus too agrees that the use of fables can be quite convincing, as demonstrated when Meneius Agrippa was able to convince the Roman populace to not commit sedition just by utilizing a fable in his speech. I would suggest that perhaps fables are so persuasive because they are extremely accessible. For as described by Vico, fables possess a high level of universality and univocality--they unite us because many of us can relate to the lessons within each. When we read a fable, we are entertained by the vivid narrative while having the opportunity to discern their meaning and apply it accordingly to our own lives--which is why fables can be utilized for such a wide variety of purposes such as inventive storytelling, deception, and persuasion. 
 
-
-### Giselle Valdez
-
 # Definitions
 ### Dictionary.com
 A short tale to teach a moral lesson, often with animals or inanimate objects as characters.
