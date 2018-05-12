@@ -21,9 +21,9 @@ Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: Will
 Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 236-237
 
 
-> As an example of a necessary metaphor I may quote the following usages in vogue with peasants when they call a _vinebud gemma_, a gem (what other term is there which they could use?), or to speak of the _crops being thirsty_ or the _fruit suffering_ … we say that a _man is kindled to anger_ or _on fire with greed_ or that he has _fallen into error_ ... But it is a purely ornamental metaphor when we speak of _brilliance of style_, _splendor of birth_, _tempestuous public assemblies_, thunderbolts of eloquence_  
+> Let us begin, then, with the commonest and by far the most beautiful of tropes, namely, metaphor … It adds to the copiousness of language by the interchange of words and by borrowing , and finally succeeds in accomplishing the supremely difficult task of providing a name for everything … We do this either because it is necessary or to make our meaning clearer or, as I already have said, to produce a decorative effect. 
 
-Quintilian. _The Institutio of Oratoria of Quintillian_. Edited  and translated by H. E. Butler. (Cambridge: Harvard University Press, 1921); 303,305
+Quintilian. _The Institutio of Oratoria of Quintillian_. Edited  and translated by H. E. Butler. (Cambridge: Harvard University Press, 1921); 303
 
 
 > if ever any of them endeavored to make it out that their idols were only signs, yet still they used them in reference to the worship and adoration of the creature. What difference does it make to me, for instance, that the image of Neptune is not itself to be considered a god, but only as representing the wide ocean, and all the other waters besides that spring out of fountains? ... to take signs for the things that are signified by them, is a mark of weakness and bondage ; so to interpret signs wrongly is the result of being misled by error
@@ -90,6 +90,9 @@ Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: Will
 Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 240
 
 
+> As an example of a necessary metaphor I may quote the following usages in vogue with peasants when they call a _vinebud gemma_, a gem (what other term is there which they could use?), or to speak of the _crops being thirsty_ or the _fruit suffering_ … we say that a _man is kindled to anger_ or _on fire with greed_ or that he has _fallen into error_ ... But it is a purely ornamental metaphor when we speak of _brilliance of style_, _splendor of birth_, _tempestuous public assemblies_, _thunderbolts of eloquence_  
+
+Quintilian. _The Institutio of Oratoria of Quintillian_. Edited  and translated by H. E. Butler. (Cambridge: Harvard University Press, 1921); 303,305
 
 
 > One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death. 
