@@ -1,3 +1,16 @@
+
+
+## Synthesis
+
+Fables are typically defined as concise, straightforward narratives which utilize animals or nature to achieve a particular moral or instructive purpose. Most texts we read can agree upon this point that each fable is a vivid, attractive, and illustrative way to demonstrate a key moral point. Yet, what I found so interesting upon further research into each of our texts, is that fables can also be used for the purpose of deception, persuasion, and historical storytelling.
+
+Aristotle in "Rhetoric" reiterates the use of animals within fables in the stag, horse, and man narrative, but he also elaborates upon the more complex rhetorical purposes due to its inventive origins and oratorical use. For Aristotle, the basis of each fable is inventive creativity, but he suggests that it is easier to invent rather than to state a factual truth; as such, he draws an inherent distinction between truth and the false imagination of fables. Augustine pushes this argument further by suggesting that the invention of these fables is based on lies, pleasure, and faulty human devices--establishing a negative connotation of fables. 
+
+This negative deceptive purpose of fables continues in the discussion of its historical use. Vico demonstrates how each culture utilized fables to tell the history of their nation; for example, the first fable of Jove or God creating the world. The first science was then in deciphering these fables of genesis. Yet, he suggests that these fables were "defective in its beginnings" meaning that they were not accurate or truthful--a truth reiterated by Bacon who states that history is "injured by fables." To them, fables are misleading versions of truth, due to the fact that each necessitate interpretation in order to decipher their meaning and these interpretations may be faulty. 
+
+In addition to its historical / deceptive purposes, fables also serve as a means of persuasion. Aristotle states that fables were ideal for oratorical speeches, as they served a similar function to an analogy. Erasmus too agrees that the use of fables can be quite convincing, as demonstrated when Meneius Agrippa was able to convince the Roman populace to not commit sedition just by utilizing a fable in his speech. I would suggest that perhaps fables are so persuasive because they are extremely accessible. For as described by Vico, fables possess a high level of universality and univocality--they unite us because many of us can relate to the lessons within each. When we read a fable, we are entertained by the vivid narrative while having the opportunity to discern their meaning and apply it accordingly to our own lives--which is why fables can be utilized for such a wide variety of purposes such as inventive storytelling, deception, and persuasion. 
+
+
 ### Giselle Valdez
 
 # Definitions
@@ -67,18 +80,6 @@ In the same way a wife who tries to recall her spouse from extravagance by abusi
 1. Database of Aesop's Fables: http://read.gov/aesop/001.html
 > The Hare & the Tortoise
 A Hare was making fun of the Tortoise one day for being so slow. "Do you ever get anywhere?" he asked with a mocking laugh. "Yes," replied the Tortoise, "and I get there sooner than you think. I'll run you a race and prove it." The Hare was much amused at the idea of running a race with the Tortoise, but for the fun of the thing he agreed. So the Fox, who had consented to act as judge, marked the distance and started the runners off. The Hare was soon far out of sight, and to make the Tortoise feel very deeply how ridiculous it was for him to try a race with a Hare, he lay down beside the course to take a nap until the Tortoise should catch up. The Tortoise meanwhile kept going slowly but steadily, and, after a time, passed the place where the Hare was sleeping. But the Hare slept on very peacefully; and when at last he did wake up, the Tortoise was near the goal. The Hare now ran his swiftest, but he could not overtake the Tortoise in time.The race is not always to the swift.
-
-
-## Synthesis
-
-Fables are typically defined as concise, straightforward narratives which utilize animals or nature to achieve a particular moral or instructive purpose. Most texts we read can agree upon this point that each fable is a vivid, attractive, and illustrative way to demonstrate a key moral point. Yet, what I found so interesting upon further research into each of our texts, is that fables can also be used for the purpose of deception, persuasion, and historical storytelling.
-
-Aristotle in "Rhetoric" reiterates the use of animals within fables in the stag, horse, and man narrative, but he also elaborates upon the more complex rhetorical purposes due to its inventive origins and oratorical use. For Aristotle, the basis of each fable is inventive creativity, but he suggests that it is easier to invent rather than to state a factual truth; as such, he draws an inherent distinction between truth and the false imagination of fables. Augustine pushes this argument further by suggesting that the invention of these fables is based on lies, pleasure, and faulty human devices--establishing a negative connotation of fables. 
-
-This negative deceptive purpose of fables continues in the discussion of its historical use. Vico demonstrates how each culture utilized fables to tell the history of their nation; for example, the first fable of Jove or God creating the world. The first science was then in deciphering these fables of genesis. Yet, he suggests that these fables were "defective in its beginnings" meaning that they were not accurate or truthful--a truth reiterated by Bacon who states that history is "injured by fables." To them, fables are misleading versions of truth, due to the fact that each necessitate interpretation in order to decipher their meaning and these interpretations may be faulty. 
-
-In addition to its historical / deceptive purposes, fables also serve as a means of persuasion. Aristotle states that fables were ideal for oratorical speeches, as they served a similar function to an analogy. Erasmus too agrees that the use of fables can be quite convincing, as demonstrated when Meneius Agrippa was able to convince the Roman populace to not commit sedition just by utilizing a fable in his speech. I would suggest that perhaps fables are so persuasive because they are extremely accessible. For as described by Vico, fables possess a high level of universality and univocality--they unite us because many of us can relate to the lessons within each. When we read a fable, we are entertained by the vivid narrative while having the opportunity to discern their meaning and apply it accordingly to our own lives--which is why fables can be utilized for such a wide variety of purposes such as inventive storytelling, deception, and persuasion. 
-
 
 ## Chicago Citations
 1. Aristotle. The Art of Rhetoric, London: The LOEB Classical Library, 4 BCE.
