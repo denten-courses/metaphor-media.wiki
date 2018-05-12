@@ -1,3 +1,6 @@
+## Synthesis
+
+
 ## Quotes
 Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
 > Metaphor is the application of an alien name by transference either from genus to species, or from species to genus, or from species to species, or by **analogy**, that is, proportion… **Analogy** or proportion is when the second term is to the first as the fourth to the third. We may then use the fourth for the second, or the second for the fourth. Sometimes too we qualify the metaphor by adding the term to which the proper word is relative. 
@@ -40,6 +43,14 @@ Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan 
 Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 400.
 > We can indeed think one of two dissimilar things, even in the very point of their dissimilarity, in accordance with the **analogy** of the other; but we cannot, from that wherein they are dissimilar, conclude from the one to the other by **analogy**, transfer from the one to the other this sign of specific distinction. Thus I can, according to the **analogy** of the law of the equality of action and reaction in the mutual attraction and repulsion of bodies, also conceive of the association of the members of a commonwealth according to rules of right; but I cannot transfer to it those specific determinations (material attraction or repulsion), and ascribe them to the citizens in order to constitute a system called a state. Just so we can indeed conceive of the causality of the original Being in respect of the things of the world, as natural purposes, according to the **analogy** of an Understanding, as ground of the forms of certain products which we call works of art (for this only takes place on behalf of the theoretical or practical use that we have to make by our cognitive faculty of this concept in respect of the natural things in the world according to a certain principle).
 
+Hannah Arendt,  _The Life of the Mind_, (San Diego: Harcourt, 1977) 73.
+> An **analogy** is made to the outwardness of sense experience, on the assumption that an internal space houses what is within us in the same way that external space provides for our bodies, so that an "inner sense", namely, the intuition of introspection, is pictured as fitted to ascertain whatever goes on "within" with the same reliability our outer senses have in dealing with the outer world. And for the soul, the **analogy** is not too misleading. Since feelings and emotions are not self-made but "passions" caused by outside events that affect the soul and bring about certain reactions, namely, the soul's pathémata—its passive states and moods—these inner experiences may indeed be open to the inner sense of introspection precisely because they are possible, as Kant once remarked "only on the assumption of outer experience.”
+
+I. A. Richards, _The Philosophy of Rhetoric_, (Oxford: Oxford University Press, 1936) 154.
+> For one thing, there is no whole to any **analogy**, we use as much of it as we need; and, if we tactlessly take any **analogy** too far, we break it down. There are no such limits to the relations of tenor and vehicle as this account puts. The result of the doctrine may be seen in those anxious, over-careful attempts to copy perceptions and feelings in words, to "hand over sensations bodily," of which modern prose at its most distinguished too often consists. Words are not a medium in which to copy life. Their true work is to restore life itself to order. 
+
+Gertrude Buck, _The Metaphor: A Study in the Psychology of Rhetoric_, (Ann Arbor: The Island Press, 1899) 15.
+> On the contrary all the doctrines of recent psychology lead to the conclusion that the actual perception of resemblance is an activity comparatively late in its development. A vague feeling of the identity of two sensations or situations must repeatedly be experienced before it can be analyzed into the intellectual recognition of a resemblance or **analogy**. This first hazy feeling is the original fire-mist, out of which solidifies but slowly the explicit comparison.
  
 ## Examples
 > Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
@@ -64,4 +75,3 @@ Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1
 Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 183.
 > By right we ought only to describe as Art, production through freedom, ;.e. through a will that places Reason at the basis of its actions. For although we like to call the product of bees (regularly built cells of wax) a work of art, this is only by way of **analogy** : as soon as we feel that this work of theirs is based on no proper rational deliberation, we say that it is a product of Nature (of instinct), and as Art only ascribe it to their Creator. 
 
-## Synthesis
