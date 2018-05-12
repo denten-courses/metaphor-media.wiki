@@ -31,14 +31,18 @@ Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William
 > The true poetic allegories which gave the fables univocal rather than analogous meanings for various particulars comprised under their poetic genera. They were therefore called diversiloquid, that is, expressions comprising in one general concept various species of men, deeds, or things (67).
 
 ### Erasmus, De Copia
-> Fables are very similar to legendary tales, except that fables are more immediately attractive and make the point more effectively. Their attraction is due to their witty imitation of the way people behave, and the hearers give their assent because the truth is set out vividly before their very eyes. Fables are particularly effective with uneducated and unsophisticated people, and anyone else whose ways still have a whiff of the days of yore (631).
+> Fables are very similar to legendary tales, except that fables are more immediately attractive and make the point more effectively. Their attraction is due to their witty imitation of the way people behave, and the hearers give their assent because the truth is set out vividly before their very eyes. Fables are particularly effective with uneducated and unsophisticated people, and anyone else whose ways still have a whiff of the days of yore 
+
+Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: 631.
 
 > For the so-called [moral],that is,the interpretation of the fable, it does not matter much whether you put it at the beginning or the end. You can in fact both begin with it and end on it, provided you incorporate variety of language (633).
 
->There are also appropriate characteristics to be observed in fables, and this no one will be able to manage unless he has observed and studied the natures of living creatures, and knows that the elephant is quick to learn
-and reverent, the dolphin an enemy of the crocodile and a friend of man,that the eagle builds its nest on heights (585).
+Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: 633.
 
-> Orators make use of fables (585).
+>There are also appropriate characteristics to be observed in fables, and this no one will be able to manage unless he has observed and studied the natures of living creatures, and knows that the elephant is quick to learn
+and reverent, the dolphin an enemy of the crocodile and a friend of man,that the eagle builds its nest on heights... Orators make use of fables.
+
+Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: 585.
 
 ### Étienne Bonnot de Condillac, Essay on the Origin of Human Knowledge 
 > Those who wished to prove the advantages of obeying the laws or of following the advice of the best informed had no simpler method than to imagine circumstantial facts of an event which they presented as being adverse or favorable, depending on their point of View, with the double advantage of instruction and persuasion. This is the origin of the apologue or fable. Its first aim was evidently instruction, and consequently the subjects were chosen from the most familiar things, closely related to the senses (182).
@@ -47,26 +51,29 @@ and reverent, the dolphin an enemy of the crocodile and a friend of man,that the
 > Yet it is not right to suffer our belief in true history to be diminished, because it is sometimes injured and violated by fables (67).
 
 # Examples
-### Aristotle, Rhetoric
 > There are two kinds of examples ; namely, one which consists in relating things that have happened before,and another in inventing them oneself. The latter are subdivided into comparisons or fables, such as those of Aesop and the Libyan (273).
  1. > A fable, to give an example, is that of Stesichorus concerning Phalaris, For Stesichorus, when the people of Himera had chosen Phalaris dictator and were on the point of giving him a body-guard, after many arguments related a fable to them : "A horse was in sole occupation of a meadow. A stag having come and done much damage to the pasture, the horse, wishing to avenge himself on the stag, asked a man whether he could help him to punish the stag. The man consented, on condition that the horse submitted to the bit and allowed him to mount him javelins in hand. The horse agreed to the terms and the man mounted him, but instead of obtaining vengeance on the stag, the horse from that time became the man's slave. So then," said he, " do you take care lest, in your desire to avenge yourselves on the enemy, you be treated like the horse. You already have the bit, since you have chosen a dictator ; if you give him a body-guard and allow him to mount you, you will at once be the slaves of Phalaris`" (275).
 2.  > Aesop, when defending at Samos a demagogue who was being tried for his life, related the following anecdote. "A fox, while crossing a river, was driven into a ravine. Being unable to get out, she was for a long time in sore distress, and a number of dog-fleas clung to her skin. A hedgehog, wandering about, saw her and, moved with com- passion, asked her if he should remove the fleas. The fox refused and when the hedgehog asked the reason, she answered,'They are already full of reason and draw little blood ; but if you take them away, others will come that are hungry and will drain what remains to me.' You in like manner, O Samians, will suffer no more harm from this man, for he is wealthy ; but if you put him to death, others will come who are poor, who will steal and squander your public funds (277).
+
+Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 277.
 
 ### Giambattista Vico's The New Science
 1. >[One of these giants, Prometheus, steals fire from the sun. Year of the world 1856.]
 From this fable we perceive that Heaven reigned on earth, when it was believed to be no higher than the mountain tops, according to the vulgar tradition that also tells that it left great and numerous benefits to the human race (59).
 2. > In this fashion the first theological poets created the first divine fable, the greatest they ever created: that of Jove, king and father of men and gods, in the act of hurling the lightning bolt; an image so popular, disturbing and instructive that its creators themselves believed in it, and feared, revered and worshiped it (130).
 
-### Erasmus, De Copia
+
 1. > When the north wind blows, it tries to tear away a man's coat by main force, and he wraps it the more tightly round him; but if the sun cockers him with a warm breeze, of his own accord he throws off coat and waistcoat too.
-In the same way a wife who tries to recall her spouse from extravagance by abusing him makes him worse, and if she takes it calmly and asks him civilly,she does more good (166).
-2. > As for using fables, they can be indicated by a single word, just as illustrative examples can, especially if the fable is well known. You could for example say: If the ignorant criticize your work and tear it to shreds, don't be upset. Those who know anything about the subject think highly of it. After all, the cock in Aesop's fable did not appreciate the jewel. Or this: One should not despise or disregard any enemy, however weak and humble, seeing that the eagle in Aesop's tale had to pay for scorning the beetle. Or this: Rely on your own achievements, not on the glory of your ancestors,or you may suffer the same fate as Aesop's crow (631).
-3. > Menenius Agrippa persuaded the Roman populace to abandon a most dangerous sedition by inventing for the occasion the fable of the parts of the body conspiring against the belly (632).
+In the same way a wife who tries to recall her spouse from extravagance by abusing him makes him worse, and if she takes it calmly and asks him civilly,she does more good.
+2. > As for using fables, they can be indicated by a single word, just as illustrative examples can, especially if the fable is well known. You could for example say: If the ignorant criticize your work and tear it to shreds, don't be upset. Those who know anything about the subject think highly of it. After all, the cock in Aesop's fable did not appreciate the jewel. Or this: One should not despise or disregard any enemy, however weak and humble, seeing that the eagle in Aesop's tale had to pay for scorning the beetle. Or this: Rely on your own achievements, not on the glory of your ancestors,or you may suffer the same fate as Aesop's crow.
+3. > Menenius Agrippa persuaded the Roman populace to abandon a most dangerous sedition by inventing for the occasion the fable of the parts of the body conspiring against the belly.
+
+Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: 166, 631, 632.
 
 ### Bacon, Novum Organum
 1. > But we may well apply to them the fable of the old man, who bequeathed to his sons some gold buried in his garden, pretending not to know the exact spot, whereupon they worked diligently in digging the vineyard, and though they found no gold, the vintage was rendered more abundant by their labor (65).
 
-### Aesop's Fables (as referenced many times in each text)
+### Aesop's Fables:
 
 1. Database of Aesop's Fables: http://read.gov/aesop/001.html
 > The Hare & the Tortoise
