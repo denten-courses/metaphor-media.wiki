@@ -86,21 +86,19 @@ would have been less violent if the writer had used the image of a calm sea and 
 Erasmus, Desiderius. "_Copia_: Foundations of the Abundant Style", in _Collected Works of Erasmus_. Edited by Craig R. Thompson. (University of Toronto Press, 1978); 314.
 
 
-Example (and theory) of metaphor by Vico on Scienza Nuova (page 126-127)
+> It will be found that the word 'moist' is nothing but a confused sign of different actions admitted of no settled and defined uniformity. For it means that which easily diffuses itself over another body; that which is indeterminable and cannot be brought to a consistency; that which yields easily in every direction; that which is easily divided
+and dispersed; that which is easily united and collected; that which easily flows and is put in motion; that which easily adheres to, and wets another body; that which is easily reduced to a liquid state though previously solid.
 
-- "In Roman law, _nomen_ signifies fight. Similarly in Greek _nomos_ signifies law, and from _nomos_ comes _nomisma_, 'money', as Aristotle notes; and according to etymologists _nomos_ becomes in Latin _nummus_. In French, _loi_ means 'law', and _aloi_ means 'money'; and among the second barbarians the term canon was applied both to ecclesiastical law and to the annual rent paid by the feudal leaseholder to the lord of the land he held in fief. This uniformity of thinking perhaps explains why the Latins used the term _ius_ both for law and for the fat of sacrificed animals, which was Jove's due; for Jove was originally called _Ious_, from which were later derived the genitives _Iovis_ and _iuris_ (as pointed out above)"
+Bacon, Francis. _Novum Organum_. Edited by Joseph Devey. (New York: P. F. Collier and Son, 1901); 33
 
-Examples (and theory) of metaphor by Bacon on The New Organon (pages 32-33)
 
-- "Fortune, the _primum mobile_, the planetary orbits, the element of fire, and the like fictions, which owe their birth to futile and false theories, are instances of the first kind [fictional elements used in the idols of the market]"
+> To form the idea of a criminal action, for instance, it is not enough to observe what is exterior and visible in it, for we must also grasp things which do not appear before our eyes. We must examine the intention of the perpetrator, discover the relation of the crime to the law, and sometimes even know many circumstances that preceded it.
 
-- "It will be found that the word moist is nothing but a confused sign of different actions admitted of no settled and defined uniformity. For it means that which easily diffuses itself over another body; that which is indeterminable and cannot be brought to a consistency; that which yields easily in every direction; that which is easily divided
-and dispersed; that which is easily united and collected; that which easily flows and is put in motion; that which easily adheres to, and wets another body; that which is easily reduced to a liquid state though previously solid".
+De Condillac, Etienne Bonnot. _Essay on the Origin of Human Knowledge_. Translated and edited by Hans Aarsleff. (Cambridge: Cambridge University Press, 2001); 170
 
-Example of metaphors by Condillac on Essay on the Origin of Human Knowledge (page 170)
 
-- "To form the idea of a criminal action, for instance, it is not enough to observe what is exterior and visible in it, for we must also grasp things which do not appear before our eyes. We must examine the intention of the perpetrator, discover the relation of the crime to the law, and sometimes even know many circumstances that preceded it".
+> the Name Body is of larger signification than the word Man, and comprehendeth it ; and the names Man and Rational, are of equal extent, comprehending mutually one another. But here we must take notice, that by a Name is not always understood, as in Grammar, one only Word; but sometimes by circumlocution many words together.
 
-Example (and theory) of metaphor by Hobbes on Leviathan (page 15)
 
-- "the Name Body is of larger signification than the word Man, and comprehendeth it ; and the names Man and Rational, are of equal extent, comprehending mutually one another. But here we must take notice, that by a Name is not always understood, as in Grammar, one only Word; but sometimes by circumlocution many words together". 
+Hobbes, Thomas. _Leviathan, or the Matter, Form and Power of a Commonwealth, Ecclesiastical and Civil_. Edited by A. R. Walker. (London: C. J. Clay and Sons, 1904); 15.
+ 
