@@ -11,15 +11,16 @@ This negative deceptive purpose of fables continues in the discussion of its his
 In addition to its historical / deceptive purposes, fables also serve as a means of persuasion. Aristotle states that fables were ideal for oratorical speeches, as they served a similar function to an analogy. Erasmus too agrees that the use of fables can be quite convincing, as demonstrated when Meneius Agrippa was able to convince the Roman populace to not commit sedition just by utilizing a fable in his speech. I would suggest that perhaps fables are so persuasive because they are extremely accessible. For as described by Vico, fables possess a high level of universality and univocality--they unite us because many of us can relate to the lessons within each. When we read a fable, we are entertained by the vivid narrative while having the opportunity to discern their meaning and apply it accordingly to our own lives--which is why fables can be utilized for such a wide variety of purposes such as inventive storytelling, deception, and persuasion. 
 
 #  Quotes
-### Aristotle, Rhetoric
-> Fables are suitable for public speaking, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy; Thus,while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past.
 
-Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, 277.
+> Fables are suitable for public speaking, and they have this advantage that, while it is difficult to find similar things that have really happened in the past, it is easier to invent fables ; for they must be invented, like comparisons, if a man is capable of seizing the analogy; Thus, while the lessons conveyed by fables are easier to provide, those derived from facts are more useful for deliberative oratory, because as a rule the future resembles the past.
 
-### Augustine, On Christian Doctrine
-> Finally, the thousands of fables and fictions, in whose lies men take delight, are human devices, and nothing is to be considered more peculiarly man's own and derived from himself than anything that is false and lying (63).
+Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William Heinemann, 1996, p 277.
 
-> The fables of the poets, which are but fictitious creations and things devised for the pleasure of minds (278).
+> Finally, the thousands of fables and fictions, in whose lies men take delight, are human devices, and nothing is to be considered more peculiarly man's own and derived from himself than anything that is false and lying.
+
+> The fables of the poets, which are but fictitious creations and things devised for the pleasure of minds.
+
+Marcus Dods Augustine, J. F. Shaw, and S. D. F. Salmond. On Christian doctrine: the Enchiridion. Edinburgh: T. & T. Clark, 1873, p 63, 278.  
 
 ### Giambattista Vico's The New Science
 > It follows that the first science to be learned should be mythology or the interpretation of fables; for, as we shall see, all the histories of the gentiles have their beginnings in fables, which were the first histories of the gentile nations. By such a method the beginnings of the sciences as well as of the nations are to be dis- covered, for they sprang from the nations and from no other source. This is the proper starting-point for universal history, which all scholars say is defective in its beginnings (55).
@@ -30,7 +31,6 @@ Aristotle. The Art of Rhetoric. Translated by John Henry Freese. London: William
 
 > The true poetic allegories which gave the fables univocal rather than analogous meanings for various particulars comprised under their poetic genera. They were therefore called diversiloquid, that is, expressions comprising in one general concept various species of men, deeds, or things (67).
 
-### Erasmus, De Copia
 > Fables are very similar to legendary tales, except that fables are more immediately attractive and make the point more effectively. Their attraction is due to their witty imitation of the way people behave, and the hearers give their assent because the truth is set out vividly before their very eyes. Fables are particularly effective with uneducated and unsophisticated people, and anyone else whose ways still have a whiff of the days of yore 
 
 Erasmus. De Copia. Toronto, Canadá: University of Toronto, 1973: 631.
