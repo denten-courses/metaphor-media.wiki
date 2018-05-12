@@ -5,6 +5,8 @@ After this ancient period, although the word 'paradigm' is rarely specifically m
 
 In the modern texts that we read, 'paradigm' finds its most clear expression in Lakoff and Johnson's study of metaphor itself in "Metaphors We Live By". From collecting and examining various turns of phrases, common expressions, and just common language, they find the overarching paradigm/general pattern/structuring metaphor, such as "time is money" and "argument is war". Paradigm here is thus a system of related metaphors. The main thesis of this work is that these paradigmatic metaphors not only structure our language, but structure the way our minds think about things and in turn majorly affect the way we behave in the world. 
 
+Lakoff, in "The Death of Dead Metaphor", posits that metaphors 'die' when we stop taking them figuratively and start taking them literally. That when we say 'he won the argument', we are not using it figuratively, but that the metaphor has become so ingrained in our thought and behavior that we truly mean what we say and truly think that that person 'won the argument'. 
+
 # Definitions:
 
 OED: A pattern or model, an exemplar; (also) a typical instance of something, an example.
@@ -56,11 +58,11 @@ George Lakoff and Mark Johnson, "Metaphors We Live By" (1980), page 5.
 
 # Citations
 
-Quintilian, H. E. Butler. “The institutio oratoria of Quintilian”. Cambridge, MA: Harvard University Press., London, UK: William Heinemann LTD,1953.
+Quintilian, _The institutio oratoria of Quintilian_. Translated by H.E. Butler, Vol. II, Cambridge, MA: Harvard University Press, 1953.
 
-Erasmus, Desiderius. “Literary and Educational Writings I”. Toronto, Canada: University of Toronto Press, 1978.
+Erasmus, Desiderius. _Collected Works of Erasmus_. Edited by Craig R. Thompson, vol. 23, University of Toronto Press, 1978.
 
-Friedrich Nietzsche, Friedrich, Breazeale, Daniel. “On Truth and Lies in a Nonmoral Sense”.  New Jersey, USA: Humanities Press.
+Friedrich Nietzsche, Friedrich, Breazeale, Daniel _On Truth and Lies in a Nonmoral Sense_.  New Jersey, USA: Humanities Press.
 
-George Lakoff and Mark Johnson. "Metaphors We Live By"
+George Lakoff and Mark Johnson _Metaphors We Live By_. University of Chicago Press, 1980.
 
