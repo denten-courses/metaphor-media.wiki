@@ -66,4 +66,4 @@ Friedrich Nietzsche, Friedrich, Breazeale, Daniel _On Truth and Lies in a Nonmor
 
 George Lakoff and Mark Johnson, _Metaphors We Live By_. University of Chicago Press, 1980.
 
-George Lakoff, _The Death of Dead Metaphor_. Metaphor and Symbolic Activity 2, 1987
+George Lakoff, _The Death of Dead Metaphor_. Metaphor and Symbolic Activity 2, 1987.
