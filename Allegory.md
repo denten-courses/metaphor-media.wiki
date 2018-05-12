@@ -1,6 +1,6 @@
+## Synthesis
 Allegory: "a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one" (Oxford English Dictionary).
 
-## Synthesis
 The Oxford English Dictionary is correct, in the broadest sense that an allegory is something that can be interpreted to have another meaning, but is not comprehensive. Allegory can be examined along two lines of analysis: through its usage as a literary/rhetorical trope (and relatedly, its composition), and through the effect on the reader/receiver. Almost all definitions by Greco-Roman writers were more concerned with allegory as a literary trope, defining allegory somehow in relation to other literary/rhetorical tropes such as metaphor and irony. Many of these early writers also separated allegory into _allegory_ and _enigma_, which will be discussed later when describing the effect of allegory.
 
 Allegory was borne from a storytelling tradition, and its origins as such are noted in Greco-Roman writings; one early definition is based on usage as a literary trope. For example, Cicero defines allegory specifically by its usage in dramatic/comedic oration as comedic "jest" (an insipid or witty response of one character to another). The example Cicero gives is quoted under "Examples" section, but in summary, the allegory in his example is simply an idiomatic rebuttal. In Cicero's definition, an allegory was not constrained to being a story/poem/picture, but could simply be a phrase from another source that revealed a hidden (comedic) meaning, almost the same as an allusion. One issue, however, with this definition is that, when used solely for comedic effect/surprise on the audience, allegory loses all power in the case where the source reference is lost or otherwise not understood by the audience. 
@@ -22,14 +22,15 @@ Other later writers were less concerned with defining allegory and more with the
 >	phraseology, or from a metaphorical use of some one word, or from 
 >	using words ironically. (159) 
 
-### Quintilian, "Institutes of Oratory Vol III Book VIII:VI <sup>[2](#footnote2)</sup>
+
+Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 307-309.
 >	"While a temperate and timely use of metaphor is a real
 >	adornment to style, on the other hand, its frequent use serves 
 >	merely to obscure our language and weary our audience, while 
 >	if we introduce them in one continuous series, our language 
 >	will become allegorical and enigmatic" (307, 309)
 
-### Augustine, On Christian Doctrine, Book III: Ch. 1-41 (pp. 80-105). <sup>[3](#footnote3)</sup>
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p 92-93. 
 >	"'They that are Christ's have crucified the flesh, with the 
 >	affections and lusts.' Only that, even in these instances, 
 >	some words are used figuratively, as for example, 'the wrath 
@@ -43,7 +44,7 @@ Other later writers were less concerned with defining allegory and more with the
 >	and prophetical sense, and to interpret as bearing ultimately 
 >	upon the end of love towards God or our neighbour, or both." (93)
 
-### Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 336.
 >	"Allegory has the same effect as metaphor. In fact, allegory is
 >	nothing more than a metaphor carried on beyond the bounds of a single
 >	word." (336)
@@ -54,7 +55,7 @@ Other later writers were less concerned with defining allegory and more with the
 >	write so that everyone can understand everything, but so that people
 >	should be compelled to investigate and learn some things themselves." (336)
  
-### Étienne Bonnot de Condillac, from Essay on the Origin of Human Knowledge (1746), Part II, Section 8-15 (pp 150--195). <sup>[5](#footnote5)</sup>
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 182.
 
 Although he does not specifically use the word "allegory" here, this quote discusses the evolution of the fable into enigma. Enigma and fables, to other writers, have seemed to be a subset of allegory. 
 >	"This is the origin of the apologue or fable. Its first aim was
@@ -105,7 +106,7 @@ himself could only complete the chapter on the fable. (162 - 163)
 >	_ill of me as you have spoken of others? As you shall sow,_ 
 >	replied he, _so you shall reap_" (159-160)
 
-### Augustine, On Christian Doctrine, Book III: Ch. 1-41 (pp. 80-105). <sup>[3](#footnote3)</sup>
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p 92-93. 
 >	"Keeping company with a harlot, for example, is one thing when
 >	it is the result of abandoned manners, another thing when it is
 >	done in the course of his prophecy by the prophet Hosea." (92)
@@ -116,7 +117,7 @@ himself could only complete the chapter on the fable. (162 - 163)
 >	that the whole of the language is figurative, and to be referred
 > 	to the end I have spoken of." (93)
 
-### Quintillian. Institutes of Oratory Vol II Book V:XI. <sup>[2](#footnote2)</sup>
+Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 283.
 >	"fables...are specially attractive to rude and uneducated 
 >	minds, which are less suspicious than others in their 
 >	reception of fictions and, when pleased, readily agree with 
@@ -126,7 +127,7 @@ himself could only complete the chapter on the fable. (162 - 163)
 >	'The burden is not mine to carry,' he said, 'the ox is 
 >	carrying panniers.'" (283)
 
-### Erasmus, De Copia,  Volume 24, Ch. 10-31 (pp. 304-348). <sup>[4](#footnote4)</sup>
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 336.
 >	"[F]or example, 'fight hand to hand,' equivalent to 'get down 
 >	to arguing'; 'strike at the throat,' equivalent to 'attack the 
 >	central issue'; and 'shoot a dart,' equivalent to 'try to catch out.'
