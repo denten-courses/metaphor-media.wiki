@@ -21,13 +21,26 @@ De Copia (1512) by Erasmus Volume 24, pages 606-607: A most effective means of m
 
 Friedrich Nietzsche, "On Truth and Lies in a Nonmoral Sense" (1873), page 83: a word becomes a concept insofar as it simultaneously has to fit countless more or less similar cases—which means, purely and simply, cases which are never equal and thus altogether unequal. Every concept arises from the equation of unequal things… We obtain the concept, as we do the form, by overlooking what is individual and actual;
 
-
+George Lakoff and Mark Johnson, "Metaphors We Live By" (1980), page 3: The concepts that govern our thoughts are not just matters of the intellect. They also govern our everyday functioning, down to the most mundane details. Our concepts structure what we perceive, how we relate to other people... If we are right in suggesting that our conceptual system is largely metaphorical, then the way we think, what we experience, and what we do every day is very much a matter of metaphor."
 
 **Examples:**
 
 De Copia (1512) by Erasmus Volume 24, page 608: If one quoted something done or said by a Spartan, for example, one could preface the anecdote by remarking that this people was always superior to the rest in wisdom and in military and civil organization, and abounded in splendid moral object-lessons. 
 
 Friedrich Nietzsche, "On Truth and Lies in a Nonmoral Sense" (1873), page 83: Just as it is certain that one leaf is never totally the same as another, so it is certain that the concept “leaf” is formed by arbitrarily discarding these individual differences and by forgetting the distinguishing aspects.
+
+George Lakoff and Mark Johnson, "Metaphors We Live By" (1980), page 5:
+
+ARGUMENT IS WAR
+  Your claims are _indefensible._
+  He _attacked every weak point in my argument._
+  His criticisms were _right on target._
+  I _demolished_ his argument.
+  I've never _won_ an argument with him.
+  You disagree? Okay, _shoot!_
+  If you use that _strategy,_ he'll _wipe you out._
+  He _shot down_ all of my arguments. 
+
 
 **Citations**
 
@@ -36,4 +49,6 @@ Quintilian, H. E. Butler. “The institutio oratoria of Quintilian”. Cambridge
 Erasmus, Desiderius. “Literary and Educational Writings I”. Toronto, Canada: University of Toronto Press, 1978.
 
 Friedrich Nietzsche, Friedrich, Breazeale, Daniel. “On Truth and Lies in a Nonmoral Sense”.  New Jersey, USA: Humanities Press.
+
+George Lakoff and Mark Johnson. "Metaphors We Live By"
 
