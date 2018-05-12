@@ -64,32 +64,27 @@ Locke, John. _An Essay concerning Human Understanding_. Edited by J.T. Buckingha
 
 ## Examples
 
-Examples of metaphors by Aristotle on Poetics (page 79)
+> Iphicrates called Callias a mendicant priest instead of a torch-bearer, Callias replied that Iphicrates himself
+could not be initiated, otherwise he would not have called him mendicant priest but torch-bearer; both titles indeed have to do with a divinity, but the one is honorable, the other dishonorable.
 
-> - "from genus to species, as: 'There lies my ship'; for lying at anchor is a species of lying".
-- "From species to genus, as: 'Verily ten thousand noble deeds hath Odysseus wrought', for ten thousand is a species of large number, and is here used for a large number generally". 
-- "From species to species, as: 'With blade of bronze drew away the life' and 'Cleft the water with the vessel of unyielding bronze'".   
+Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 357
 
-Examples of metaphor by Aristotle on Rhetoric (all in page 357)
 
-- "Iphicrates called Callias a mendicant priest instead of a torch-bearer, Callias replied that Iphicrates himself
-could not be initiated, otherwise he would not have called him mendicant priest but torch-bearer; both titles indeed have to do with a divinity, but the one is honorable, the other dishonorable".
-- "some call actors flatterers of Dionysus, whereas they call themselves 'artists'".
-- "pirates now call themselves purveyors ; and so it is allowable to say that the man who has committed a crime has 'made a mistake', that the man who has 'made a mistake' is " guilty of crime," and that one who has committed a theft has either  'taken' or 'ravaged'".
+> pirates now call themselves 'purveyors' ; and so it is allowable to say that the man who has committed a crime has 'made a mistake', that the man who has 'made a mistake' is " guilty of crime," and that one who has committed a theft has either  'taken' or 'ravaged'
 
-Example of metaphor by Saint Augustine on On Christian's Doctrine (page 88)
+Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 357
 
-- " 'Thou, Father Neptune, whose hoary temples are wreathed with the resounding sea, whose beard is the mighty ocean flowing forth unceasingly, and whose hair is the winding rivers' ”.
- 
-Examples of metaphor by Erasmus on De Copia (all in page 314)
 
-- "One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death". 
+> One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death. 
 
-- "Horace obliquely censures a certain Furius for writing: 'Jove has the Alps with hoary snow bespewed'" 
+Erasmus, Desiderius. "_Copia_: Foundations of the Abundant Style", in _Collected Works of Erasmus_. Edited by Craig R. Thompson. (University of Toronto Press, 1978); 314.
 
-- "Another similar example is: 'He destroyed the plains of peace, and raised the mountains of war.' The metaphor
-would have been less violent if the writer had used the image of a calm sea".
-and a stormy one.
+
+> Another similar example is: 'He destroyed the plains of peace, and raised the mountains of war.' The metaphor
+would have been less violent if the writer had used the image of a calm sea and a stormy one.
+
+Erasmus, Desiderius. "_Copia_: Foundations of the Abundant Style", in _Collected Works of Erasmus_. Edited by Craig R. Thompson. (University of Toronto Press, 1978); 314.
+
 
 Example (and theory) of metaphor by Vico on Scienza Nuova (page 126-127)
 
