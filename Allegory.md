@@ -158,7 +158,7 @@ or a watermelon instead of a head merely abstracts a particular quality of an
 object. It’s like saying: head = sphere, watermelon = sphere. This is thinking,
 but it has nothing in common with poetry. (160)
 
-## Citations
+## Works Cited
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
 
 <a name="footnote2">2</a>. Quintilian, Harold Edgeworth. Butler, and James Loeb. The institutio oratoria of Quintilian. Cambridge, MA: Harvard University Press., 1953.
