@@ -7,7 +7,7 @@ Condillac describes three kinds of signs: Accidental, natural, and instituted. A
 
 The first signs must have been natural signs. Vico posits that the first sign was likely a line, which was used to divide property. First, note the connection between the origin of civilization and the origin of language. Second, note that a line can be drawn on a two-dimensional surface or represented with a gesture. Because this sign is so easy to represent in multiple media, it’s likely this sign was an easy first one to understand. 
 
-Signs are public, they belong to all speakers of a given language. If this were not the case, then the connection between the sign and signifier is broken from the perspective of the listener, and the word (or gesture or something else) would have to be considered meaningless, since it no longer denotes a concept.
+Signs are public, they belong to all speakers of a given language. If this were not the case, then the connection between the sign and signifier is broken from the perspective of the listener, and the word (or gesture or something else) would have to be considered meaningless, since it no longer denotes a concept. Even if a sign is functional, it does not have meaning itself, because it cannot convey a complete thought by itself. All signs do is indicate which concepts should be combined to form a thought, and the rest is done by the rational agent. 
 
 ## QUOTES
 > Signification is description of something by indicating the signs that accompany it.
