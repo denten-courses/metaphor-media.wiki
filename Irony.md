@@ -35,12 +35,16 @@ Quintilian. _Institutes of Oratory_, Book IX, ch III.
 Nietzsche, Breazeale. _Philosophy and Truth_, Humanities Press, NJ. 90.
 ***
 
-Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
+
 > For _irony_ we could substitute _dialectic_...A dialectic aims to give us a representation by the use of mutually related or interacting perspectives - and this resultant perspective of perspectives will necessarily be a reduction in the sense that a chart drawn to scale is a reduction of the area charted.
 
-
+Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.
+***
 
 >  Irony arises when one tries, by the interaction of terms upon one another, to produce a development which uses all the terms. Hence, from the standpoint of this total form (this "perspective of perspectives"), none of the participating "sub-perspectives" can be treated as either precisely right or precisely wrong. They are all voices, or personalities, or positions, integrally affecting one another.
+
+Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.
+***
 
 Merriam-Webster’s collegiate dictionary (10th ed.). _Irony_. (2018). Springfield, MA: Merriam-Webster Inc.  
 > The use of words to express something other than and especially the opposite of the literal meaning.  
@@ -50,16 +54,22 @@ Merriam-Webster’s collegiate dictionary (10th ed.). _Irony_. (2018). Springfie
 
 ## Examples  
    
-Aristotle,  Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5.  
 > Or ironically, as for instance, " He said this and I answered that what would he have done, if he had proved this, and not simply that?"
-  
-Erasmus. _De Copia_, Book I, 32.
+
+Aristotle,  Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XIX 1-5. 
+*** 
+
 > Or we can use irony (ironia): 'You did not win much praise' can be rephrased as 'That was indeed splendid praise you won' 
 
-Kant, Bernard. _Critique of Judgement_, Macmillan and Co, 1941. xl.
+Erasmus. _De Copia_, Book I, 32.
+***
+
 > "Kant seems," says Goethe, "to have woven a certain element of irony into his method. For, while at one time he seemed to be bent on limiting our faculties of knowledge in the narrowest way, at another time he pointed, as it were with a side gesture, beyond the limits which he himself and drawn."
-  
-## Citations  
+
+Kant, Bernard. _Critique of Judgement_, Macmillan and Co, 1941. xl.  
+***
+
+## Works Cited
 Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
 Cicerom Watson. _Oratory and Orators_, Harper and Brothers, LXVI 162.  
 Erasmus. _De Copia_, Book I, 32.  
