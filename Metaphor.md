@@ -197,7 +197,7 @@ Tech giants like Apple, use signs, icons, and images, for ease of communication 
  
 The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. It brings us full circle in to seeking its definition and origin so that technology can fully harness its power. They understand that metaphor is more than just graphics and icons to perform certain actions.The advancement in technology would benefit exponentially once a complete understanding of metaphor is accomplished and synthetically duplicated. This is proving to be of extreme difficulty. 
 
-The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. 
+The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. In the interim, with metaphor, the image must be recognizable and connect with the user in meaning. 
 
 ## QUOTES
 > If images don’t efficiently convey meaning, the user is lost in an environment of random objects (10)
@@ -223,7 +223,7 @@ Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence,
 
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
->Metaphor allows us the to introduce additional connotations and emphasize certain aspects of the target domain, while downplaying others (23)
+>Metaphor allows us to introduce additional connotations and emphasize certain aspects of the target domain, while downplaying others (23)
 
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
@@ -232,7 +232,7 @@ Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence,
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
 
->one topic may lead to another through their similarity (129) word groups we need be familiar only with the constituent words and with the syntactic rules of their combination (118)
+>One topic may lead to another through their similarity (129) word groups we need be familiar only with the constituent words and with the syntactic rules of their combination (118)
 
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
