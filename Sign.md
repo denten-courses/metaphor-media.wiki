@@ -1,4 +1,7 @@
 ## SYNTHESIS
+The sign is perhaps the most important element in analysis; the sign denotes the concept. In most cases, the sign is a word. The word 'leaf' is the sign for the concept of leaves. A sign, however, does not have to be a word. For example, a wave is a gestural sign that denotes a greeting. 
+
+
 
 ## QUOTES
 > Signification is description of something by indicating the signs that accompany it.
