@@ -197,7 +197,9 @@ Tech giants like Apple, use signs, icons, and images, for ease of communication 
  
 The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. It brings us full circle in to seeking its definition and origin so that technology can fully harness its power. They understand that metaphor is more than just graphics and icons to perform certain actions.The advancement in technology would benefit exponentially once a complete understanding of metaphor is accomplished and synthetically duplicated. This is proving to be of extreme difficulty. 
 
-The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. In the interim, with metaphor, the image must be recognizable and connect with the user in meaning. 
+The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. As it is theorized that metaphor not only lies in words, it lies in thought and action. It is apparent that with the icons on a desk top, these metaphors symbolize an action, and in fact prompt one to commit an action. One can argue that this is a metaphor acting a prompt for literal action.
+
+  
 
 ## QUOTES
 > If images don’t efficiently convey meaning, the user is lost in an environment of random objects (10)
@@ -209,6 +211,10 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
+***
+>Metaphor is for the most people a device of the poetic imagination and the rhetorical flourish---a matter of extraordinary rather than ordinary language. Moreover, metaphor is typically viewed as characteristic of language alone, a matter of words rather than action...We have found that metaphor on the contrary is persuasive in everyday life, not just in language but in thought and action (3).
+  
+Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
 ***
 >Metaphoric way in which we learn---new cognitive structures are developed from existing ones
 
@@ -268,8 +274,11 @@ Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances.
 ***
 
 ## Works Cited 
+Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
+Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 
 Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
+
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64. 
 
 Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
