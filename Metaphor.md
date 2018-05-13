@@ -195,7 +195,41 @@ Roman Jakobson’s essay “Two Aspects of Language and Two Types of Aphasic Dis
 
 Tech giants like Apple, use signs, icons, and images, for ease of communication and teaching users about their product. They create a surreal world in which the items found are recognizable, and its action prompts are easy to perform and remember. With metaphor otherwise complicated products are both explained and comprehended with ease. Displaying a familiar object, and connecting it to ‘basic’ commands, eradicates confusion. The user can connect arguably without thinking, as a picture will provide the instructions needed.
  
-The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. It brings us full circle in to seeking its definition and origin so that technology can fully harness its power. They understand that metaphor is more than just graphics and icons to perform certain actions.The advancement in technology would benefit exponentially once a complete understanding of metaphor is accomplished and synthetically duplicated. This is proving to be of extreme difficulty.  
+The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. It brings us full circle in to seeking its definition and origin so that technology can fully harness its power. They understand that metaphor is more than just graphics and icons to perform certain actions.The advancement in technology would benefit exponentially once a complete understanding of metaphor is accomplished and synthetically duplicated. This is proving to be of extreme difficulty. 
+
+The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. 
+
+## QUOTES
+> If images don’t efficiently convey meaning, the user is lost in an environment of random objects (10)
+
+Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
+Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
+***
+> The desktop establishes the metaphor for the entire interface, and provides a stable, personalized background for the user” (20) 
+
+Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
+Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
+***
+###Examples
+>The desktop establishes the metaphor for the entire interface, and provides a stable, personalized background for the user” (20)
+ 
 
 
 ## Works Cited 
+
+Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
+Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64. 
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+ 
+Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33. 
+
+Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
+
+Lakoff, George. "The Death of Dead Metaphor." Metaphor and Symbolic Activity, 2(2), 1987, 143-47. 
+Department of Linguistics University of California
+
+Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the FIfth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+
+Tambiah, S. J. "The Magical Power of Words." Royal Anthropological Institute of Great Britain and Ireland, New, 3, no. 2 (June 1968): 175-208. Accessed June 04, 2018. Http://www.jstor.org?stable/2798500. 
+
