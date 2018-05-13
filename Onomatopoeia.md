@@ -1,3 +1,7 @@
+## Synthesis
+
+> Creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary, it is questionable. 
+
 ## Quotes
 
 Quintilian, Institutes of Oratory (95 CE) Volume III Book VIII (p. 319)
@@ -11,6 +15,5 @@ Quintilian, Institutes of Oratory (95 CE) Volume III Book VIII (p. 319)
 Erasmus, De Copia (1512) Volume 24 Chapter 20 (pp. 337-338)
 > "Variety is also provided by onomatopoeia or word-making, for example, taratantara for the sound of a trumpet, or sibilus, murmur, mugitus 'whistle, murmur, moo'."
 
-## Synthesis
+## Works Cited
 
-> Creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary, it is questionable. 
