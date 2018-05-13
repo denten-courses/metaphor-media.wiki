@@ -115,7 +115,7 @@ Viktor Shklovsky. The Resurrection of a Word. Edited and translated by Richard S
 
 ## Examples
 
-### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
+
 >	"From allegorical phraseology: as when Rusca, in old times, 
 >	proposed the law to fix the ages of candidates for offices, and 
 >	Marcus Servilius, who opposed the law, said to him: _Tell me, _
@@ -189,6 +189,8 @@ object. It’s like saying: head = sphere, watermelon = sphere. This is thinking
 but it has nothing in common with poetry. (160)
 
 Viktor Shklovsky. The Resurrection of a Word. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 160. 
+
+***
 
 ## Works Cited
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
