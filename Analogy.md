@@ -128,3 +128,16 @@ Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1
 
 Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 183.
 ***
+
+##Works Cited
+Arendt, Hannah. The Life of the Mind. San Diego: Harcourt, 1977.
+Aristotle, S.H Butcher. The Poetics of Aristotle. London: Macmillan and Co., Limited, 1902.
+Bacon, Joseph Devey. The New Argonon. New York: P.F. Collier and Sons, 1902.
+Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor: The Island Press, 1899.
+De Condillac, Etienne., and Hans Aarsleff. Essay on the Origin of Human Knowledge. Cambridge: Cambridge University Press, 2003.
+Erasmus, Craig Thompson. Collected Works of Erasmus. Toronto: University of Toronto Press, 1978.
+Kant, Emmanuel., J.H. Bernard. Kant's Critique of Judgement. London: Macmillan and Co., Limited, 1914.
+Quintillan, John Watson. Institutes of Oratory. London: George Bell and Sons, 1903.
+Richards, I. A.  The Philosophy of Rhetoric. Oxford: Oxford University Press, 1936.
+Vico, Giambattista.,Thomas Bergin, Max Fisch. The New Science of Giambattista Vico. New York: Cornell University Press, 1948.
+
