@@ -5,7 +5,7 @@
 Aristotle. _Poetics_. Edited by S. H. Butcher. (London: Macmillan and Co., 1902); 77,79,85
 
 
-> “In regard to style, one of its chief merits may be defined as perspicuity. This is shown by the fact that the speech, if it does not make the meaning clear, will not perform its proper function neither must It be mean, nor above the dignity of the subject, but appropriate to it; for the poetic style may be is not mean, but it is not appropriate to prose... In this respect men feel the same in regard to style as in regard to foreigners and fellow-citizens. Wherefore we should give our language a ‘foreign air’; for men admire what is remote, and that which excites admiration is pleasant. In poetry many things conduce to this and there it is appropriate ; for the subjects and persons spoken of are more out of the common". 
+> In regard to style, one of its chief merits may be defined as perspicuity. This is shown by the fact that the speech, if it does not make the meaning clear, will not perform its proper function neither must It be mean, nor above the dignity of the subject, but appropriate to it; for the poetic style may be is not mean, but it is not appropriate to prose. 
 
 Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 351
 
@@ -45,11 +45,6 @@ Bacon, Francis. _Novum Organum_. Edited by Joseph Devey. (New York: P. F. Collie
 have no existence ... or they are the names of actual objects, but confused, badly defined, and hastily and irregularly abstracted from things
 
 Bacon, Francis. _Novum Organum_. Edited by Joseph Devey. (New York: P. F. Collier and Son, 1901); 32
-
-
-> At its origin, style was poetic because it began by painting ideas in the most sensible images and in addition was marked by its strongly rhythmic quality. But as languages became more copious, the language of action gradually dissolved, variation of voice became more moderate, and a taste for figures and metaphors imperceptibly declined as the style began to resemble our prose
-
-De Condillac, Etienne Bonnot. _Essay on the Origin of Human Knowledge_. Translated and edited by Hans Aarsleff. (Cambridge: Cambridge University Press, 2001); 150
 
 
 > We should never make use of signs except to express the ideas we actually have in our minds. If it is a question of substances, the names we give them should refer only to the qualities we have observed in them and of which we have made our collections. ... We must especially avoid the careless assumption that others attach to the same words the same ideas that we do.
