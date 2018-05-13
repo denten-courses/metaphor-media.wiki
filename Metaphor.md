@@ -212,7 +212,11 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 ***
 ## Examples
 >The desktop establishes the metaphor for the entire interface, and provides a stable, personalized background for the user” (20)
- 
+>Another desktop element is the trash can, represented by its own icon…rather than mystifying the deletion of files, creating horrible images of computer memory losses, this mechanism provides a very understandable framework for this activity (22) 
+
+Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
+Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
+***
 
 
 ## Works Cited 
