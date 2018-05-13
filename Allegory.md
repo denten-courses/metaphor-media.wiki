@@ -14,7 +14,7 @@ Enigma is often discussed in a Christian context, where the subjectivity is almo
 Other later writers were less concerned with defining allegory and more with the understanding allegory as a part of another agenda. For example, Condillac discusses fable (as a subset of allegory) in relation to evolution of language: as writers moved from clarity to mystery, so to did fable transform into enigma. Similarly, Viktor Shklovsky thought the fable was an expansion of the poetic form, but only so much as to support his thesis on art as living. Yet in almost all later cases, allegory is regarded as a subset of figurative language, closely related to metaphor in composition and in usage, but more powerful than metaphor in effect. Metaphor enhances by providing another meaning to the preexisting (image, phrase, emotion), but allegory lectures - and its duality of surface meaning and hidden meaning _is_ the takeaway.
 
 ## Quotes
-### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
+
 >	Such jests are insipid, or witty only when another answer is expected;
 > 	for our surprise (as I observed before) naturally amuses us; and thus
 >	when we are deceived, as it were, in our expectation, we laugh.
@@ -22,15 +22,21 @@ Other later writers were less concerned with defining allegory and more with the
 >	phraseology, or from a metaphorical use of some one word, or from 
 >	using words ironically. (159) 
 
+Cicero. On Oratory and Orators. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 159.
 
-Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 307-309.
+***
+
 >	"While a temperate and timely use of metaphor is a real
 >	adornment to style, on the other hand, its frequent use serves 
 >	merely to obscure our language and weary our audience, while 
 >	if we introduce them in one continuous series, our language 
 >	will become allegorical and enigmatic" (307, 309)
 
-Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p 92-93. 
+Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 307-309.
+
+***
+
+
 >	"'They that are Christ's have crucified the flesh, with the 
 >	affections and lusts.' Only that, even in these instances, 
 >	some words are used figuratively, as for example, 'the wrath 
@@ -44,7 +50,10 @@ Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine
 >	and prophetical sense, and to interpret as bearing ultimately 
 >	upon the end of love towards God or our neighbour, or both." (93)
 
-Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 336.
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p 92-93. 
+
+***
+
 >	"Allegory has the same effect as metaphor. In fact, allegory is
 >	nothing more than a metaphor carried on beyond the bounds of a single
 >	word." (336)
@@ -54,8 +63,10 @@ Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of T
 >	not even if you are writing for the general public, for one should not
 >	write so that everyone can understand everything, but so that people
 >	should be compelled to investigate and learn some things themselves." (336)
- 
-Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 182.
+
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 336.
+
+***
 
 Although he does not specifically use the word "allegory" here, this quote discusses the evolution of the fable into enigma. Enigma and fables, to other writers, have seemed to be a subset of allegory. 
 >	"This is the origin of the apologue or fable. Its first aim was
@@ -74,7 +85,10 @@ Although he does not specifically use the word "allegory" here, this quote discu
 >	people, with the result that the language which had been 
 >	created to ensure clarity was changed into a mystery" (182)
 
-### Viktor Shklovsky, "Art, As Device" (1917) <sup>[7](#footnote7)</sup>
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 182.
+
+***
+
 >	And so this thing we call art exists in order to restore the sensation of life,
 in order to make us feel things, in order to make a stone stony. The goal of art
 is to create the sensation of seeing, and not merely recognizing, things;
@@ -97,7 +111,10 @@ be finished. As we know, Notes on Literary Theory [Iz zapisok po teorii slovesno
 was published in 1905, 13 years after the death of the author. Potebnya
 himself could only complete the chapter on the fable. (162 - 163)
 
+Viktor Shklovsky. The Resurrection of a Word. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 162-163.
+
 ## Examples
+
 ### Cicero. On Oratory. Book LXV. <sup>[1](#footnote1)</sup>
 >	"From allegorical phraseology: as when Rusca, in old times, 
 >	proposed the law to fix the ages of candidates for offices, and 
@@ -106,7 +123,10 @@ himself could only complete the chapter on the fable. (162 - 163)
 >	_ill of me as you have spoken of others? As you shall sow,_ 
 >	replied he, _so you shall reap_" (159-160)
 
-Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p 92-93. 
+Cicero. On Oratory and Orators. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 159-160. 
+
+***
+ 
 >	"Keeping company with a harlot, for example, is one thing when
 >	it is the result of abandoned manners, another thing when it is
 >	done in the course of his prophecy by the prophet Hosea." (92)
@@ -117,7 +137,10 @@ Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine
 >	that the whole of the language is figurative, and to be referred
 > 	to the end I have spoken of." (93)
 
-Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 283.
+Augustine, Marcus Dods, J. F. Shaw, and S. D. F. Salmond. _On Christian doctrine: the Enchiridion._ (Edinburgh: T. & T. Clark, 1873): p 93.
+
+***
+
 >	"fables...are specially attractive to rude and uneducated 
 >	minds, which are less suspicious than others in their 
 >	reception of fictions and, when pleased, readily agree with 
@@ -127,7 +150,11 @@ Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons,
 >	'The burden is not mine to carry,' he said, 'the ox is 
 >	carrying panniers.'" (283)
 
-Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 336.
+
+Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 283.
+
+***
+
 >	"[F]or example, 'fight hand to hand,' equivalent to 'get down 
 >	to arguing'; 'strike at the throat,' equivalent to 'attack the 
 >	central issue'; and 'shoot a dart,' equivalent to 'try to catch out.'
@@ -141,7 +168,10 @@ Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of T
 >	recommendation'; 'treat a Cretan like a Cretan,' that is, 'a 
 >	treacherous and shifty person must be countered with lies and cunning.'
 
-### Viktor Shklovsky, "Art, As Device" (1917) <sup>[7](#footnote7)</sup>
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 336.
+
+***
+
 > Another example: “This joke is old hat. I heard it ages ago.” This image is a poetic
 trope. (In one case, the word hat was used metonymically, in the other,
 metaphorically. But this is not what I want to point out here.) The poetic
@@ -157,6 +187,8 @@ image is a device of abstraction: a watermelon instead of a round lamp shade
 or a watermelon instead of a head merely abstracts a particular quality of an
 object. It’s like saying: head = sphere, watermelon = sphere. This is thinking,
 but it has nothing in common with poetry. (160)
+
+Viktor Shklovsky. The Resurrection of a Word. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 160. 
 
 ## Works Cited
 <a name="footnote1">1</a>. Cicero. On Oratory. Book LXV.
