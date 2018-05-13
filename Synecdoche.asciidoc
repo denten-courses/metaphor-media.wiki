@@ -1,5 +1,5 @@
 
-# Synthesis: 
+## Synthesis: 
 
 Synecdoche is defined as using a part to represent the whole, or the whole to represent a part. For example, we might use the term "wheels" to refer to a car, or "the sea" to refer to a wave. Within that definition, "part for whole" is the more common usage. 
 
@@ -16,78 +16,55 @@ While provocative, if synecdoche is a useful classification at all, such an exte
 
 
 
-# Definitions: 
+## Definitions: 
 
-> And to this figure is closely allied another [synecdoche] . . . as when we would have the whole of a thing understood from a part . . . or a part from the whole . . . or when we signify the plural from the singular . . . or when the singular is understood from the plural . . .or in whatever way, by this figure, the sense is to be understood, not as it is expressed, but as it is meant." Cicero, Marcus Tullius, and J. S. Watson. Cicero on oratory and orators. New York: Harper & Bros., 1860, Ch. XLII, 241. 
+> And to this figure is closely allied another [synecdoche] . . . as when we would have the whole of a thing understood from a part . . . or a part from the whole . . . or when we signify the plural from the singular . . . or when the singular is understood from the plural . . .or in whatever way, by this figure, the sense is to be understood, not as it is expressed, but as it is meant." 
 
+Cicero, Marcus Tullius, and J. S. Watson. Cicero on oratory and orators. New York: Harper & Bros., 1860, Ch. XLII, 241. 
+***
 
-> These four kinds of metaphor are further subdivided into a number of species, such as … from the whole to its parts and from the parts to the whole . . . . synecdochè has the power to give variety to our language by making us realise many things from one, the whole from a part, the genus from a species, things which follow from things which have preceded; or, on the other hand, the whole procedure may be reversed . . . .  some also apply the term synecdochè when something is assumed which hasn’t actually been expressed, since one word is then discovered from other words . . . . Again, one thing may be suggested by another. . . . " Quintillion, Marcus Fabius, and H.E. Butler. The Institutio Oratoria. Cambridge: Harvard Univ Press, London: William Heinemann Ltd., 1921, Vol. III, Book VIII, 307, 311-312.  
+> These four kinds of metaphor are further subdivided into a number of species, such as … from the whole to its parts and from the parts to the whole . . . . synecdochè has the power to give variety to our language by making us realise many things from one, the whole from a part, the genus from a species, things which follow from things which have preceded; or, on the other hand, the whole procedure may be reversed . . . .  some also apply the term synecdochè when something is assumed which hasn’t actually been expressed, since one word is then discovered from other words . . . . Again, one thing may be suggested by another. . . . " Quintillion, Marcus Fabius, and H.E. Butler. 
 
-> The figure synecdoche either puts the part for the whole, or the whole for the part." Augustine, Aurelius., and Marcus Dods. The Works of Aurelius Augustine, Bishop of Hippo. Edinburgh: T & T Clark, 1873, Book 3, Ch. XXXV, 113. 
-  
-> Synecdoche is also extremely useful. Some people call it intellection, because we understand one thing from another, like understanding many from one ... We can also understand the whole from the part ...  Or we can understand a class from one example ... This type is not so satisfactory if reversed. Or the thing made from the material employed ... In short, whenever one thing is understood from another in any way whatsoever ... We deduce the thing signified from the sign."  Erasmus, Desiderius, and C. R. Thompson. Collected works of Erasmus. Toronto: University of Toronto Press, 1978, Vol. 24, Ch. 23/Variety (11), 341.  
+The Institutio Oratoria. Cambridge: Harvard Univ Press, London: William Heinemann Ltd., 1921, Vol. III, Book VIII, 307, 311-312.  
+***
 
-> For synecdoche we could substitute representation . . . . For this purpose we consider synecdoche in the usual range of dictionary sense, with such meanings as: part for the whole, whole for the part, container for the contained, sign for the thing signified, material for the thing made (which brings us nearer to metonymy), cause for effect, effect for cause, genus for species, species for genus, etc.  All such conversions imply an integral relationship, a relationship of convertibility, between the two terms." Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 421 & 426-427.  
+> The figure synecdoche either puts the part for the whole, or the whole for the part." 
 
-# Examples: 
+Augustine, Aurelius., and Marcus Dods. The Works of Aurelius Augustine, Bishop of Hippo. Edinburgh: T & T Clark, 1873, Book 3, Ch. XXXV, 113. 
+***
 
-## Cicero, On Oratory and Orators, Ch. XLII, 241:
+> Synecdoche is also extremely useful. Some people call it intellection, because we understand one thing from another, like understanding many from one ... We can also understand the whole from the part ...  Or we can understand a class from one example ... This type is not so satisfactory if reversed. Or the thing made from the material employed ... In short, whenever one thing is understood from another in any way whatsoever ... We deduce the thing signified from the sign."  
 
-> Walls or roof for a whole building;
+Erasmus, Desiderius, and C. R. Thompson. Collected works of Erasmus. Toronto: University of Toronto Press, 1978, Vol. 24, Ch. 23/Variety (11), 341. 
+***
 
+> For synecdoche we could substitute representation . . . . For this purpose we consider synecdoche in the usual range of dictionary sense, with such meanings as: part for the whole, whole for the part, container for the contained, sign for the thing signified, material for the thing made (which brings us nearer to metonymy), cause for effect, effect for cause, genus for species, species for genus, etc.  All such conversions imply an integral relationship, a relationship of convertibility, between the two terms." 
 
-> When we call one troop the cavalry of the roman people; 
+Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 421 & 426-427.  
+***
 
+## Examples: 
 
-> But still the Roman, though the affair has been conducted well, is anxious in his heart.
+> Walls or roof for a whole building; When we call one troop the cavalry of the roman people; But still the Roman, though the affair has been conducted well, is anxious in his heart. We that were Rudians once are Romans now. 
 
-
-> We that were Rudians once are Romans now. 
-
-
-## Quintillion, The Institutio Oratoria, Vol. III, Book VIII, 311-312:
-
-> mucro, the point, for the whole sword, 
-
-> tectum, roof, for a whole house,
- 
-> ferrum, the steel, may be used to indicate a sword
-
-> Livy frequently says, "The Roman won the day," when he means that the Romans were victorious
-
-> Cicero in a letter to Brutus says, "We have imposed on the people and are regarded as orators," when he is speaking of himself alone.
-
-> Behold, the steers/Bring back the plough suspended from the yoke," from which we infer the approach of night. 
+Cicero, On Oratory and Orators, Ch. XLII, 241.
+***
 
 
-## Augustine, Book 3, Ch. XXXV, 113:
+> mucro, the point, for the whole sword; tectum, roof, for a whole house; ferrum, the steel, may be used to indicate a sword; Livy frequently says, "The Roman won the day," when he means that the Romans were victorious; Cicero in a letter to Brutus says, "We have imposed on the people and are regarded as orators," when he is speaking of himself alone; Behold, the steers/Bring back the plough suspended from the yoke," from which we infer the approach of night. 
+
+Quintillion, The Institutio Oratoria, Vol. III, Book VIII, 311-312:
+***
 
 > As, for example, in reference to the time when, in the presence of only three of His disciples, our Lord was transfigured on the mount, so that His face shone as the sun, and His raiment was white as snow, one evangelist says that this event occurred " after eight days," while another says that it occurred " after six days."  Now both of these statements about the number of days cannot be true, unless we suppose that the writer who says " after eight days," counted the latter part of the day on which Christ uttered the prediction and the first part of the day on which he showed its fulfilment as two whole days; while the writer who says " after six days," counted only the whole unbroken days between these two. This figure of speech, which puts the part for the whole, explains also the great question about the resurrection of Christ. For unless to the latter part of the day on which He suffered we join the previous night, and count it as a whole day, and to the latter part of the night in which He arose we join the Lord's day which was just dawning, and count it also a whole day, we cannot make out the three days and three nights during which He foretold that He would be in the heart of the earth.
 
+Augustine, Book 3, Ch. XXXV, 113.
+*** 
 
-## Erasmus, Collected Works, De Copia, Vol. 24, Ch. 23/ Variety (11), 341: 
+> The Roman, victorious in battle.; The Carthaginian routed' for 'Carthaginians; We can also understand the whole from the part, for example, blade for sword, roof for house; Or the other way round: 'A mighty sea crashing down from the heights'; or 'Others brought fountain and fire': sea is for (storming) wave,fountain for a portion of spring-water; Or we can understand a class from one example: 'More stormy than the Adriatic' (Horace) for sea in general; 'draughts of Achelous' (Virgil) for any river; Or the thing made from the material employed: steel for sword, fir or pine for ship; Or subsequent actions from previous ones: broke her virgin-knot,that is, deflowered; spurred on his horse, that is, galloped; washed and oiled, that is, clean and shining; They have lived, that is, they are dead; We too once knew our glory; We Trojans are no more; Yonder, smoke is rising from the farm- house roofs.' In this last example we understand that night is falling, though something very different is said. 
 
-> The Roman, victorious in battle.
-
-> The Carthaginian routed' for 'Carthaginians. 
-
-> We can also understand the whole from the part, for example, blade for sword, roof for house. 
-
-> Or the other way round: 'A mighty sea crashing down from the heights'; or 'Others brought fountain and fire': sea is for (storming) wave,fountain for a portion of spring-water. 
-
-> Or we can understand a class from one example: 'More stormy than the Adriatic' (Horace) for sea in general; 'draughts of Achelous' (Virgil) for any river. 
-
-> Or the thing made from the material employed: steel for sword, fir or pine for ship.
- 
-> Or subsequent actions from previous ones: broke her virgin-knot,that is, deflowered; spurred on his horse, that is, galloped; washed and oiled, that is, clean and shining.
-
-> They have lived, that is, they are dead
-
-> We too once knew our glory 
-
-> We Trojans are no more 
-
-> Yonder, smoke is rising from the farm- house roofs.' In this last example we understand that night is falling, though something very different is said. 
+## Erasmus, Collected Works, De Copia, Vol. 24, Ch. 23/ Variety (11), 341:
+***
 
 3 Synecdoche] See Quintilian 8.6.i9ff; Ad Herennuim 4.33.44; Diomedes Ars grammatica u in Keil i 459. 
 5 earlier]Chap13 10 Virgil]Aeneid 1.114; 12.119 12 Horace] Odes 3.9.23 12 Virgil] Georgics 1.9 
