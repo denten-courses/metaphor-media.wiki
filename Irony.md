@@ -50,7 +50,7 @@ Merriam-Webster’s collegiate dictionary (10th ed.). _Irony_. (2018). Springfie
 > The use of words to express something other than and especially the opposite of the literal meaning.  
   
 > Incongruity between the actual result of a sequence of events and the normal or expected result.   
-
+***
 
 ## Examples  
    
