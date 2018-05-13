@@ -3,16 +3,11 @@
 Please see the [[Instructions]] on how to contribute. I am adding the signups from the chalk board, feel free to change the as you see fit.
 
 - [[Allegory]] (Julia)
-- [[Analogy]] (Sam) 
-- [[Anthropomorphism]]
-- [[Example]]  
+- [[Analogy]] (Sam)  
 - [[Fable]] (Giselle)  
-- [[Figure]]  (Laura)
-- [[Hieroglyph]]    
+- [[Figure]]  (Laura)  
 - [[Hyperbole]]  (Lindsey)
-- [[Icon]]  
 - [[Irony]] (Amol)
-- ~~[[Literal Meaning]]~~
 - [[Metalepsis]] (Kaveh)
 - [[Metaphor]] (Leonardo, Robert)
   - [[Metaphor, death of]] 
