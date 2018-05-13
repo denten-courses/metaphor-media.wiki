@@ -19,4 +19,4 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Translation]] (Isabel)  
 - [[Trope]] (Adrian)
 
-Website editorial and design team: denten, Amol, Robert
+Website editorial and design team: denten, Amol, Robert, Sam 
