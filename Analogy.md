@@ -13,64 +13,97 @@ There is some debate in the conception of analogy as the basis for reason that f
 
 
 ## Quotes
-Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
 > Metaphor is the application of an alien name by transference either from genus to species, or from species to genus, or from species to species, or by **analogy**, that is, proportion… **Analogy** or proportion is when the second term is to the first as the fourth to the third. We may then use the fourth for the second, or the second for the fourth. Sometimes too we qualify the metaphor by adding the term to which the proper word is relative. 
 
-Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 54.
+Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
+***
+
+
 > It is **analogy**, and sometimes etymology, that affords the chief support of reason. A certain majesty, and if I may so express myself, religion, graces the antique… **analogy**; which, translating it closely from Greek into Latin, people have called proportion. What it requires is, that a writer or speaker should compare whatever is at all doubtful with something similar concerning which there is no doubt, so as to prove the uncertain by the certain. This is done in two ways: by comparison of similar words, in respect chiefly to their last syllables (for which reason the words that have but one syllable are said not to be accountable for **analogy**)
 
-Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 57.
+Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 54.
+***
+
 > Since **Analogy** was not sent down from heaven, when men were first made, to give them rules for speaking, but was discovered after men had begun to speak, and after it was observed how each word in speaking terminated. It is therefore not founded on reason, but on example; nor is it a law for speaking, but the mere result of observation; so that nothing but custom has been the origin of **analogy**.
 
-Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1902) 227.
+Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 57.
+***
+
 > Substitution by **analogy** is useful, but less sure, and therefore to be adopted with some judgment. It serves to reduce that which is not the object of the senses to their sphere, not by the perceptible operations of the imperceptible body, but by the consideration of some similar perceptible body.
 
-Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 32.
+Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1902) 227.
+***
+
 > All our needs are interdependent, and perceptions can be seen as a series of basic ideas to which we may refer everything that forms part of our knowledge. Above each of these, other series of ideas would rise, thus forming something like chains whose strength will lie entirely in the **analogy** of the signs, in the order of the perceptions, and in the connection that would have been formed by the circumstances which sometimes join the most disparate ideas.
 > ***
 > Here and in the next paragraphs Condillac first broaches the subject of **analogy**. It plays a crucial role in his conception of language. It is a product of comparison and resemblance ,and its hows in all aspects of language — in grammar, word—formation, phonology, etymology, and style — thus interacting with and mirroring the mind’s corresponding effort to create order and coherence in the connection of ideas. It follows that “the poorer a language is in **analogous** expressions, the less’ assistance it gives to memory and imagination”. Since any particular and original language embodies a ruling **analogy**, a language that is a mixture of idioms gives less assistance to the mind. It is this role of **analogy** that lies behind the conception of language as organism. Since there are always a variety of possible relations of resemblance, **analogy** does not act as a deterministic vise on the mind; quite the contrary, it opens scope for creativity. 
 
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 32.
+***
 
-Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 37.
 > As we have seen, memory consists in the power we have to recall signs of our ideas or the circumstances that have accompanied them;but this power will not act except when, owing to the **analogy** of the signs we have chosen and the order we have established among our ideas, the objects we wish to revive pertain to some of our present needs. In short, we cannot recall a thing unless it is at some point connected with some of those things that we control. For a man who has only accidental signs and natural signs has none that is a this command.Thus his needs can cause only the exercise of his imagination, and by that token he will be without memory.
 
-Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 179.
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 37.
+***
+
 > The first aim in the creation of hieroglyphs was to preserve the memory of events and to proclaim laws, ordinances, and whatever related to the governance of society. In the beginning they therefore took care to use only figures with an **analogy** that was as much as possible within the reach of everyone; but this method led them into refinements when philosophers began to apply themselves to matters of speculation. As soon as they thought they had found the most abstruse qualities in things, some of them, whether owing to eccentricity or in order to conceal their knowledge from the people, took pleasure in choosing their written characters from figures whose relation to what they wished to express was unknown.
 
-Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 189.
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 179.
+***
+
 > Here, in ranked order, are the causes that contribute to the development of talented artists: (I) the climate is an essential condition; (2) the government must have taken permanent form, so that a nation’s character is settled; (3) this character must form the character of the language by multiplying the turns of phrase that express the prevailing taste of a nation; this occurs slowly in languages for me don the ruins of several other languages, but once these obstacles have been overcome, the rules of **analogy** become established, the language makes progress, and good talents develop. Thus we see why great writers are not born at the same rate in all ages, and why they arise sooner in some nations and later in others. It remains for us to examine why superior figures in all genres are nearly contemporaries.
 
-Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 193.
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 189.
+***
+
+
 > When a language has original writers in every genre, then the more genius a writer has, the more readily he sees obstacles to surpassing them. To equal them does not satisfy his ambition;likethem,hewants to be the first in his genre. Thus he tries to break a new path. But since all the style **analogous** to the character of the language and to his own have already been used by his predecessors, he has no choice but to keep his distance from the **analogy**. Thus in order to be original, he is obliged to contribute to the ruin of a language whose progress a century sooner he would have hastened along.Though eminent men in some respect share the character of their nation, they always have something that sets them apart from it. They see and feel in their own particular way, and to express their manner of seeing and feeling they are obliged to imagine new expressions within the rules of **analogy** or with as little deviation from those rules as possible.
 
+Etienne De Condillac, Hans Aarsleff, _Essay on the Origin of Human Knowledge_, (Cambridge: Cambridge University Press, 2003) 193.
+***
 
-
-Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 338.
 > It is praiseworthy by the aid of comparative anatomy to go through the great creation of organised natures, in order to see whether there may not be in it something similar to a system and also in accordance with the principle of production. For otherwise we should have to be content with the mere principle of judgement (which gives no insight into their production) and, discouraged, to give up all claim to natural insight in this field... This **analogy** of forms, which with all their differences seem to have been produced according to a common original type, strengthens our suspicions of an actual relationship between them in their production from a common parent, through the gradual approximation of one animal-genus to another-from those in which the principle of purposes seems to be best authenticated, i.e. from man, down to the polype, and again from this down to mosses and lichens, and finally to the lowest stage of nature noticeable by us, viz. to crude matter.
 
-Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 399.
+Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 338.
+***
+
 > **Analogy** (in a qualitative signification) is the identity of the relation between reasons and consequences (causes and effects), so far as it is to be found, notwithstanding the specific difference of the things or those properties in them which contain the reason for like consequences (Le. considered apart from this relation). Thus we conceive of the artificial constructions of beasts by comparing them with those of men; by comparing the ground of those effects brought about by the former, which we do not know, with the ground of similar effects brought about by men (reason)] which we do know; i.e. we regard the ground of the former as an **analogon** of reason.
 
-Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 400.
+Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 399.
+***
+
 > We can indeed think one of two dissimilar things, even in the very point of their dissimilarity, in accordance with the **analogy** of the other; but we cannot, from that wherein they are dissimilar, conclude from the one to the other by **analogy**, transfer from the one to the other this sign of specific distinction. Thus I can, according to the **analogy** of the law of the equality of action and reaction in the mutual attraction and repulsion of bodies, also conceive of the association of the members of a commonwealth according to rules of right; but I cannot transfer to it those specific determinations (material attraction or repulsion), and ascribe them to the citizens in order to constitute a system called a state. Just so we can indeed conceive of the causality of the original Being in respect of the things of the world, as natural purposes, according to the **analogy** of an Understanding, as ground of the forms of certain products which we call works of art (for this only takes place on behalf of the theoretical or practical use that we have to make by our cognitive faculty of this concept in respect of the natural things in the world according to a certain principle).
 
-Hannah Arendt,  _The Life of the Mind_, (San Diego: Harcourt, 1977) 73.
+Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 400.
+***
+
 > An **analogy** is made to the outwardness of sense experience, on the assumption that an internal space houses what is within us in the same way that external space provides for our bodies, so that an "inner sense", namely, the intuition of introspection, is pictured as fitted to ascertain whatever goes on "within" with the same reliability our outer senses have in dealing with the outer world. And for the soul, the **analogy** is not too misleading. Since feelings and emotions are not self-made but "passions" caused by outside events that affect the soul and bring about certain reactions, namely, the soul's pathémata—its passive states and moods—these inner experiences may indeed be open to the inner sense of introspection precisely because they are possible, as Kant once remarked "only on the assumption of outer experience.”
 
-I. A. Richards, _The Philosophy of Rhetoric_, (Oxford: Oxford University Press, 1936) 154.
+Hannah Arendt,  _The Life of the Mind_, (San Diego: Harcourt, 1977) 73.
+***
+
 > For one thing, there is no whole to any **analogy**, we use as much of it as we need; and, if we tactlessly take any **analogy** too far, we break it down. There are no such limits to the relations of tenor and vehicle as this account puts. The result of the doctrine may be seen in those anxious, over-careful attempts to copy perceptions and feelings in words, to "hand over sensations bodily," of which modern prose at its most distinguished too often consists. Words are not a medium in which to copy life. Their true work is to restore life itself to order. 
 
-Gertrude Buck, _The Metaphor: A Study in the Psychology of Rhetoric_, (Ann Arbor: The Island Press, 1899) 15.
+I. A. Richards, _The Philosophy of Rhetoric_, (Oxford: Oxford University Press, 1936) 154.
+***
+
 > On the contrary all the doctrines of recent psychology lead to the conclusion that the actual perception of resemblance is an activity comparatively late in its development. A vague feeling of the identity of two sensations or situations must repeatedly be experienced before it can be analyzed into the intellectual recognition of a resemblance or **analogy**. This first hazy feeling is the original fire-mist, out of which solidifies but slowly the explicit comparison.
+
+Gertrude Buck, _The Metaphor: A Study in the Psychology of Rhetoric_, (Ann Arbor: The Island Press, 1899) 15.
+***
  
 ## Examples
-> Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
-Thus the cup is to Dionysus as the shield to Ares. The cup may, therefore, be called 'the shield of Dionysus,' and the shield 'the cup of Ares.' Or, again, as old age is to life, so is evening to day. Evening may therefore be called, 'the old age of the day,' and old age, 'the evening of life,' or, in the phrase of Empedocles, 'life's setting sun.' For some of the terms of the proportion there is at times no word in existence; still the metaphor may be used.
+>Thus the cup is to Dionysus as the shield to Ares. The cup may, therefore, be called 'the shield of Dionysus,' and the shield 'the cup of Ares.' Or, again, as old age is to life, so is evening to day. Evening may therefore be called, 'the old age of the day,' and old age, 'the evening of life,' or, in the phrase of Empedocles, 'life's setting sun.' For some of the terms of the proportion there is at times no word in existence; still the metaphor may be used.
 
-Quintillan, John Watson, _Institutes of Oratory_, (London: George Bell and Sons, 1903) 370.
+Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
+***
+
+
 > Some have separated **analogy** from similitude; I consider it comprehended in similitude. For when we say, As one is to ten, so are ten to a hundred, there is similitude, as much as there is when we say, As is an enemy, so is a bad citizen.
 
 Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) lxv. **editor's note**
+***
+
 > Similitude of course can be misleading, because it is only **analogy**. Erasmus is fond of suggesting or affirming that as a is to b, c is to d. The relation of a to b may be a fact, but in the relation of c to d there's many a slip. Rhetorically, though, if not always logically, the device can be pleasing and persuasive; sometimes it has powerful emotional effect in a particular context: As flies to wanton boys are we to th' gods: They kill us for their sport. (<- King Lear - Shakespeare)
 
 Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 134.
