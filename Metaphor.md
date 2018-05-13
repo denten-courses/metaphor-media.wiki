@@ -236,6 +236,10 @@ Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances.
 
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
+>Our ordinary conceptual system, in terms of which we both think and act, is fundamentally metaphorical in nature (3)
+
+Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
+***
 
 ## Examples
 >The icons, menus, windows, and other graphic elements on the screen make up a basic language with which the user and computer communicate. 
