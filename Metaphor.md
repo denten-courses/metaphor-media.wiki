@@ -218,7 +218,24 @@ Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, n
 >A conceptual metaphor is a cognitive mechanism whereby one conceptual domain is used to understand another conceptual domain [Lakoff and Johnson 1980/1999] (60)
 
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
+***
+> Metaphorical language is a result of complex knowledge projection from one domain, typically a physical, closely experienced one, to another, typically more abstract and vague one (Lakoff and Johnson, 1980)
 
+Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
+***
+>Metaphor allows us the to introduce additional connotations and emphasize certain aspects of the target domain, while downplaying others (23)
+
+Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
+***
+>Metaphor similarity in meaning connects the symbols of a metalanguage with the symbols of the language referred to. Similarity connects a metaphoric term with the term for which it is substituted.
+ 
+Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
+***
+
+>one topic may lead to another through their similarity (129) word groups we need be familiar only with the constituent words and with the syntactic rules of their combination (118)
+
+Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
+***
 
 ## Examples
 >The icons, menus, windows, and other graphic elements on the screen make up a basic language with which the user and computer communicate. 
@@ -241,7 +258,10 @@ Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, n
 
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
+>How do you do (118)
 
+Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
+***
 
 ## Works Cited 
 
