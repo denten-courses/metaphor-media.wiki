@@ -27,21 +27,25 @@ Cicero, Marcus Tullius, and J. S. Watson. Cicero on oratory and orators. New Yor
 > These four kinds of metaphor are further subdivided into a number of species, such as … from the whole to its parts and from the parts to the whole . . . . synecdochè has the power to give variety to our language by making us realise many things from one, the whole from a part, the genus from a species, things which follow from things which have preceded; or, on the other hand, the whole procedure may be reversed . . . .  some also apply the term synecdochè when something is assumed which hasn’t actually been expressed, since one word is then discovered from other words . . . . Again, one thing may be suggested by another. . . . " Quintillion, Marcus Fabius, and H.E. Butler. 
 
 The Institutio Oratoria. Cambridge: Harvard Univ Press, London: William Heinemann Ltd., 1921, Vol. III, Book VIII, 307, 311-312.
+
 ***
 
 > The figure synecdoche either puts the part for the whole, or the whole for the part." 
 
 Augustine, Aurelius., and Marcus Dods. The Works of Aurelius Augustine, Bishop of Hippo. Edinburgh: T & T Clark, 1873, Book 3, Ch. XXXV, 113.
+
 ***
 
 > Synecdoche is also extremely useful. Some people call it intellection, because we understand one thing from another, like understanding many from one ... We can also understand the whole from the part ...  Or we can understand a class from one example ... This type is not so satisfactory if reversed. Or the thing made from the material employed ... In short, whenever one thing is understood from another in any way whatsoever ... We deduce the thing signified from the sign."  
 
 Erasmus, Desiderius, and C. R. Thompson. Collected works of Erasmus. Toronto: University of Toronto Press, 1978, Vol. 24, Ch. 23/Variety (11), 341. 
+
 ***
 
 > For synecdoche we could substitute representation . . . . For this purpose we consider synecdoche in the usual range of dictionary sense, with such meanings as: part for the whole, whole for the part, container for the contained, sign for the thing signified, material for the thing made (which brings us nearer to metonymy), cause for effect, effect for cause, genus for species, species for genus, etc.  All such conversions imply an integral relationship, a relationship of convertibility, between the two terms." 
 
-Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 421 & 426-427.  
+Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 421 & 426-427. 
+ 
 ***
 
 ## Examples: 
@@ -49,32 +53,30 @@ Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 
 > Walls or roof for a whole building; When we call one troop the cavalry of the roman people; But still the Roman, though the affair has been conducted well, is anxious in his heart. We that were Rudians once are Romans now. 
 
 Cicero, On Oratory and Orators, Ch. XLII, 241.
+
 ***
 
 
 > mucro, the point, for the whole sword; tectum, roof, for a whole house; ferrum, the steel, may be used to indicate a sword; Livy frequently says, "The Roman won the day," when he means that the Romans were victorious; Cicero in a letter to Brutus says, "We have imposed on the people and are regarded as orators," when he is speaking of himself alone; Behold, the steers/Bring back the plough suspended from the yoke," from which we infer the approach of night. 
 
 Quintillion, The Institutio Oratoria, Vol. III, Book VIII, 311-312:
+
 ***
 
 > As, for example, in reference to the time when, in the presence of only three of His disciples, our Lord was transfigured on the mount, so that His face shone as the sun, and His raiment was white as snow, one evangelist says that this event occurred " after eight days," while another says that it occurred " after six days."  Now both of these statements about the number of days cannot be true, unless we suppose that the writer who says " after eight days," counted the latter part of the day on which Christ uttered the prediction and the first part of the day on which he showed its fulfilment as two whole days; while the writer who says " after six days," counted only the whole unbroken days between these two. This figure of speech, which puts the part for the whole, explains also the great question about the resurrection of Christ. For unless to the latter part of the day on which He suffered we join the previous night, and count it as a whole day, and to the latter part of the night in which He arose we join the Lord's day which was just dawning, and count it also a whole day, we cannot make out the three days and three nights during which He foretold that He would be in the heart of the earth.
 
 Augustine, Book 3, Ch. XXXV, 113.
+
 *** 
 
 > The Roman, victorious in battle.; The Carthaginian routed' for 'Carthaginians; We can also understand the whole from the part, for example, blade for sword, roof for house; Or the other way round: 'A mighty sea crashing down from the heights'; or 'Others brought fountain and fire': sea is for (storming) wave,fountain for a portion of spring-water; Or we can understand a class from one example: 'More stormy than the Adriatic' (Horace) for sea in general; 'draughts of Achelous' (Virgil) for any river; Or the thing made from the material employed: steel for sword, fir or pine for ship; Or subsequent actions from previous ones: broke her virgin-knot,that is, deflowered; spurred on his horse, that is, galloped; washed and oiled, that is, clean and shining; They have lived, that is, they are dead; We too once knew our glory; We Trojans are no more; Yonder, smoke is rising from the farm- house roofs.' In this last example we understand that night is falling, though something very different is said. 
 
-## Erasmus, Collected Works, De Copia, Vol. 24, Ch. 23/ Variety (11), 341:
+## Erasmus, Collected Works, De Copia, Vol. 24, Ch. 23/ Variety (11), 341.
+
 ***
 
-3 Synecdoche] See Quintilian 8.6.i9ff; Ad Herennuim 4.33.44; Diomedes Ars grammatica u in Keil i 459. 
-5 earlier]Chap13 10 Virgil]Aeneid 1.114; 12.119 12 Horace] Odes 3.9.23 12 Virgil] Georgics 1.9 
-16  virgin-knot]See Catullus 67.28.  17  spurred on his horse] Livy 2.20.2  17 washed and oiled] Terence Phormio 339 
-20 they have lived] vixerunt, used euphemistically to avoid the word 'dead'; see Plutarch Cicero 22.2, where it is used by Cicero to announce the execution of the Catilinarian conspirators. 
-20 knew our glory] Ovid Tristia 5.8.19 21 are no more] Virgil Aeneid 2.325; for these last three examples see Adagia i ix 50. 21 farm-house roofs] Virgil Eclogues 1.83 
 
-					
-## Vico, Giambattista, Thomas Goddard Bergin and Max Harold Fisch. The New Science of Giambattista Vico. Ithaca: Cornell Univ. Press, 1948, Book II Poetic Wisdom, Ch. II, sec. 407, 117:
+
 
 > The use of "head' for man or person, so frequent in vulgar Latin, was due to the fact that in the forests only the head of a man could be seen from a distance. 
 
@@ -89,7 +91,11 @@ seen by those on shore; as in the returned barbarian times a ship was called a s
 
 > Similarly, the material for the formed whole, as iron for sword, because they did not know how to abstract the form from the material. 
 
-## Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 427-428.
+Vico, Giambattista, Thomas Goddard Bergin and Max Harold Fisch. The New Science of Giambattista Vico. Ithaca: Cornell Univ. Press, 1948, Book II Poetic Wisdom, Ch. II, sec. 407, 117.
+
+***
+
+
 
 > The "noblest synecdoche," the perfect paradigm or prototype for all lesser usages, is found in metaphysical doctrines proclaiming the identity of "microcosm" and "macrocosm." In such doctrines, where the individual is treated as a replica of the universe, and vice versa, we have the ideal synecdoche, since microcosm is related to macrocosm as part to whole, and either the whole can represent the part or the part can represent the whole. (For "represent" here we could substitute "be identified with.") One could thus look through the remotest astronomical distances to the "truth within," or could look within to learn the "truth in all the universe without." Leibniz's monadology is a good instance of the synecdochic on this grand scale. (And "representation" is his  word for this synecdochic relationship.) 
 
@@ -98,3 +104,9 @@ seen by those on shore; as in the returned barbarian times a ship was called a s
 > Sensory representation is, of course, synecdochic in that the senses abstract certain qualities from some bundle of electrochemical activities we call, say, a tree, and these qualities (such as size,shape, color, texture, weight, etc.) can be said "truly to represent" a tree. Similarly, artistic representation is synecdochic, in that certain relations within the medium "stand for" corresponding relations outside it. There is also a sense in which the well-formed work of art is internally synecdochic.  
 
 > Similarly, the realm of psychology (and particularly the psychology of art) requires the use of the synecdochic reversals. Indeed, I would want deliberately to "coach" the concept of the synecdochic by extending it to cover such relations (and their reversals) as: before for after, implicit for explicit, temporal sequence for logical sequence, name for narrative, disease for cure, hero for villain, active for passive. At the opening of The Ancient Mariner, for instance, the Albatross is a gerundive: its nature when introduced is that of something to be murdered, and it implicitly contains the future that is to become explicit. In Moby Dick, Ahab as pursuer is pursued; his action is a passion. 
+
+## Burke, Kenneth. "Four Master Tropes." The Kenyon Review, Vol. 3, No. 14, Autumn 1941,421-438, 427-428.
+
+***
+
+## Works Cited
