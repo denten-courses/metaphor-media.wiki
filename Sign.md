@@ -1,5 +1,5 @@
 ## SYNTHESIS
-The sign is perhaps the most important element in analysis; the sign denotes the concept. In most cases, the sign is a word, either written or spoken. The word 'leaf' is the sign for the concept of leaves. A sign, however, does not have to be a word. For example, a wave is a gestural sign that denotes a greeting. A sign does not have to locate objects, or anything particular at all. Locke points out that signs can denote negative cognitive space, such as ‘ignorance’ or ‘emptiness’. For these reasons, signs can be said to denote concepts. The most fundamental relation between sign and signified is connection. 
+The sign is perhaps the most fundamental element of any language; the sign denotes the concept. In most cases, the sign is a word, either written or spoken. The word 'leaf' is the sign for the concept of leaves. A sign, however, does not have to be a word. For example, a wave is a gestural sign that denotes a greeting. A sign does not have to locate objects, or anything particular at all. Locke points out that signs can denote negative cognitive space, such as ‘ignorance’ or ‘emptiness’. For these reasons, signs can be said to denote concepts. The most fundamental relation between sign and signified is connection. 
 
 Different signs that denote the same concept are evidence of different senses of the same concept, or different ways of locating them with thought. For example, Plato might be denoted by ‘the student of Socrates’ or ‘the author of Republic’.  
 
@@ -63,6 +63,10 @@ Kant, the Critique of Judgement pg. 249
 Kant, the Critique of Judgement pg. 249
 ***
 
+>They postulated two uses of speech: the scientific use in which words symbolised[sic.] a reference which could be verified in relation to external reality; and the evocative or emotive use in which words simply became signs for emotions or attitudes, their referential power being secondary.
+
+
+
 ## EXAMPLES
 > if, for example, someone, meaning 'anger,' were to speak of 'a seething of the mind or bile which brings pallor to the face, a glare to the eyes, and a trembling to the limbs'; or to say 'those who scratch their head with one finger' to mean effeminate and unmanly persons, or 'he wipes his nose on his arm', meaning 'a salt-fish dealer.'
 
@@ -108,3 +112,4 @@ Locke, John. An Essay Concerning Human Understanding. Boston, MA: Cummings & Hil
 Hobbes, Thomas. Leviathan. Cambridge, UK: Cambridge University Press, 1904.
 
 Kant, Immanuel. Critique of Judgement. Translated by J.H. Bernard. London, UK: MacMillan and Co,  1914.
+
