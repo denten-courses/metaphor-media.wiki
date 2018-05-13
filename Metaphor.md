@@ -232,10 +232,14 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 ***
->“…people tend to try to learn about new things by making use of their past learning. New concepts –at least initially. We focus on a specific variety of this, the metaphorical extension from one structured domain into another. In particular we consider the role that metaphorical learning plays in the mastery of computing systems at various levels of ‘competence’. ”(107).
+>…people tend to try to learn about new things by making use of their past learning. New concepts –at least initially. We focus on a specific variety of this, the metaphorical extension from one structured domain into another. In particular we consider the role that metaphorical learning plays in the mastery of computing systems at various levels of ‘competence’. (107).
 
 Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
 Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
+> Metaphors involve an adjective-noun phrase (60) example “sweet Child”
+
+Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
 
 
