@@ -119,6 +119,8 @@ Buck, Gertrude. The Metaphor: A Study in the Psychology of Rhetoric. Ann Arbor: 
 
 Nietzsche. Philosophy and Truth. Humanities Press, NJ. 86. 
 
+***
+
 ## Examples
 
 > Plainly, therefore, the same word may be at once strange and current, but not in relation to the same people. The word sigynon, 'lance,' is to the Cyprians a current term but to us a **strange** one.
