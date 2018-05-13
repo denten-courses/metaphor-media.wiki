@@ -80,6 +80,7 @@ The Philosophy of Rhetoric (1936) by I.A. Richards, Lectures V, VI
 
 
 > "Head parts enumerated: My head (boils); my nose, my occiput, my tongue, my larynx, my speaking organ, my mouth."
+
 Stanley Jeyaraja Tambiah's - "The Magical Power of Words" pg. 192
 ***
 
