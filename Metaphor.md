@@ -20,107 +20,109 @@ Aristotle. _Poetics_. Edited by S. H. Butcher. (London: Macmillan and Co., 1902)
 otherwise there will be a lack of propriety, because it is when placed in juxtaposition that contraries are most evident. 
 
 Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 355
-
+***
 
 > The third mode, that of using words in a metaphorical sense, is widely prevalent, a mode of which necessity was the parent, compelled by the sterility and narrowness of language ; but afterward delight and pleasure made it frequent ... These metaphors, therefore, are a species of borrowing, as you take from something else that which you have not of your own. 
 
 Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 236-237
-
+***
 
 > Let us begin, then, with the commonest and by far the most beautiful of tropes, namely, metaphor … It adds to the copiousness of language by the interchange of words and by borrowing , and finally succeeds in accomplishing the supremely difficult task of providing a name for everything … We do this either because it is necessary or to make our meaning clearer or, as I already have said, to produce a decorative effect. 
 
 Quintilian. _The Institutio of Oratoria of Quintillian_. Edited  and translated by H. E. Butler. (Cambridge: Harvard University Press, 1921); 303
-
+***
 
 > if ever any of them endeavored to make it out that their idols were only signs, yet still they used them in reference to the worship and adoration of the creature. What difference does it make to me, for instance, that the image of Neptune is not itself to be considered a god, but only as representing the wide ocean, and all the other waters besides that spring out of fountains? ... to take signs for the things that are signified by them, is a mark of weakness and bondage ; so to interpret signs wrongly is the result of being misled by error
 
 Augustine, Aurelius. _On Christian Doctrine_. Translated by Professor J. F. Shaw. (Edinburgh: T. & T. Clark, 1873); 87,89
-
+***
 
 > style is to thought as clothes are to the body. Just as dress and outward appearance can enhance or disfigure the beauty and dignity of the body, so words can enhance or disfigure thought. Accordingly a great mistake is made by those who consider that it makes no difference how anything is expressed, provided it can be understood somehow or other. The practice of giving variety to expression is exactly like changing clothes.
 
 Erasmus, Desiderius. "_Copia_: Foundations of the Abundant Style", in _Collected Works of Erasmus_. Edited by Craig R. Thompson. (University of Toronto Press, 1978); 306.
-
+***
 
 > There are also idols formed by the reciprocal intercourse and society of man with man, which we call idols of the market, from the commerce and association of men with each other; for men converse by means of language, but words are formed at the will of the generality
 
 Bacon, Francis. _Novum Organum_. Edited by Joseph Devey. (New York: P. F. Collier and Son, 1901); 21
-
+***
 
 > The idols imposed upon the understanding by words are of two kinds. They are either the names of things which
 have no existence ... or they are the names of actual objects, but confused, badly defined, and hastily and irregularly abstracted from things
 
 Bacon, Francis. _Novum Organum_. Edited by Joseph Devey. (New York: P. F. Collier and Son, 1901); 32
-
+***
 
 > We should never make use of signs except to express the ideas we actually have in our minds. If it is a question of substances, the names we give them should refer only to the qualities we have observed in them and of which we have made our collections. ... We must especially avoid the careless assumption that others attach to the same words the same ideas that we do.
 
 De Condillac, Etienne Bonnot. _Essay on the Origin of Human Knowledge_. Translated and edited by Hans Aarsleff. (Cambridge: Cambridge University Press, 2001); 171
-
+***
 
 > The general use of Speech, is to transfer our Mental Discourse, into Verbal ; or the Trayne of our Thoughts, into a Trayne of Words ; and that for two commodities... the first use of names, is to serve for Marks, or Notes of remembrance. Another is, when many use the same words, to signify (by their connection and order,) one to another, what they conceive, or think of each matter ; and also what they desire, fear, or have any other passion for. And for this use they are called Signes.
 
 Hobbes, Thomas. _Leviathan, or the Matter, Form and Power of a Commonwealth, Ecclesiastical and Civil_. Edited by A. R. Walker. (London: C. J. Clay and Sons, 1904); 14.
-
+***
 
 > Besides articulate sounds therefore, it was farther necessary, that he should be able to use these sounds as signs of internal conceptions ; and to make them stand as marks for the ideas within his own mind, whereby they might be made known to others, and the thoughts of men's minds be conveyed from one to another
 
 Locke, John. _An Essay concerning Human Understanding_. Edited by J.T. Buckingham. (Boston: Cummings & Hilliard and J.T. Buckingham, 1813); 396
-
+***
 
 > Words are the sensible signs of his ideas who uses them. The use men have of these marks, being either to record their own thoughts for the assistance of their own memory, or as it were to bring out their ideas, and lay them before the view of others ; words in their primary or immediate signification stand for nothing hut the ideas in the mind of him that uses them, how imperfectly soever, or carelessly those ideas are collected from the things, which they are supposed to represent.
 
 Locke, John. _An Essay concerning Human Understanding_. Edited by J.T. Buckingham. (Boston: Cummings & Hilliard and J.T. Buckingham, 1813); 399
-
+***
 
 > And thus it was with this young Gentleman, who though he knew these Colours asunder in a good light, yet when he saw them after he was couch’d, the faint Ideas he had of them before, were not sufficient for him to know them by afterwards and therefore he did not think them the same, which he had before known by those Names
 
 Cheselden, William. _An Account of Some Observations Made by a Young Gentleman, Who Was Born Blind, or Lost His Sight so Early, That He Had no Remembrance of Ever Having Seen, and Was Couch'd between 13 and 14 Years of Age"_. (London: Royal Society of London, 1753); 447-448
-
+***
 
 > to me it has always been very clear that the state of our organs and our senses has a great influence on our metaphysics and our morality, and that those ideas which seem purely intellectual are closely dependent on the conformation of our bodies.
 
 Diderot, Dennis. _Letters on the Blind for Use of Those who see_. Edited and translated by Margared Jourdain. (Chicago and London: The Open Court Publishing Company, 1916); 80
-
+***
 
 > sight reveals merely shapes, but touch alone reveals bodies: that everything that has form is known only through the sense of touch and that sight reveals only visible surfaces ... Sight gives us dreams, touch gives us truth
 
 Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger. (Chicago & London: The University of Chicago Press, 2002); 35,38
-
+***
 
 > Thus genius properly consists in the happy relation [between Imagination and Understanding] … we thus find for these Ideas the expression, by means of which the subjective state of mind brought about by them, as an accompaniment of the concept, can be communicated to others. The latter talent is properly speaking what is called spirit ; for to express the ineffable element in the state of mind implied by a certain representation and to make it universally communicable … requires a faculty of seizing the quickly passing play of Imagination and of unifying it in a concept , that can be communicated without any constraint [of rules].
 
 Kant, Emmanuel. _Critique of Judgement_. Edited and translated by J. H. Bernard. (London: Macmillan and Co., 1914); 202
-
+***
 
 > [Man] will always exchange truths for illusions.  What is a word? It is the copy in sound of a nerve stimulus. But the further inference from the nerve stimulus to a cause outside of us is already the result of a false and unjustifiable application of the principle of sufficient reason ... To begin with, a nerve stimulus is transferred into an image: first metaphor. The image, in turn, is imitated in a sound: second metaphor. And each time there is a complete overlapping of one sphere, right into the middle of an entirely new and different one. 
 
 Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and translated by Daniel Breazeale. (New Jersey: Humanities Press, 1993); 81-82     
-
+***
 
 > The metaphor process is, then, a mode of getting at abstract ideas, and only when it is complete can one use "plain statements." 
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 42
-
+***
 
 >The most ancient poetic creation of man was the creation of words. Now words are dead, and language is like a graveyard, but an image was once alive in the newly-born word. Every word is basically – a trope … And often enough, when you get through to the image which is now lost and effaced, but once embedded at the basis of the word, then you are struck by its beauty- by a beauty which existed once and is now gone.
  
 Shklovsky, Viktor. _The Resurrection of a Word_. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 41 
-
+***
 
 > And now, today, when the artist wishes to deal with living form and with the living, not the dead, word, and wishes to give the word features, he has broken it down and mangled it up. The 'arbitrary' and 'derived' words of the Futurists have been born. They either create the new word from an old root … or split it up by rhyme, like Mayakovsky, or give it incorrect stress by use of the rhythm of verse. 
 
 Shklovsky, Viktor. _The Resurrection of a Word_. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 46
+***
 
 > in many of the most important uses of metaphor, the co-presence of the vehicle and tenor results in a meaning
 (to be clearly distinguished from the tenor) which is not attainable without their interaction. That the vehicle is not normally a mere embellishment of a tenor which is otherwise unchanged by it but that vehicle and tenor in co-operation give a meaning of more varied powers than can be ascribed to either. 
 
 Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 100
+***
 
 > Our skill with metaphor, with thought, is one thing - prodigious and inexplicable; our reflective awareness of that skill is quite another thing-very incomplete, distorted, fallacious, over-simplifying. Its business is not to replace practice, or to tell us how to do what we cannot do already; but to protect our natural skill from the interferences of unnecessarily crude views about it; and, above, all, to assist the imparting of that skill- that command of metaphor - from mind to mind. 
 
 Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 116
-
+***
 
 ## Examples
 
@@ -128,60 +130,63 @@ Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxfo
 could not be initiated, otherwise he would not have called him mendicant priest but torch-bearer; both titles indeed have to do with a divinity, but the one is honorable, the other dishonorable.
 
 Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 357
-
+***
 
 > pirates now call themselves 'purveyors' ; and so it is allowable to say that the man who has committed a crime has 'made a mistake', that the man who has 'made a mistake' is " guilty of crime," and that one who has committed a theft has either  'taken' or 'ravaged'
 
 Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 357
-
+***
 
 > in old times, on the death of Marcus Cato, any one had said that the senate was left ' an orphan,' the ex pression had been rather bold ; but, ' so to speak, an orphan,'
 
 Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 240
-
+***
 
 > One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death. 
 
 Erasmus, Desiderius. "_Copia_: Foundations of the Abundant Style", in _Collected Works of Erasmus_. Edited by Craig R. Thompson. (University of Toronto Press, 1978); 314.
-
+***
 
 > Another similar example is: 'He destroyed the plains of peace, and raised the mountains of war.' The metaphor
 would have been less violent if the writer had used the image of a calm sea and a stormy one.
 
 Erasmus, Desiderius. "_Copia_: Foundations of the Abundant Style", in _Collected Works of Erasmus_. Edited by Craig R. Thompson. (University of Toronto Press, 1978); 314.
-
+***
 
 > It will be found that the word 'moist' is nothing but a confused sign of different actions admitted of no settled and defined uniformity. For it means that which easily diffuses itself over another body; that which is indeterminable and cannot be brought to a consistency; that which yields easily in every direction; that which is easily divided
 and dispersed; that which is easily united and collected; that which easily flows and is put in motion; that which easily adheres to, and wets another body; that which is easily reduced to a liquid state though previously solid.
 
 Bacon, Francis. _Novum Organum_. Edited by Joseph Devey. (New York: P. F. Collier and Son, 1901); 33
-
+***
 
 > To form the idea of a criminal action, for instance, it is not enough to observe what is exterior and visible in it, for we must also grasp things which do not appear before our eyes. We must examine the intention of the perpetrator, discover the relation of the crime to the law, and sometimes even know many circumstances that preceded it.
 
 De Condillac, Etienne Bonnot. _Essay on the Origin of Human Knowledge_. Translated and edited by Hans Aarsleff. (Cambridge: Cambridge University Press, 2001); 170
-
+***
 
 > the Name Body is of larger signification than the word Man, and comprehendeth it ; and the names Man and Rational, are of equal extent, comprehending mutually one another. But here we must take notice, that by a Name is not always understood, as in Grammar, one only Word; but sometimes by circumlocution many words together.
 
 Hobbes, Thomas. _Leviathan, or the Matter, Form and Power of a Commonwealth, Ecclesiastical and Civil_. Edited by A. R. Walker. (London: C. J. Clay and Sons, 1904); 15.
-
+***
 
 > Awakening from sleep in the nocturnal twilight, before we fully come to consciousness, a forest and a tree, like proximity and distance, occupy a single ground: we see them as giants close by or as distant dwarves, as phantoms that move toward us, until finally we awake and come to ourselves. Only then do we understand that we have actually learned how to see through force of habit and by using our other senses, above all, by using our sense of touch.
 
 Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger. (Chicago & London: The University of Chicago Press, 2002); 36
-
+***
 
 > We speak of a “snake”: this designation touches only upon its ability to twist itself and could therefore also fit a worm.
 
 Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and translated by Daniel Breazeale. (New Jersey: Humanities Press, 1993); 82  
-
+***
 
 > when the child says "moon" as he points to the lamp-globe, we know that "moon" represents to him a single physical sensation which he refers vaguely to any large, white, softly glowing object which is present to his consciousness.
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 36
-
+***
 
 > Let us suppose, for instance, that the series which we have traced as far as the expression "teeth white as pearl" be carried still further. The vague feeling that two sensations were identical has branched into a sense of two objects or images connected by resemblance, and this resemblance has been identified as a quality or characteristic common to both objects, —the quality of whiteness. This quality, now brought into clear consciousness, has freed the one object from the other. 
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 41
+***
+
+## Works Cited 
