@@ -45,12 +45,12 @@ Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITING
 
 ## Examples:
 
-“And with what moderation and self-restraint those men used their wives appears chiefly in this, that when this same king, carried away by the heat of passion and by temporal prosperity, had taken unlawful possession of one woman, whose husband also he ordered to be put to death, he was accused of his crime by a prophet, who, when he had come to show him his sin, set before him the parable of the poor man who had but one ewe-lamb, and whose neighbour, though he had many, yet when a guest came to him spared to take of his own flock, but set his poor neighbour's one lamb before his guest to eat."
+> “And with what moderation and self-restraint those men used their wives appears chiefly in this, that when this same king, carried away by the heat of passion and by temporal prosperity, had taken unlawful possession of one woman, whose husband also he ordered to be put to death, he was accused of his crime by a prophet, who, when he had come to show him his sin, set before him the parable of the poor man who had but one ewe-lamb, and whose neighbour, though he had many, yet when a guest came to him spared to take of his own flock, but set his poor neighbour's one lamb before his guest to eat."
 
 Augustine, On Christian Doctrine, vol. Book III (~400CE), 99. 
 ***
 
-## Citations:
+## Works Cited:
 
 <a name="footnote1">1</a>. "Parable." Google Search. Accessed May 08, 2018. https://www.google.com/search?q=parable&oq=parable &aqs=chrome..69i57j69i60l3j0j69i59.1206j0j7&sourceid=chrome&ie=UTF-8.
 Google Definition of Parable
