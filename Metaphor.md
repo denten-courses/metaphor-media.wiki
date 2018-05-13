@@ -222,8 +222,6 @@ Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and t
 
 Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
 ***
->A conceptual metaphor is a cognitive mechanism whereby one conceptual domain is used to understand another conceptual domain [Lakoff and Johnson 1980/1999] (60)
-
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
 > Metaphorical language is a result of complex knowledge projection from one domain, typically a physical, closely experienced one, to another, typically more abstract and vague one (Lakoff and Johnson, 1980)
@@ -234,7 +232,16 @@ Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence,
 
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
->Metaphor similarity in meaning connects the symbols of a metalanguage with the symbols of the language referred to. Similarity connects a metaphoric term with the term for which it is substituted.
+>A conceptual metaphor is a cognitive mechanism whereby one conceptual domain is used to understand another conceptual domain [Lakoff and Johnson 1980/1999] (60)
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
+Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
+>If people employ metaphors in learning about computing systems, the designers of those systems should anticipate and support likely metaphorical constructions to increase the ease of learning and using the system (108).
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
+Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
  
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
@@ -267,13 +274,21 @@ Language, by lending itself to metaphorical usage, enables us to think, that is,
 
 Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
 ***
-
-
 > Metaphors involve an adjective-noun phrase (60) example “sweet Child”
 
 Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
 >…people tend to try to learn about new things by making use of their past learning. New concepts –at least initially. We focus on a specific variety of this, the metaphorical extension from one structured domain into another. In particular we consider the role that metaphorical learning plays in the mastery of computing systems at various levels of ‘competence’. (107).
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
+Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
+>Finally, metaphors were provided to give the which gave the users a better “image” of what was happening and they recovered from errors much more easily (111).
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
+Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
+The relationship between the metaphor and the source must be natural (112)
 
 Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
 Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
