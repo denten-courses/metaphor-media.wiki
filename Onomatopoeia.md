@@ -4,8 +4,9 @@
 
 ## Quotes
 
-Quintilian, Institutes of Oratory (95 CE) Volume III Book VIII (p. 319)
 > "On the other hand, onomatopoea, that is to say, the creation of a word, although regarded with the highest approbation by the Greeks, is scarcely permissible to a Roman. It is true that many words were created this way by the original founders of the languages, who adapted them to suit the sensation which they expressed."
+
+Quintilian, Institutes of Oratory (95 CE) Volume III Book VIII (p. 319)
 
 ## Examples
 
