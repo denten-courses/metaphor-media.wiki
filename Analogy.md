@@ -129,7 +129,7 @@ Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1
 Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 183.
 ***
 
-##Works Cited
+## Works Cited
 
 Arendt, Hannah. The Life of the Mind. San Diego: Harcourt, 1977.
 
