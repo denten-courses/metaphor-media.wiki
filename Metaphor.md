@@ -14,7 +14,7 @@ Another change that was done to the approach scholars had towards the study of t
 > Words are two kinds, simple and double… Metaphor is the application of an alien name by transference either from genus to species or from species to genus, or from species to species or by analogy, that is, proportion…So, again, if we take a strange (or rare) words, a metaphor, or any similar mode of expression, and replace it by the current or proper term, the truth of our observation be manifest
 
 Aristotle. _Poetics_. Edited by S. H. Butcher. (London: Macmillan and Co., 1902); 77,79,85
-
+***
 
 > It is metaphor above all that gives perspicuity, pleasure, and a foreign air, and it cannot be learnt from anyone else ; but we must make use of metaphors and epithets that are appropriate. This will be secured by observing due proportion ;
 otherwise there will be a lack of propriety, because it is when placed in juxtaposition that contraries are most evident. 
