@@ -101,6 +101,26 @@ Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and transla
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 42
 
+
+>The most ancient poetic creation of man was the creation of words. Now words are dead, and language is like a graveyard, but an image was once alive in the newly-born word. Every word is basically – a trope … And often enough, when you get through to the image which is now lost and effaced, but once embedded at the basis of the word, then you are struck by its beauty- by a beauty which existed once and is now gone.
+ 
+Shklovsky, Viktor. _The Resurrection of a Word_. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 41 
+
+
+> And now, today, when the artist wishes to deal with living form and with the living, not the dead, word, and wishes to give the word features, he has broken it down and mangled it up. The 'arbitrary' and 'derived' words of the Futurists have been born. They either create the new word from an old root … or split it up by rhyme, like Mayakovsky, or give it incorrect stress by use of the rhythm of verse. 
+
+Shklovsky, Viktor. _The Resurrection of a Word_. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 46
+
+in many of the most important uses of metaphor, the co-presence of the vehicle and tenor results in a meaning
+(to be clearly distinguished from the tenor) which is not attainable without their interaction. That the vehicle is not normally a mere embellishment of a tenor which is otherwise unchanged by it but that vehicle and tenor in co-operation give a meaning of more varied powers than can be ascribed to either. 
+
+Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 100
+
+Our skill with metaphor, with thought, is one thing - prodigious and inexplicable; our reflective awareness of that skill is quite another thing-very incomplete, distorted, fallacious, over-simplifying. Its business is not to replace practice, or to tell us how to do what we cannot do already; but to protect our natural skill from the interferences of unnecessarily crude views about it; and, above, all, to assist the imparting of that skill- that command of metaphor - from mind to mind. 
+
+Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 116
+
+
 ## Examples
 
 > Iphicrates called Callias a mendicant priest instead of a torch-bearer, Callias replied that Iphicrates himself
