@@ -72,6 +72,21 @@ Locke, John. _An Essay concerning Human Understanding_. Edited by J.T. Buckingha
 Locke, John. _An Essay concerning Human Understanding_. Edited by J.T. Buckingham. (Boston: Cummings & Hilliard and J.T. Buckingham, 1813); 399
 
 
+> And thus it was with this young Gentleman, who though he knew these Colours asunder in a good light, yet when he saw them after he was couch’d, the faint Ideas he had of them before, were not sufficient for him to know them by afterwards and therefore he did not think them the same, which he had before known by those Names
+
+Cheselden, William. _An Account of Some Observations Made by a Young Gentleman, Who Was Born Blind, or Lost His Sight so Early, That He Had no Remembrance of Ever Having Seen, and Was Couch'd between 13 and 14 Years of Age"_. (London: Royal Society of London, 1753); 447-448
+
+
+> to me it has always been very clear that the state of our organs and our senses has a great influence on our metaphysics and our morality, and that those ideas which seem purely intellectual are closely dependent on the conformation of our bodies.
+
+Diderot, Dennis. _Letters on the Blind for Use of Those who see_. Edited and translated by Margared Jourdain. (Chicago and London: The Open Court Publishing Company, 1916); 80
+
+
+> sight reveals merely shapes, but touch alone reveals bodies: that everything that has form is known only through the sense of touch and that sight reveals only visible surfaces ... Sight gives us dreams, touch gives us truth
+
+Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger. (Chicago & London: The University of Chicago Press, 2002); 35,38
+
+   
 ## Examples
 
 > Iphicrates called Callias a mendicant priest instead of a torch-bearer, Callias replied that Iphicrates himself
@@ -119,6 +134,9 @@ De Condillac, Etienne Bonnot. _Essay on the Origin of Human Knowledge_. Translat
 
 > the Name Body is of larger signification than the word Man, and comprehendeth it ; and the names Man and Rational, are of equal extent, comprehending mutually one another. But here we must take notice, that by a Name is not always understood, as in Grammar, one only Word; but sometimes by circumlocution many words together.
 
-
 Hobbes, Thomas. _Leviathan, or the Matter, Form and Power of a Commonwealth, Ecclesiastical and Civil_. Edited by A. R. Walker. (London: C. J. Clay and Sons, 1904); 15.
- 
+
+
+Awakening from sleep in the nocturnal twilight, before we fully come to consciousness, a forest and a tree, like proximity and distance, occupy a single ground: we see them as giants close by or as distant dwarves, as phantoms that move toward us, until finally we awake and come to ourselves. Only then do we understand that we have actually learned how to see through force of habit and by using our other senses, above all, by using our sense of touch.
+
+Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger. (Chicago & London: The University of Chicago Press, 2002); 36
