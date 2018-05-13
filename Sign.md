@@ -1,7 +1,13 @@
 ## SYNTHESIS
-The sign is perhaps the most important element in analysis; the sign denotes the concept. In most cases, the sign is a word. The word 'leaf' is the sign for the concept of leaves. A sign, however, does not have to be a word. For example, a wave is a gestural sign that denotes a greeting. 
+The sign is perhaps the most important element in analysis; the sign denotes the concept. In most cases, the sign is a word, either written or spoken. The word 'leaf' is the sign for the concept of leaves. A sign, however, does not have to be a word. For example, a wave is a gestural sign that denotes a greeting. A sign does not have to locate objects, or anything particular at all. Locke points out that signs can denote negative cognitive space, such as ‘ignorance’ or ‘emptiness’. For these reasons, signs can be said to denote concepts. The most fundamental relation between sign and signified is connection. 
 
+Different signs that denote the same concept are evidence of different senses of the same concept, or different ways of locating them with thought. For example, Plato might be denoted by ‘the student of Socrates’ or ‘the author of Republic’.  
 
+Condillac describes three kinds of signs: Accidental, natural, and instituted. Accidental signs are derived via some kind of connection to other signs, and rely on transference. Natural signs are signs such as screaming in fear or laughing; these actions become signs because they are usually observed in conjunction with strong emotion. This constant connection establishes the sign. Instituted signs are signs that we have chosen to have a specific meaning, and whose connection to its concept is arbitrary. An example on an instituted connection might be a salute, which denotes respect. 
+
+The first signs must have been natural signs. Vico posits that the first sign was likely a line, which was used to divide property. First, note the connection between the origin of civilization and the origin of language. Second, note that a line can be drawn on a two-dimensional surface or represented with a gesture. Because this sign is so easy to represent in multiple media, it’s likely this sign was an easy first one to understand. 
+
+Signs are public, they belong to all speakers of a given language. If this were not the case, then the connection between the sign and signifier is broken from the perspective of the listener, and the word (or gesture or something else) would have to be considered meaningless, since it no longer denotes a concept.
 
 ## QUOTES
 > Signification is description of something by indicating the signs that accompany it.
