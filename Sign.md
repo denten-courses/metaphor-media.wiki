@@ -63,9 +63,9 @@ Kant, the Critique of Judgement pg. 249
 Kant, the Critique of Judgement pg. 249
 ***
 
->They postulated two uses of speech: the scientific use in which words symbolised[sic.] a reference which could be verified in relation to external reality; and the evocative or emotive use in which words simply became signs for emotions or attitudes, their referential power being secondary.
+>They postulated two uses of speech: the scientific use in which words symbolised a reference which could be verified in relation to external reality; and the evocative or emotive use in which words simply became signs for emotions or attitudes, their referential power being secondary.
 
-
+Tambiah, The Magical Power of Words pg. 175-208. 
 
 ## EXAMPLES
 > if, for example, someone, meaning 'anger,' were to speak of 'a seething of the mind or bile which brings pallor to the face, a glare to the eyes, and a trembling to the limbs'; or to say 'those who scratch their head with one finger' to mean effeminate and unmanly persons, or 'he wipes his nose on his arm', meaning 'a salt-fish dealer.'
@@ -113,3 +113,4 @@ Hobbes, Thomas. Leviathan. Cambridge, UK: Cambridge University Press, 1904.
 
 Kant, Immanuel. Critique of Judgement. Translated by J.H. Bernard. London, UK: MacMillan and Co,  1914.
 
+Tambiah, S. (1968). The Magical Power of Words. Man, 3(2), new series, 175-208. 
