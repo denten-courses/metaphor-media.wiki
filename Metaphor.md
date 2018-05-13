@@ -86,7 +86,21 @@ Diderot, Dennis. _Letters on the Blind for Use of Those who see_. Edited and tra
 
 Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger. (Chicago & London: The University of Chicago Press, 2002); 35,38
 
-   
+
+> Thus genius properly consists in the happy relation [between Imagination and Understanding] … we thus find for these Ideas the expression, by means of which the subjective state of mind brought about by them, as an accompaniment of the concept, can be communicated to others. The latter talent is properly speaking what is called spirit ; for to express the ineffable element in the state of mind implied by a certain representation and to make it universally communicable … requires a faculty of seizing the quickly passing play of Imagination and of unifying it in a concept , that can be communicated without any constraint [of rules].
+
+Kant, Emmanuel. _Critique of Judgement_. Edited and translated by J. H. Bernard. (London: Macmillan and Co., 1914); 202
+
+
+> [Man] will always exchange truths for illusions.  What is a word? It is the copy in sound of a nerve stimulus. But the further inference from the nerve stimulus to a cause outside of us is already the result of a false and unjustifiable application of the principle of sufficient reason ... To begin with, a nerve stimulus is transferred into an image: first metaphor. The image, in turn, is imitated in a sound: second metaphor. And each time there is a complete overlapping of one sphere, right into the middle of an entirely new and different one. 
+
+Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and translated by Daniel Breazeale. (New Jersey: Humanities Press, 1993); 81-82     
+
+
+The metaphor process is, then, a mode of getting at abstract ideas, and only when it is complete can one use "plain statements." 
+
+Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 42
+
 ## Examples
 
 > Iphicrates called Callias a mendicant priest instead of a torch-bearer, Callias replied that Iphicrates himself
@@ -137,6 +151,21 @@ De Condillac, Etienne Bonnot. _Essay on the Origin of Human Knowledge_. Translat
 Hobbes, Thomas. _Leviathan, or the Matter, Form and Power of a Commonwealth, Ecclesiastical and Civil_. Edited by A. R. Walker. (London: C. J. Clay and Sons, 1904); 15.
 
 
-Awakening from sleep in the nocturnal twilight, before we fully come to consciousness, a forest and a tree, like proximity and distance, occupy a single ground: we see them as giants close by or as distant dwarves, as phantoms that move toward us, until finally we awake and come to ourselves. Only then do we understand that we have actually learned how to see through force of habit and by using our other senses, above all, by using our sense of touch.
+> Awakening from sleep in the nocturnal twilight, before we fully come to consciousness, a forest and a tree, like proximity and distance, occupy a single ground: we see them as giants close by or as distant dwarves, as phantoms that move toward us, until finally we awake and come to ourselves. Only then do we understand that we have actually learned how to see through force of habit and by using our other senses, above all, by using our sense of touch.
 
 Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger. (Chicago & London: The University of Chicago Press, 2002); 36
+
+
+> We speak of a “snake”: this designation touches only upon its ability to twist itself and could therefore also fit a worm.
+
+Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and translated by Daniel Breazeale. (New Jersey: Humanities Press, 1993); 82  
+
+
+when the child says "moon" as he points to the lamp-globe, we know that "moon" represents to him a single physical sensation which he refers vaguely to any large, white, softly glowing object which is present to his consciousness.
+
+Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 36
+
+
+Let us suppose, for instance, that the series which we have traced as far as the expression "teeth white as pearl" be carried still further. The vague feeling that two sensations were identical has branched into a sense of two objects or images connected by resemblance, and this resemblance has been identified as a quality or characteristic common to both objects, —the quality of whiteness. This quality, now brought into clear consciousness, has freed the one object from the other. 
+
+Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 41
