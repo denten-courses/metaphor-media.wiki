@@ -210,7 +210,7 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 ***
-###Examples
+##Examples
 >The desktop establishes the metaphor for the entire interface, and provides a stable, personalized background for the user” (20)
  
 
