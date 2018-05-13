@@ -1,18 +1,15 @@
 ## Synthesis
 An analogy is a comparison between two things, often dissimilar, to explain or clarify a concept by comparing the subject to something similar in essence. Analogies relate a known idea as a blueprint to create a mental link with a presumably unknown concept. Thus, analogies have heuristic value as a means of allowing people to learn or grasp a specific idea.
 
-Metaphors and similes may be used as a vehicle for an analogy. The analogy can encompass these literary strategies to forward a sort of logical argument about the original subject. Within the realm of inductive reasoning, analogies can serve the purpose of relating two things in some aspects and then inferring their relation in other elements as well.
-
 The root of the word dates back to the Greek phrase analoghía, or proportion. Aristotle provides a systematic understanding of analogy as similarity based on equivalent ratios — a:b=c:d. In this regard, the analogy can be understood as the identity of relation between two ordered pairs; this is a case known as proper proportionality.
 
 Metaphoric analogies usually fall under the guise of improper proportionality as they do not meet Aristotle’s mathematical definition. For example, the phrase John has the cunning of a fox equates the qualities observed of the fox to the human capabilities of John. There is no actual basis of proportionality between John and a fox unless created through analogy.
 
 The formulaic definition of analogy becomes supported by Kant. He argues that analogy serves a specific purpose in the realm of science because the device allows us to compare known constructs with artificial or misunderstood constructs. Kant’s position is especially pertinent in a world that will become more and more dependent on computer intelligence. The analogy would allow us to conceptualize an unexplored frontier through human standards. Moreover, analogy also serves as a bridge between human experience and the afterlife. Only through the basis of human experience can we attempt to predict an unintelligible realm. Arendt extends this diatribe in her discussion of the soul along with inner and outer experience.
 
-There is some debate regarding Aristotle's logical conception of analogy. Quintilian emphasizes analogy as the development of language itself and De Condillac elaborates on this conception by stating that analogy concerns the connection of ideas, establishing the way ideas are perceived. Under this linguistic definition, analogies are a tool of language creation because each newly coined word relates to a previously understood word or concept. Thus, De Condillac argues that languages with more possible analogies should be considered more advanced than languages with less.
+There is some debate regarding Aristotle's logical conception of analogy. Quintilian emphasizes analogy as the development of language itself and De Condillac elaborates on this notion by stating that analogy concerns the connection of ideas, establishing the way ideas are perceived. Under this linguistic definition, analogies are a tool of language creation because each newly coined word relates to a previously understood word or concept. Thus, De Condillac argues that languages with more possible analogies should be considered more advanced than languages with less.
 
-
-
+Metaphors and similes may be used as a vehicle for an analogy. The analogy can encompass these literary strategies to forward a sort of logical argument about the original subject. Within the realm of inductive reasoning, analogies can serve the purpose of relating two things in some aspects and then inferring their relation in other elements as well. 
 
 ## Quotes
 > Metaphor is the application of an alien name by transference either from genus to species, or from species to genus, or from species to species, or by **analogy**, that is, proportion… **Analogy** or proportion is when the second term is to the first as the fourth to the third. We may then use the fourth for the second, or the second for the fourth. Sometimes too we qualify the metaphor by adding the term to which the proper word is relative. 
