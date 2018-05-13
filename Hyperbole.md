@@ -47,28 +47,43 @@ Dennis Diderot - "Letter on the Blind" - pg. 76
 Aristotle, Poetics - Book XXV Verse 10
 ***
 
-> “For departure from the ordinary makes it appear more dignified.” Book III, Ch. 2
-> “Men admire what is remote, and that which excited admiration is pleasant.” Book III, Ch. 2
-> “He rushed on like a lion” —> “a lion, he rushed on” Book III, Ch. 4
-Aristotle - Rhetoric
+> “For departure from the ordinary makes it appear more dignified.” 
 
-Dennis Diderot - "Letter on the Blind"
-* “He is so sensitive to the least atmospheric change, that he can distinguish between a street and a closed alley.” pg. 77
+Aristotle - Rhetoric - Book III, Ch. 2
+***
 
-Viktor Shklovsky - "Art, As Device" 
-* "Automatization eats things, clothes, furniture, your wife, and the fear of war." pg. 162
+> “Men admire what is remote, and that which excited admiration is pleasant.” 
+
+Aristotle - Rhetoric - Book III, Ch. 2
+***
+
+> “He rushed on like a lion” —> “a lion, he rushed on” 
+
+Aristotle - Rhetoric - Book III, Ch. 4
+***
+
+> “He is so sensitive to the least atmospheric change, that he can distinguish between a street and a closed alley.”
+
+Dennis Diderot - "Letter on the Blind" - pg. 77
+***
+
+
+> "Automatization eats things, clothes, furniture, your wife, and the fear of war." 
+
+Viktor Shklovsky - "Art, As Device" pg. 162
+***
+
+> "If we call some one a pig or a duck, for example, it is little use looking for some actual resemblance to a pig or a duck as the ground. We do not call someone a duck to imply that she has a bill and paddles or is good to eat. The ground of the shift is much more recondite. The Oxford Dictionary hints at it by defining a 'duck' in this use as 'a charming or delightful object.'"
 
 The Philosophy of Rhetoric (1936) by I.A. Richards, Lectures V, VI
-* "If we call some one a pig or a duck, for example, it is little use looking for some actual resemblance to a pig or a duck as the ground. We do not call someone a duck to imply that she has a bill and paddles or is good to eat. The ground of the shift is much more recondite. The Oxford Dictionary hints at it by defining a 'duck' in this use as 'a charming or delightful object.'"
-
-Stanley Jeyaraja Tambiah's - "The Magical Power of Words" 
-* "Head parts enumerated:
-My head (boils); my nose, my occiput, my tongue, my larynx, my speaking organ, my mouth." pg. 192
-
-### **Synthesis**
+***
 
 
-### **Citations**
+> "Head parts enumerated: My head (boils); my nose, my occiput, my tongue, my larynx, my speaking organ, my mouth."
+Stanley Jeyaraja Tambiah's - "The Magical Power of Words" pg. 192
+***
+
+## Works Cited
 Aristotle, and John Henry. Freese. The art of rhetoric. With an English translation by John Henry Freese. London: Heinemann, 1982.
 
 BUTCHER, S.H. The Poetics of Aristotle. London: MacMillan, 1907.
@@ -77,7 +92,7 @@ Condillac, Etienne Bonnot de, and Hans Aarsleff. Essay on the origin of human kn
 
 Diderot, Denis, and Margaret Jourdain. Early philosophical works. Chicago and London: Open Court, 1916.
 
-Erasmus, Desiderius, Desiderius Erasmus, and Craig R. Thompson. Collected works of Erasmus. Literary and educational writings ; 2. Toronto: Univ. of Toronto Pr., 1978.
+Erasmus, Desiderius, Desiderius Erasmus, and Craig R. Thompson. Collected works of Erasmus. Literary and educational writings; 2. Toronto: Univ. of Toronto Pr., 1978.
 
 "Hyperbole." Literary Devices. Accessed February 21, 2018. https://literarydevices.net/hyperbole/.
 
