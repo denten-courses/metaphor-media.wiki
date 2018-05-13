@@ -87,7 +87,7 @@ Hobbes, Thomas. _Leviathan_. (London: Cambridge University Press, 1904).
 Burke, Kenneth. "Four Master Tropes." The Kenyon Review 3, no. 4 (1941): 421-38. http://www.jstor.org/stable/4332286.
 ***
 
->Two kinds of images exist: the image as a practical means of thinking, as a means of grouping` objects, and the poetic image, as a means of intensifying an impression. Let` me clarify with an example. Walking down the street, I see a man wearing an old crumpled hat drop his bag. I call him back: “You, old hat, you’ve dropped your bag!” This is an example of a purely prosaic trope. Another example: “This joke is old hat. I heard it ages ago.” This image is a poetic trope.`
+>Two kinds of images exist: the image as a practical means of thinking, as a means of grouping` objects, and the poetic image, as a means of intensifying an impression. Let me clarify with an example. Walking down the street, I see a man wearing an old crumpled hat drop his bag. I call him back: “You, old hat, you’ve dropped your bag!” This is an example of a purely prosaic trope. Another example: “This joke is old hat. I heard it ages ago.” This image is a poetic trope.`
 
 Shklovsky, Victor. _Art, As Device_. (London: Bloomsbury Academic, 1974).
 ***
