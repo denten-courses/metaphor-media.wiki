@@ -21,34 +21,28 @@ The strength of the parable as a literary device is not that it is just a compel
 > “They studied the oddest properties of beings in order to draw intricate and delicate allusions, with the effect that the fable was gradually changed into parable, and finally made so mysterious that a mere enigma was all that remained.”
 
 Etienne Bonnot De Condillac, Essay on the Origin of Human Knowledge, vol. Part II, Section 8-15 (1746), 182.
-*** 
 
 > “Take metaphor and parable, parabolic, away from the Prophets and the Gospels, and you will find that a great part of their charm has gone.”
 
 Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 131.
-***
 
 > “Ecclesiasticus: ‘The wise man will seek out the wisdom of all the ancients, and will be occupied with the prophets. He will keep the discourse of men of renown, and will enter in among the subtleties of parables. He will seek out the hidden meaning of proverbs, and be conversant in the dark sayings of parables. He will serve among great men, and appear before him that ruleth. He will travel through the land of strange nations; he will try good and evil in all things.’”
 
 Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 99.
-***
 
 > “Have you a fancy to be grand? metaphor can exalt anything, and to any height you please. Is there something you wish to play down? nothing is more effective for bringing things down to earth. Would you be vivid and picturesque? metaphor brings it before one's eyes better than anything else. What gives their spice to adages, their charm to fables, their point to historical anecdotes? metaphor, which doubles the native riches of a pithy saying, so that Solomon himself, an inspired author, chose to recommend his wise sayings to the world by calling them Parabolae. Deprive the orators of their arsenal of metaphor, and all will be thin and dull. Take metaphor and parable, parabolc, away from the Prophets and the Gospels, and you will find that a great part of their charm has gone.”
 
 Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 131.
-***
 
 > “Thus in the introduction to the Book of Proverbs he admonishes us to understand words of prudence, subtleties of language, parables and dark speeches, sayings of the sages, and riddles, which properly belong to the dialecticians and philosophers."
 
 Desiderius Erasmus, COLLECTED WORKS OF ERASMUS: LITERARY AND EDUCATIONAL WRITINGS 1-2 ANTIBARBARI / PARABOLAE, ed. Craig R. Thompson, vol. 23 (Toronto: University of Toronto Press, 1994), 92.
-***
 
 ## Examples:
 
 > “And with what moderation and self-restraint those men used their wives appears chiefly in this, that when this same king, carried away by the heat of passion and by temporal prosperity, had taken unlawful possession of one woman, whose husband also he ordered to be put to death, he was accused of his crime by a prophet, who, when he had come to show him his sin, set before him the parable of the poor man who had but one ewe-lamb, and whose neighbour, though he had many, yet when a guest came to him spared to take of his own flock, but set his poor neighbour's one lamb before his guest to eat."
 
 Augustine, On Christian Doctrine, vol. Book III (~400CE), 99. 
-***
 
 ## Works Cited:
 
