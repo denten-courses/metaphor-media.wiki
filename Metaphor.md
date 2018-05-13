@@ -189,7 +189,7 @@ Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited b
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 41
 ***
 ## Synthesis
-Metaphor (in technology)
+Metaphor II (technology)
 
 Roman Jakobson’s essay “Two Aspects of Language and Two Types of Aphasic Disturbances” may serve to explain the two types of Aphasic disturbances, however, for this purpose, it is being used to explore the narrative of metaphor in the world of modern technology. Jakobson writes on the operational and structural aspects of a language. By extracting his description of the metaphoric aspect (similarity based language) we can immediately understand the importance of metaphor in technology. Continuing with Tambiah’s “The Magical Power of Words” we can connect this author’s observation on the power of words, words and symbols that generate an action, and realize that metaphor in technology is beneficial (class notes).
 
@@ -198,9 +198,7 @@ Tech giants like Apple, use signs, icons, and images, for ease of communication 
 The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. It brings us full circle in to seeking its definition and origin so that technology can fully harness its power. They understand that metaphor is more than just graphics and icons to perform certain actions.The advancement in technology would benefit exponentially once a complete understanding of metaphor is accomplished and synthetically duplicated. This is proving to be of extreme difficulty. 
 
 The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. As it is theorized that metaphor not only lies in words, it lies in thought and action. It is apparent that with the icons on a desk top, these metaphors symbolize an action, and in fact prompt one to commit an action. One can argue that this is a metaphor acting a prompt for literal action.
-
-  
-
+ 
 ## QUOTES
 > If images don’t efficiently convey meaning, the user is lost in an environment of random objects (10)
 
@@ -212,14 +210,17 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 ***
->Metaphor is for the most people a device of the poetic imagination and the rhetorical flourish---a matter of extraordinary rather than ordinary language. Moreover, metaphor is typically viewed as characteristic of language alone, a matter of words rather than action...We have found that metaphor on the contrary is persuasive in everyday life, not just in language but in thought and action (3).
+>Metaphor is for the most people a device of the poetic imagination and the rhetorical flourish---a matter of extraordinary rather than ordinary language. Moreover, metaphor is typically viewed as characteristic of language alone, a matter of words rather than action...We have found that metaphor on the contrary is persuasive in everyday life, not just in language but in thought and action (103).
   
 Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
 ***
->Metaphoric way in which we learn---new cognitive structures are developed from existing ones
+>What is lost in the mathematical reckoning is the actual function of the metaphor, its turning the mind back to the sensory world in order to illuminate the mind's non-sensory experiences for which there are no words in any language (106).
 
-Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
-Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
+***
+>The metaphor achieves the impossible... the transition from one essential state, that of thinking to another , that of being an appearance among appearances and this can only be done analogies (103).
+
+Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
 ***
 >A conceptual metaphor is a cognitive mechanism whereby one conceptual domain is used to understand another conceptual domain [Lakoff and Johnson 1980/1999] (60)
 
@@ -237,7 +238,6 @@ Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence,
  
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
-
 >One topic may lead to another through their similarity (129) word groups we need be familiar only with the constituent words and with the syntactic rules of their combination (118)
 
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
@@ -259,14 +259,24 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 ***
+>(Kant gives as an example of a successful metaphor the description of the despotic state as a "mere machine (like a hand mill)" because of it is "governed by an individual absolute will...For between a despotic state and a hand mill there is, to be sure, no similarity,' but there is a similarity in the rules according to which we reflect upon these two things and their causality"(103-104).
+
+Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
+***
+Language, by lending itself to metaphorical usage, enables us to think, that is, to have traffic with non-sensory matters, because it permits a carrying-over, metapherein, of our sense experiences. There are not two worlds because metaphor units them. 
+
+Arendt, Hannah. "The Life of the Mind." Language and Metaphor and Metaphor and the Ineffable, 1975, 98-1.
+***
+
+
+> Metaphors involve an adjective-noun phrase (60) example “sweet Child”
+
+Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
+***
 >…people tend to try to learn about new things by making use of their past learning. New concepts –at least initially. We focus on a specific variety of this, the metaphorical extension from one structured domain into another. In particular we consider the role that metaphorical learning plays in the mastery of computing systems at various levels of ‘competence’. (107).
 
 Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
 Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
-***
-> Metaphors involve an adjective-noun phrase (60) example “sweet Child”
-
-Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
 ***
 >How do you do (118)
 
