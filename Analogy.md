@@ -98,23 +98,36 @@ Gertrude Buck, _The Metaphor: A Study in the Psychology of Rhetoric_, (Ann Arbor
 Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
 ***
 
-
 > Some have separated **analogy** from similitude; I consider it comprehended in similitude. For when we say, As one is to ten, so are ten to a hundred, there is similitude, as much as there is when we say, As is an enemy, so is a bad citizen.
 
-Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) lxv. **editor's note**
 ***
 
 > Similitude of course can be misleading, because it is only **analogy**. Erasmus is fond of suggesting or affirming that as a is to b, c is to d. The relation of a to b may be a fact, but in the relation of c to d there's many a slip. Rhetorically, though, if not always logically, the device can be pleasing and persuasive; sometimes it has powerful emotional effect in a particular context: As flies to wanton boys are we to th' gods: They kill us for their sport. (<- King Lear - Shakespeare)
 
-Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 134.
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) lxv. **editor's note**
+
+***
+
+
 > Hemlock is poisonous to man, and wine neutralises hemlock; but if you put an admixture of wine into your hemlock, you make its venom much more immediate and quite beyond treatment, because the force and energy
 of the wine carries the effect of the poison more rapidly to the vital centres. Now merely to know such a rare fact in nature is surely both elegant and interesting as information. Suppose then one were to adapt this by saying that adulation poisons friendship instantly, and that what neutralises that poison is the habit of speaking one's mind, which Greek calls parrhesia, outspokenness. Now, if you first contaminate this freedom of speech and put a touch of it into your adulation, so that you are flattering your friend most insidiously while you most give the impression of perfect frankness, the damage is by now incurable. Would this not win credit as an ingenious application of the parallel? I think it would.
 
-Giambattista Vico, Thomas Bergin, Max Fisch, _The New Science of Giambattista Vico_, (New York: Cornell University Press, 1948) 11.
+Erasmus, Craig Thompson, _Collected Works of Erasmus_, (Toronto: University of Toronto Press, 1978) 134.
+***
+
 > When men are ignorant of the natural causes producing things, and cannot even explain them by **analogy** with similar things, they attribute their own nature to them. The vulgar, for example, say the magnet loves the iron.
 
-Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1902) 228.
+Giambattista Vico, Thomas Bergin, Max Fisch, _The New Science of Giambattista Vico_, (New York: Cornell University Press, 1948) 11.
+***
+
+
 > Again, if the inquiry do not relate to perfect mixtures of spirits, bat merely to their composition, as whether they easily incorporate with each other, or there be rather (as an example) certain winds and exhalations, or other spiritual bodies, which do not mix with common air, but only adhere to and float in it in globules and drops, and are rather broken and pounded by the air, than received into, and incorporated with it; this cannot be perceived in common air, and other aeriform substances, on account of the rarity of the bodies, but an image, as it were, of this process may be conceived in such liquids as quicksilver, oil, water, and even air, when broken and dissipated it ascends in small portions through water, and also in the thicker kinds of smoke; lastly, in dust, raised and remaining in the air, in all of which there is no incorporation: and the above repre sentation in this respect is not a bad one, if it be first diligently investigated, whether there can be such a difference of nature between spirituous substances, as between liquids, for then these images might conveniently be substituted by **analogy**.
 
-Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 183.
+Lord Bacon, Joseph Devey, _The New Argonon_, (New York: P.F. Collier and Sons, 1902) 228.
+***
+
+
 > By right we ought only to describe as Art, production through freedom, ;.e. through a will that places Reason at the basis of its actions. For although we like to call the product of bees (regularly built cells of wax) a work of art, this is only by way of **analogy** : as soon as we feel that this work of theirs is based on no proper rational deliberation, we say that it is a product of Nature (of instinct), and as Art only ascribe it to their Creator. 
+
+Emmanuel Kant, J.H. Bernard, _Kant's Critique of Judgement_, (London: Macmillan and Co., Limited, 1914) 183.
+***
