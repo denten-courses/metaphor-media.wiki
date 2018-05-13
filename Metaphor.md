@@ -106,12 +106,12 @@ Shklovsky, Viktor. _The Resurrection of a Word_. Edited and translated by Richar
 
 Shklovsky, Viktor. _The Resurrection of a Word_. Edited and translated by Richard Sherwood. (New York: Barnes and Noble Books, 1914); 46
 
-in many of the most important uses of metaphor, the co-presence of the vehicle and tenor results in a meaning
+> in many of the most important uses of metaphor, the co-presence of the vehicle and tenor results in a meaning
 (to be clearly distinguished from the tenor) which is not attainable without their interaction. That the vehicle is not normally a mere embellishment of a tenor which is otherwise unchanged by it but that vehicle and tenor in co-operation give a meaning of more varied powers than can be ascribed to either. 
 
 Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 100
 
-Our skill with metaphor, with thought, is one thing - prodigious and inexplicable; our reflective awareness of that skill is quite another thing-very incomplete, distorted, fallacious, over-simplifying. Its business is not to replace practice, or to tell us how to do what we cannot do already; but to protect our natural skill from the interferences of unnecessarily crude views about it; and, above, all, to assist the imparting of that skill- that command of metaphor - from mind to mind. 
+> Our skill with metaphor, with thought, is one thing - prodigious and inexplicable; our reflective awareness of that skill is quite another thing-very incomplete, distorted, fallacious, over-simplifying. Its business is not to replace practice, or to tell us how to do what we cannot do already; but to protect our natural skill from the interferences of unnecessarily crude views about it; and, above, all, to assist the imparting of that skill- that command of metaphor - from mind to mind. 
 
 Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 116
 
@@ -132,11 +132,6 @@ Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: Will
 > in old times, on the death of Marcus Cato, any one had said that the senate was left ' an orphan,' the ex pression had been rather bold ; but, ' so to speak, an orphan,'
 
 Cicero. _On Oratory and Orators_. Translated and edited by J. S. Watson. (New York: Harper & Brothers Publishers, 1860); 240
-
-
-> As an example of a necessary metaphor I may quote the following usages in vogue with peasants when they call a _vinebud gemma_, a gem (what other term is there which they could use?), or to speak of the _crops being thirsty_ or the _fruit suffering_ … we say that a _man is kindled to anger_ or _on fire with greed_ or that he has _fallen into error_ ... But it is a purely ornamental metaphor when we speak of _brilliance of style_, _splendor of birth_, _tempestuous public assemblies_, _thunderbolts of eloquence_  
-
-Quintilian. _The Institutio of Oratoria of Quintillian_. Edited  and translated by H. E. Butler. (Cambridge: Harvard University Press, 1921); 303,305
 
 
 > One speaker earned censure by saying that Rome was 'castrated' by the death of Camillus, meaning that the strength of the city collapsed at his death. 
