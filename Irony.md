@@ -9,24 +9,36 @@ While the taxonomy of irony is not as useful for this particular synthesis as th
 
 The different types of complexity that irony adds are broadly what Kenneth Burke and other more modern writers use to categorize irony into particular brands (romantic, classic, Socratic, and true/humble irony). Rather than discuss the details of each category, it is more noteworthy to analyze the general effect of irony. Burke probably begins this analysis best, by relating irony to the dialetic, which can be roughly explained as a dialogue between conflicting points of view leading to insight beyond either. Irony encourages the dialetic. When a speaker employs irony, he simultaneously asserts two (or more) logically contradictory meanings, and in the tension between those two statements, the dialetic emerges. And in this capacity, irony becomes unique among the literary tropes we have thus studied, in demanding participation and completion from its audience to therefore enlighten.
 
-## Definitions  
-Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.  
+## Quotes    
 > And with those who employ irony, when they themselves are in earnest for irony shows contempt.  
  
-Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
+Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol II, II 23.
+***
+
 > We have stated in the Poetics how many kinds of jests there are, some of them becoming a gentleman, others not. You should therefore choose the kind that suits you. Irony is more gentlemanly than buffoonery; for the first is employed on one’s own account, the second on that of another.  
-  
-Cicero, Watson. _Oratory and Orators_, Harper and Brothers, LXVI 162.  
+
+Aristotle, Freese. _The Art of Rhetoric_, G.P. Putnam's, Vol III, XVIII 7.  
+***
+
 > It is an elegant kind of humor, satirical with a mixture of gravity, and adapted to oratory as well as to polite conversation. 
+
+Cicero, Watson. _Oratory and Orators_, Harper and Brothers, LXVI 162. 
+*** 
   
-Quintilian. _Institutes of Oratory_, Book IX, ch III.
 > I have found some who speak of irony as dissimulation, but, in view of the fact that this latter name [p. 401] does not cover the whole range of this figure, I shall follow my general rule and rest content with the Greek term. Irony involving a figure does not differ from the irony which is a trope, as far as its genus is concerned, since in both cases we understand something which is the opposite of what is actually said; on the other hand, a careful consideration of the species of irony will soon reveal the fact that they differ.  
 
-Nietzsche, Breazeale. _Philosophy and Truth_, Humanities Press, NJ. 90.
+Quintilian. _Institutes of Oratory_, Book IX, ch III.
+***
+
 > ...and puts it back together in an ironic fashion, pairing the most alien things and separating the closest...  
+
+Nietzsche, Breazeale. _Philosophy and Truth_, Humanities Press, NJ. 90.
+***
 
 Burke. _Four Master tropes_, The Kenyon Review, Vol 3, No 4, 1941.  
 > For _irony_ we could substitute _dialectic_...A dialectic aims to give us a representation by the use of mutually related or interacting perspectives - and this resultant perspective of perspectives will necessarily be a reduction in the sense that a chart drawn to scale is a reduction of the area charted.
+
+
 
 >  Irony arises when one tries, by the interaction of terms upon one another, to produce a development which uses all the terms. Hence, from the standpoint of this total form (this "perspective of perspectives"), none of the participating "sub-perspectives" can be treated as either precisely right or precisely wrong. They are all voices, or personalities, or positions, integrally affecting one another.
 
