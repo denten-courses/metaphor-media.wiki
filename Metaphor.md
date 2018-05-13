@@ -97,7 +97,7 @@ Kant, Emmanuel. _Critique of Judgement_. Edited and translated by J. H. Bernard.
 Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and translated by Daniel Breazeale. (New Jersey: Humanities Press, 1993); 81-82     
 
 
-The metaphor process is, then, a mode of getting at abstract ideas, and only when it is complete can one use "plain statements." 
+> The metaphor process is, then, a mode of getting at abstract ideas, and only when it is complete can one use "plain statements." 
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 42
 
@@ -161,11 +161,11 @@ Gottfried von Herder, Johann. _Sculpture_. Edited and translated by Jason Gaiger
 Nietzsche, Emmanuel. _On Truth and Lies in a Nonmoral Sense_. Edited and translated by Daniel Breazeale. (New Jersey: Humanities Press, 1993); 82  
 
 
-when the child says "moon" as he points to the lamp-globe, we know that "moon" represents to him a single physical sensation which he refers vaguely to any large, white, softly glowing object which is present to his consciousness.
+> when the child says "moon" as he points to the lamp-globe, we know that "moon" represents to him a single physical sensation which he refers vaguely to any large, white, softly glowing object which is present to his consciousness.
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 36
 
 
-Let us suppose, for instance, that the series which we have traced as far as the expression "teeth white as pearl" be carried still further. The vague feeling that two sensations were identical has branched into a sense of two objects or images connected by resemblance, and this resemblance has been identified as a quality or characteristic common to both objects, —the quality of whiteness. This quality, now brought into clear consciousness, has freed the one object from the other. 
+> Let us suppose, for instance, that the series which we have traced as far as the expression "teeth white as pearl" be carried still further. The vague feeling that two sensations were identical has branched into a sense of two objects or images connected by resemblance, and this resemblance has been identified as a quality or characteristic common to both objects, —the quality of whiteness. This quality, now brought into clear consciousness, has freed the one object from the other. 
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 41
