@@ -16,7 +16,7 @@ When discussing the parable of the poor man with a single lamb, Augustine emphas
 
 The strength of the parable as a literary device is not that it is just a compelling story that teaches a moral truth but that underneath its apparent simplicity is open to a challenging array of enigmatic meanings. 
 
-**Quotes:**
+## Quotes:
 
 “They studied the oddest properties of beings in order to draw intricate and delicate allusions, with the effect that the fable was gradually changed into parable, and finally made so mysterious that a mere enigma was all that remained.”^9
 
@@ -28,11 +28,11 @@ The strength of the parable as a literary device is not that it is just a compel
 
 “Thus in the introduction to the Book of Proverbs he admonishes us to understand words of prudence, subtleties of language, parables and dark speeches, sayings of the sages, and riddles, which properly belong to the dialecticians and philosophers.”^13
 
-**Examples:**
+## Examples:
 
 “And with what moderation and self-restraint those men used their wives appears chiefly in this, that when this same king, carried away by the heat of passion and by temporal prosperity, had taken unlawful possession of one woman, whose husband also he ordered to be put to death, he was accused of his crime by a prophet, who, when he had come to show him his sin, set before him the parable of the poor man who had but one ewe-lamb, and whose neighbour, though he had many, yet when a guest came to him spared to take of his own flock, but set his poor neighbour's one lamb before his guest to eat.”^14
 
-**Citations:**
+## Citations:
 
 <a name="footnote1">1</a>. "Parable." Google Search. Accessed May 08, 2018. https://www.google.com/search?q=parable&oq=parable &aqs=chrome..69i57j69i60l3j0j69i59.1206j0j7&sourceid=chrome&ie=UTF-8.
 Google Definition of Parable
