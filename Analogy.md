@@ -5,13 +5,12 @@ Metaphors and similes may be used as a vehicle for an analogy. The analogy  can 
 
 The root of the word dates back to the Greek word analoghía, or proportion. Aristotle provides a systematic understanding of analogy as similarity based on equivalent ratios — a:b=c:d. In this regard the analogy can be understand as the identity of relation between two ordered pairs. This is a case known as proper proportionality. 
 
-Metaphoric analogies usually fall under the guise of improper proportionality as they do not fall under Aristotle’s mathematical definition. For example, the phrase John has the cunning of a fox equates the qualities observed of the fox to the human capabilities of John. There is no true basis of proportionality between John and a fox, but one was created through analogy.
+Metaphoric analogies usually fall under the guise of improper proportionality as they do not fall under Aristotle’s mathematical definition. For example, the phrase John has the cunning of a fox equates the qualities observed of the fox to the human capabilities of John. There is no true basis of proportionality between John and a fox, but one was created through analogy. 
+
+The formulaic definition of analogy becomes supported by Kant. He argues that analogy serves a specific purpose in the realm of science because the device allows us to compare known constructs with artificial or misunderstood constructs. Kant’s position is especially pertinent in a world that will become more and more dependent on computer intelligence. Analogy would allow us to conceptualize a foreign frontier through human standards. Moreover, analogy also serves as a bridge between human experience and the after life. Only through the basis of human experience can we attempt to predict an unintelligible realm. Arendt extends this diatribe in her discussion of the soul along with inner and outer experience.
 
 There is some debate in the conception of analogy as the basis for reason that follows Aristotelian logic. Quintilian emphasizes analogy as a development of language itself and De Condillac elaborates on this conception by stating that analogy concerns the connection of ideas, establishing the way ideas are perceived. Under this definition analogy is the tool of language creation because each newly coined word relates to a previously understood word or concept. Thus, De Condillac argues that languages with more possible analogies should be considered more advanced than languages with less. 
 
-The formulaic definition of analogy becomes supported by Kant. He argues that analogy serves a specific purpose in the realm of science because the device allows us to compare known constructs with artificial or misunderstood constructs. Kant’s position is especially pertinent in a world that will become more and more dependent on computer intelligence. Analogy would allow us to conceptualize a foreign frontier through human standards. 
-
-Moreover, analogy also serves as a bridge between human experience and the after life. Only through the basis of human experience can we attempt to predict an unintelligible realm. Arendt extends this diatribe in her discussion of inner and outer experience.
 
 ## Quotes
 Aristotle, S.H Butcher, _The Poetics of Aristotle_, (London: Macmillan and Co., Limited, 1902) 79.
