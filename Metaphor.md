@@ -1,13 +1,12 @@
+## Synthesis
+
+
+
 ## Quotes
 
 > Words are two kinds, simple and double… Metaphor is the application of an alien name by transference either from genus to species or from species to genus, or from species to species or by analogy, that is, proportion…So, again, if we take a strange (or rare) words, a metaphor, or any similar mode of expression, and replace it by the current or proper term, the truth of our observation be manifest
 
 Aristotle. _Poetics_. Edited by S. H. Butcher. (London: Macmillan and Co., 1902); 77,79,85
-
-
-> In regard to style, one of its chief merits may be defined as perspicuity. This is shown by the fact that the speech, if it does not make the meaning clear, will not perform its proper function neither must It be mean, nor above the dignity of the subject, but appropriate to it; for the poetic style may be is not mean, but it is not appropriate to prose. 
-
-Aristotle. _The Art of Rhetoric_. Translated by John Henry Freese. (London: William Heinemann, 1996), 351
 
 
 > It is metaphor above all that gives perspicuity, pleasure, and a foreign air, and it cannot be learnt from anyone else ; but we must make use of metaphors and epithets that are appropriate. This will be secured by observing due proportion ;
