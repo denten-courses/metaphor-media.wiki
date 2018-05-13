@@ -188,5 +188,10 @@ Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited b
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 41
 ***
+## Synthesis
+Metaphor (in technology)
+
+Roman Jakobson’s essay “Two Aspects of Language and Two Types of Aphasic Disturbances” may serve to explain the two types of Aphasic disturbances, however, for this purpose, it is being used to explore the narrative of metaphor in the world of modern technology. Jakobson writes on the operational and structural aspects of a language. By extracting his description of the metaphoric aspect (similarity based language) we can immediately understand the importance of metaphor in technology. Continuing with Tambiah’s “The Magical Power of Words” we can connect this author’s observation on the power of words, words and symbols that generate an action, and realize that metaphor in technology is beneficial (class notes). 
+
 
 ## Works Cited 
