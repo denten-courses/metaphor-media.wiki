@@ -210,12 +210,32 @@ Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Compa
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 ***
+>Metaphoric way in which we learn---new cognitive structures are developed from existing ones
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
+Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
+>A conceptual metaphor is a cognitive mechanism whereby one conceptual domain is used to understand another conceptual domain [Lakoff and Johnson 1980/1999] (60)
+
+Assaf, Dan, and Yair Neuman. "2018 IEEE Symposium on Computational Intelligence, Cognitive Algorithms, Mind, and Brain (CCMB)." Why "Dark Thoughts" Aren't Really Dark: A Novel Algorithm for Metaphor Identification, 2013, 60-64.
+
+
 ## Examples
->The desktop establishes the metaphor for the entire interface, and provides a stable, personalized background for the user” (20)
+>The icons, menus, windows, and other graphic elements on the screen make up a basic language with which the user and computer communicate. 
+
+Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
+Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
+***
+
 >Another desktop element is the trash can, represented by its own icon…rather than mystifying the deletion of files, creating horrible images of computer memory losses, this mechanism provides a very understandable framework for this activity (22) 
 
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
+***
+>“…people tend to try to learn about new things by making use of their past learning. New concepts –at least initially. We focus on a specific variety of this, the metaphorical extension from one structured domain into another. In particular we consider the role that metaphorical learning plays in the mastery of computing systems at various levels of ‘competence’. ”(107).
+
+Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
+Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
 ***
 
 
