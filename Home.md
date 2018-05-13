@@ -10,22 +10,13 @@ Please see the [[Instructions]] on how to contribute. I am adding the signups fr
 - [[Irony]] (Amol)
 - [[Metalepsis]] (Kaveh)
 - [[Metaphor]] (Leonardo, Robert)
-  - [[Metaphor, death of]] 
-  - [[Metaphor, mixed]] 
-- [[Metonymy]] (Matthew)
 - [[Onomatopoeia]] (Aika) 
 - [[Parable]] (Alexandra)
-- [[Paradigm]] (Andrew)
-- [[Parallelism]]    
-- [[Proverb]] (Robert)
-- [[Trope]]  
-- ~~[[Sarcasm]]~~
+- [[Paradigm]] (Andrew)    
 - [[Sign]] (Matthew)
 - [[Simile]]
-- ~~*[[Steb]]*~~  
 - [[Synecdoche]] (Madeline)
-- [[Translation]] (Isabel)
-- [[Trans-mediation]]    
+- [[Translation]] (Isabel)  
 - [[Trope]] (Adrian)
 
 Website editorial and design team: denten, Amol, Robert
