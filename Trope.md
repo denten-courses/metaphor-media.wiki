@@ -12,6 +12,7 @@ Hobbes counters this idea by introducing the trope as distinct from a metaphor, 
 Tropes are usually mentioned in modern language with some context (like "the trope of x") instead of brought up on their own. For example, the trope of assigning real-life office metaphors to operating systems occurs incredibly often. This happens because it has proven to be useful. The trope of the shoehorned romantic relationship in blockbuster films is also a recurring event, but in entertainment a narrative trope is usually viewed negatively since it implies a lack of creativity.
 
 Merriam-Webster Dictionary, 3rd ed., s.v. "trope."
+***
 
 ## Quotes
 
