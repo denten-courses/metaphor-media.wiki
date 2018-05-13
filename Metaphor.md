@@ -122,7 +122,7 @@ Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxfo
 > Our skill with metaphor, with thought, is one thing - prodigious and inexplicable; our reflective awareness of that skill is quite another thing-very incomplete, distorted, fallacious, over-simplifying. Its business is not to replace practice, or to tell us how to do what we cannot do already; but to protect our natural skill from the interferences of unnecessarily crude views about it; and, above, all, to assist the imparting of that skill- that command of metaphor - from mind to mind. 
 
 Richards, I. A. _The Philosophy of Rhetoric_. (Oxford, London and New York: Oxford University Press, 1936); 116
-***
+
 
 ## Examples
 
@@ -187,6 +187,6 @@ Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited b
 > Let us suppose, for instance, that the series which we have traced as far as the expression "teeth white as pearl" be carried still further. The vague feeling that two sensations were identical has branched into a sense of two objects or images connected by resemblance, and this resemblance has been identified as a quality or characteristic common to both objects, —the quality of whiteness. This quality, now brought into clear consciousness, has freed the one object from the other. 
 
 Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited by Fred Newton Scott. (Michigan: The Inland Press, 1899); 41
-***
+
 
 ## Works Cited 
