@@ -191,13 +191,15 @@ Buck, Gertrude. _The Metaphor: A Study in the Psychology of Rhetoric_ . Edited b
 ## Synthesis
 Metaphor II (technology)
 
-Roman Jakobson’s essay “Two Aspects of Language and Two Types of Aphasic Disturbances” may serve to explain the two types of Aphasic disturbances, however, for this purpose, it is being used to explore the narrative of metaphor in the world of modern technology. Jakobson writes on the operational and structural aspects of a language. By extracting his description of the metaphoric aspect (similarity based language) we can immediately understand the importance of metaphor in technology. Continuing with Tambiah’s “The Magical Power of Words” we can connect this author’s observation on the power of words, words and symbols that generate an action, and realize that metaphor in technology is beneficial (class notes).
+Roman Jakobson’s essay “Two Aspects of Language and Two Types of Aphasic Disturbances” may serve to explain the two types of Aphasic disturbances in speech, but for the purpose of this project, we can explore how one of the two aspects of language, metaphor in particular is of importance in the world of modern technology. Jakobson writes on the operational and structural aspects of a language. By extracting his description of the metaphoric aspect (similarity based language) we can begin to form a metaphorical path among the balance of this semester's readings. They all pave way for, hint at, or being the conversation on the importance of metaphor in technology. Even within Tambiah’s “The Magical Power of Words” we can connect to metaphor in technology. 
 
-Tech giants like Apple, use signs, icons, and images, for ease of communication and teaching users about their product. They create a surreal world in which the items found are recognizable, and its action prompts are easy to perform and remember. With metaphor otherwise complicated products are both explained and comprehended with ease. Displaying a familiar object, and connecting it to ‘basic’ commands, eradicates confusion. The user can connect arguably without thinking, as a picture will provide the instructions needed.
+The connection is found in the relationship between symbols and movement. Technology uses symbols (icons) to represent (metaphorically) an action. The balance of these readings connect metaphor (not just in technology), with action. Tambiah's observation of ritual, prayer, and spell casting, is representation of how words have the power to move. Similarly, Hanna Arendt writes on the power of words, particularly LOGOS. It is logos that has the ability to reach the cognitive (the emotional) and create movement. The argument, hypothesis, and experiments of the last of the readings, looks at metaphor through the lens of human emotion. Without emotion, these authors believe that metaphor acts along the lines of the literal, it is the emotion that creates movement. It is once metaphor is transformed into symbols that the metaphor represented by a symbol has the power to generate an action.
+
+Tech giants like Apple, use signs, icons, and images, for ease of communication and teaching users about their product. They create a surreal world in which the items found are recognizable, and its action prompts are easy to perform and remember. With metaphor otherwise complicated products are both easily explained and comprehended. Displaying a familiar object, and connecting it to ‘basic’ commands, eradicates confusion. The user can connect arguably without thinking, as a picture will provide can in some cases replace detailed instructions.
  
-The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. It brings us full circle in to seeking its definition and origin so that technology can fully harness its power. They understand that metaphor is more than just graphics and icons to perform certain actions.The advancement in technology would benefit exponentially once a complete understanding of metaphor is accomplished and synthetically duplicated. This is proving to be of extreme difficulty. 
+The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. The issue at hand, although metaphor on a desk top, in which actions are represented with symbols, is one thing. To reach the potential to reproduce metaphor on a more human level, there is one thing missing. That is the emotion. Not all authors seem to agree on the emotional aspect of metaphor. John M. Carroll focuses on the cognitive representation, while Dan Assaf hones in on the metalanguage. Saif M. Mohammad writes on the emotional in metaphor. "It is generally believed that a metaphor tends to have a stronger emotional impact than a literal statement..."(23). Metaphor is more than just mere representation, or comparing two unlikely items. It is more than graphics and icons to perform certain actions. What elevates and separates metaphor from the literal is the emotional impact. The advancement in technology would far surpass expectations if there was an understanding of emotion in metaphor. 
 
-The barrier that stays technology from completely absorbing metaphor into it hard drive, is the natural emotion. Metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced. In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to bring out the emotional. And it is this that tech companies are hoping to figure out how to duplicate. As it is theorized that metaphor not only lies in words, it lies in thought and action. It is apparent that with the icons on a desk top, these metaphors symbolize an action, and in fact prompt one to commit an action. One can argue that this is a metaphor acting a prompt for literal action.
+Despite the experiments and the hypothesis, and debates, the barrier to a true advancement may lie in a failure to synthetically reproduce, or perhaps even to understand the connection between metaphor and emotion. Aristotle found genius in the ability to find a similarity. Now we understand that metaphor is not just the ability find a comparison between two unlikely things, there is an emotional intonation or emphasis that cannot be synthetically reproduced (as of yet). In communication, metaphor has an ability that the literal does not. Metaphor arguably has the ability to evoke emotion which is how people are moved. And it is this that tech companies are hoping to figure out how to duplicate. 
  
 ## QUOTES
 > If images don’t efficiently convey meaning, the user is lost in an environment of random objects (10)
@@ -242,7 +244,10 @@ Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, n
 Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
 Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
 ***
- 
+>Metaphor is pervasive in everyday life, not just in language but in thought and action(3).
+
+Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
+***
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
 >One topic may lead to another through their similarity (129) word groups we need be familiar only with the constituent words and with the syntactic rules of their combination (118)
@@ -253,6 +258,20 @@ Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances.
 
 Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
 ***
+>A far more subtle case of how a metaphorical concept can hide an aspect of our experience can be seen in what Michael Reddy has called the "conduit metaphor". Reddy observes that that our language about language is structured roughly by the following complex metaphor:
+                          Ideas (or meanings) are objects
+                          Linguistic Expressions are Containers
+                          Communication is Sending
+
+Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
+***
+>It is generally believed that a metaphor tends to have a stronger emotional impact than a literal statement; however, there is not quantitative study establishing the extent to which this is true.(23)
+ 
+Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the Fifth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+***
+>It is generally believed that the sense of a word can be divided into a metaphorical subset and a literal subset (Kilgarriff, 1977). (30)
+Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the Fifth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+
 
 ## Examples
 >The icons, menus, windows, and other graphic elements on the screen make up a basic language with which the user and computer communicate. 
@@ -292,6 +311,14 @@ The relationship between the metaphor and the source must be natural (112)
 
 Carroll, John M., and John C. Thomas. "Metaphor and the Cognitive Representation of 
 Computing Systems." IEEE Transactions on Systems, Man, and Cybernetics SMC-12, no. 2 (March/April, 1982): 107-16.
+***
+>It's hard to get that idea across to him...I gave you that idea....Your reasons came through to us...Try to pack more thought into fewer words...The idea is buried in terribly dense paragraphs (11).
+
+Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
+***
+>There are many possible physical and social bases for metaphor. Coherence within the overall system seems to be part of the reason why one is chosen and not the other. Happy is up...good is up...healthy is up (18). 
+
+Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
 ***
 >How do you do (118)
 
