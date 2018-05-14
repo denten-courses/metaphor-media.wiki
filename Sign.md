@@ -24,6 +24,10 @@ Vico, the New Science pg. 114
 
 Condillac, Essay on the Origin of Human Knowledge pg. 36.
 
+>In these contexts one- typically a word- takes over the duties of parts which can then be omitted from the recurrence. There is thus an abridgement of the context only shown in the behavior of living things, and most extensively and drastically shown by man. When this abridgement happens, what the sign or word - the item with these delegated powers - means is the missing parts of the context.
+
+I.A Richards, Philosophy of Rhetoric pg 34
+
 ***
 
 > In the beginning both made it a habit to recognize, by those signs, the sentiments which the other felt at the moment; later they used those signs to communicate the sentiments they had experienced.
@@ -112,5 +116,7 @@ Locke, John. An Essay Concerning Human Understanding. Boston, MA: Cummings & Hil
 Hobbes, Thomas. Leviathan. Cambridge, UK: Cambridge University Press, 1904.
 
 Kant, Immanuel. Critique of Judgement. Translated by J.H. Bernard. London, UK: MacMillan and Co,  1914.
+
+Richards, I.A. (1965). The Philosophy of Rhetoric. London: Oxford University Press.
 
 Tambiah, S. (1968). The Magical Power of Words. Man, 3(2), new series, 175-208. 
