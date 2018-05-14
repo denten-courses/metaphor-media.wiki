@@ -195,7 +195,7 @@ Roman Jakobson’s essay “Two Aspects of Language and Two Types of Aphasic Dis
 
 The connection is found in the relationship between symbols and movement. Technology uses symbols (icons) to represent (metaphorically) an action. The balance of these readings connect metaphor (not just in technology), with action. Tambiah's observation of ritual, prayer, and spell casting, is representation of how words have the power to move. Similarly, Hanna Arendt writes on the power of words, particularly LOGOS. It is logos that has the ability to reach the cognitive (the emotional) and create movement. The argument, hypothesis, and experiments of the last of the readings, looks at metaphor through the lens of human emotion. Without emotion, these authors believe that metaphor acts along the lines of the literal, it is the emotion that creates movement. It is once metaphor is transformed into symbols that the metaphor represented by a symbol has the power to generate an action.
 
-Tech giants like Apple, use signs, icons, and images, for ease of communication and teaching users about their product. They create a surreal world in which the items found are recognizable, and its action prompts are easy to perform and remember. With metaphor otherwise complicated products are both easily explained and comprehended. Displaying a familiar object, and connecting it to ‘basic’ commands, eradicates confusion. The user can connect arguably without thinking, as a picture will provide can in some cases replace detailed instructions.
+Tech giants like Apple, use signs, icons, and images, for ease of communication and teaching users about their product. They create a surreal world in which the items found are recognizable, and its action prompts are easy to perform and remember. With metaphor otherwise complicated products are both easily explained and comprehended. Displaying a familiar object, and connecting it to ‘basic’ commands, eradicates confusion. The user can connect arguably without thinking, as a picture will provide detailed instruction in some cases. 
  
 The last eight readings, aspirations toward the use of metaphor in technology lead to theories and hypothesis on definition, uses, and recognition of metaphor. The issue at hand, although metaphor on a desk top, in which actions are represented with symbols, is one thing. To reach the potential to reproduce metaphor on a more human level, there is one thing missing. That is the emotion. Not all authors seem to agree on the emotional aspect of metaphor. John M. Carroll focuses on the cognitive representation, while Dan Assaf hones in on the metalanguage. Saif M. Mohammad writes on the emotional in metaphor. "It is generally believed that a metaphor tends to have a stronger emotional impact than a literal statement..."(23). Metaphor is more than just mere representation, or comparing two unlikely items. It is more than graphics and icons to perform certain actions. What elevates and separates metaphor from the literal is the emotional impact. The advancement in technology would far surpass expectations if there was an understanding of emotion in metaphor. 
 
@@ -271,6 +271,19 @@ Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium
 ***
 >It is generally believed that the sense of a word can be divided into a metaphorical subset and a literal subset (Kilgarriff, 1977). (30)
 Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the Fifth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+***
+>Substituting a metaphoric term with a literal one tends to change the meaning of the sentence in an important aspect--its emotional content (30).
+
+Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the FIfth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+***
+> >While a prayer is an audible invocation and a supplication, the spells are muttered, use the language of command and employ a series of metaphorical images (178).
+
+Tambiah, S. J. "The Magical Power of Words." Royal Anthropological Institute of Great Britain and Ireland, New, 3, no. 2 (June 1968): 175-208. Accessed June 04, 2018. Http://www.jstor.org?stable/2798500. 
+***
+> In respect of linguistic operations the concept of metaphor presents no problem. The dictionary meaning is that it is a figure of speech in which a name or descriptive term is transferred to some object to which it is not properly applicable.
+ 
+Tambiah, S. J. "The Magical Power of Words." Royal Anthropological Institute of Great Britain and Ireland, New, 3, no. 2 (June 1968): 175-208. Accessed June 04, 2018. Http://www.jstor.org?stable/2798500.
+***
 
 
 ## Examples
@@ -320,12 +333,28 @@ Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
 
 Lakoff, George, and Mark Johnson. "Concepts We Live By." 1980, 3-52.
 ***
->How do you do (118)
+>The judge clapped him in jail. MET some emotion...The judge put him in jail. LIT no emotion (31)
 
+Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the FIfth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+***
+>For instance when we say "He shot down all of my arguments", we project knowledge and inferences from (the source domain) onto our reasoning about arguments and debates (the target domain).
+
+Mohammad, Saif M., Ekaterina Shutova, and Peter D. Turney. "Metaphor as a Medium for Emotion: An Emperical Study." Proceedings of the FIfth Joint Conference on Lexical and Computational Semantics (*SEM 2016), August 11, 2016, 23-33. 
+***
+>How do you do (118).
 Jakobson, Roman. "Two Aspects of Language and Two Types of Aphasic Disturbances." The Function and Structure of Language: 115-33.
 ***
+> The belief that to know the name of a thing is to get a hold on iot is thus empirically true (1965b:233) (186).
 
-## Works Cited 
+Tambiah, S. J. "The Magical Power of Words." Royal Anthropological Institute of Great Britain and Ireland, New, 3, no. 2 (June 1968): 175-208. Accessed June 04, 2018. Http://www.jstor.org?stable/2798500. 
+***
+>Every metaphor or symbol contains both truth and fiction: if it is taken literally it misrepresents, but it is more than a conventional sign because it highlights a resemblance. The metaphor is a mode of reflection and enables abstract thought on the basis of analogical predication (189).
+
+Tambiah, S. J. "The Magical Power of Words." Royal Anthropological Institute of Great Britain and Ireland, New, 3, no. 2 (June 1968): 175-208. Accessed June 04, 2018. Http://www.jstor.org?stable/2798500.
+***
+
+## Works Cited Metaphor II
+
 Apple Human Interface Guidelines: The Apple Desktop Interface. (1987). Reading, 
 Massachusetts. Menlo Park, California. New York: Addison-Wesley Publishing Company, Inc., pp.3,10,20,22-23.
 
