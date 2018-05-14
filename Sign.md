@@ -3,7 +3,7 @@ The sign is perhaps the most fundamental element of any language; the sign denot
 
 Different signs that denote the same concept are evidence of different senses of the same concept, or different ways of locating them with thought. For example, Plato might be denoted by ‘the student of Socrates’ or ‘the author of Republic’.  
 
-Condillac describes three kinds of signs: Accidental, natural, and instituted. Accidental signs are derived via some kind of connection to other signs, and rely on transference. Natural signs are signs such as screaming in fear or laughing; these actions become signs because they are usually observed in conjunction with strong emotion. This constant connection establishes the sign. Instituted signs are signs that we have chosen to have a specific meaning, and whose connection to its concept is arbitrary. An example on an instituted connection might be a salute, which denotes respect. 
+Condillac describes three kinds of signs: accidental, natural, and instituted. Accidental signs are derived via some kind of connection to other signs, and rely on transference. Natural signs are signs such as screaming in fear or laughing; these actions become signs because they are usually observed in conjunction with strong emotion. This constant connection establishes the sign. Instituted signs are signs that we have chosen to have a specific meaning, and whose connection to its concept is arbitrary. An example on an instituted connection might be a salute, which denotes respect. 
 
 The first signs must have been natural signs. Vico posits that the first sign was likely a line, which was used to divide property. First, note the connection between the origin of civilization and the origin of language. Second, note that a line can be drawn on a two-dimensional surface or represented with a gesture. Because this sign is so easy to represent in multiple media, it’s likely this sign was an easy first one to understand. 
 
@@ -23,10 +23,6 @@ Vico, the New Science pg. 114
 > I distinguish three kinds of signs. (I) Accidental signs, or the objects that some particular circumstances have connected with some of our ideas so that those ideas may be revived by them. (2) Natural signs, or the cries that nature has established for the sentiments of joy, fear, pain, etc. (3) Instituted signs, or those that we have ourselves chosen and that have only an arbitrary relation to our ideas. 
 
 Condillac, Essay on the Origin of Human Knowledge pg. 36.
-
->In these contexts one- typically a word- takes over the duties of parts which can then be omitted from the recurrence. There is thus an abridgement of the context only shown in the behavior of living things, and most extensively and drastically shown by man. When this abridgement happens, what the sign or word - the item with these delegated powers - means is the missing parts of the context.
-
-I.A Richards, Philosophy of Rhetoric pg 34
 
 ***
 
@@ -70,6 +66,12 @@ Kant, the Critique of Judgement pg. 249
 >They postulated two uses of speech: the scientific use in which words symbolised a reference which could be verified in relation to external reality; and the evocative or emotive use in which words simply became signs for emotions or attitudes, their referential power being secondary.
 
 Tambiah, The Magical Power of Words pg. 175-208. 
+***
+
+>In these contexts one- typically a word- takes over the duties of parts which can then be omitted from the recurrence. There is thus an abridgement of the context only shown in the behavior of living things, and most extensively and drastically shown by man. When this abridgement happens, what the sign or word - the item with these delegated powers - means is the missing parts of the context.
+
+I.A Richards, Philosophy of Rhetoric pg 34
+
 
 ## EXAMPLES
 > if, for example, someone, meaning 'anger,' were to speak of 'a seething of the mind or bile which brings pallor to the face, a glare to the eyes, and a trembling to the limbs'; or to say 'those who scratch their head with one finger' to mean effeminate and unmanly persons, or 'he wipes his nose on his arm', meaning 'a salt-fish dealer.'
