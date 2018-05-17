@@ -1,6 +1,6 @@
 ## Synthesis
 
-Creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary, it is questionable. 
+Creating a word to properly describe the way you feel. (instead of “pain” saying “ouch”). But since now “ouch” is in a dictionary and so are a lot of other examples of onomatopoeia ("shush", "boom"), onomatopoeia is a questionable type of metaphor, since it can only exists for a short period of time. After the word is recognized by the dictionary it can no longer be classified as onomatopoeia. 
 
 ## Quotes
 
