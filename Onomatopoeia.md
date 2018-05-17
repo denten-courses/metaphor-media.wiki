@@ -23,3 +23,7 @@ Erasmus, De Copia (1512) Volume 24 Chapter 20 (pp. 337-338).
 
 ## Works Cited
 
+Quintilian. The Institutio Oratoria of Quintilian. Translated by H. E. Butler, Vol. III, Harvard University Press, 1922.
+
+
+
